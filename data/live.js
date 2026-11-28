@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "live",
   "name": "Live",
   "drive": "C",
-  "showCount": 44,
+  "showCount": 45,
   "firstYear": 1992,
   "lastYear": 2025,
   "years": [
@@ -15,6 +15,7 @@ const ARTIST_DATA = {
     2000,
     2001,
     2006,
+    2008,
     2013,
     2014,
     2018,
@@ -428,6 +429,19 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-07-19 - Toronto, ON - Massey Hall (CSC) (burnboy) [AUD].txt"
+    },
+    {
+      "year": 2008,
+      "month": 7,
+      "day": 9,
+      "dateStr": "7-9-2008",
+      "city": "Redmond",
+      "state": "WA",
+      "location": "Redmond, WA",
+      "venue": "Marymoor Park",
+      "notes": "Core Sound LC Binaurals w- Low Sensitivity · brianblank",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2013,
