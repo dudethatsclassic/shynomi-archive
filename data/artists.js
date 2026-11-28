@@ -1528,7 +1528,7 @@ const ARTISTS = [
   {
     "id": "live",
     "name": "Live",
-    "showCount": 44,
+    "showCount": 45,
     "firstYear": 1992,
     "lastYear": 2025
   },
