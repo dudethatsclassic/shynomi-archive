@@ -49,5 +49,11 @@ const ARTIST_MISC_DATA = [
     "label": "Tom Petty - Insomnia (1981 Outtake)",
     "year": 1981,
     "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Tom Petty & the Heartbreakers - 400 Days",
+    "version": "Official",
+    "category": "OTHER"
   }
 ];
