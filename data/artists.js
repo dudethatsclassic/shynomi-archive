@@ -2158,7 +2158,7 @@ const ARTISTS = [
   {
     "id": "r-e-m",
     "name": "R.E.M.",
-    "showCount": 877,
+    "showCount": 879,
     "firstYear": 1980,
     "lastYear": 2009
   },
