@@ -394,7 +394,7 @@ const ARTISTS = [
   {
     "id": "candlebox",
     "name": "Candlebox",
-    "showCount": 97,
+    "showCount": 103,
     "firstYear": 1994,
     "lastYear": 2026
   },
