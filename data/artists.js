@@ -1920,7 +1920,7 @@ const ARTISTS = [
   {
     "id": "nirvana",
     "name": "Nirvana",
-    "showCount": 1036,
+    "showCount": 1037,
     "firstYear": 1969,
     "lastYear": 2025
   },
