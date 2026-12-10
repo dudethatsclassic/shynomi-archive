@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "sevendust",
   "name": "Sevendust",
   "drive": "E",
-  "showCount": 48,
+  "showCount": 71,
   "firstYear": 1998,
   "lastYear": 2026,
   "years": [
@@ -348,6 +348,45 @@ const ARTIST_DATA = {
     },
     {
       "year": 2004,
+      "month": 4,
+      "day": 25,
+      "dateStr": "4-25-2004",
+      "city": "Orlando",
+      "state": "FL",
+      "location": "Orlando, FL",
+      "venue": "Lee Vista Center",
+      "notes": "CSC · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2004,
+      "month": 7,
+      "day": 15,
+      "dateStr": "7-15-2004",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "location": "Lake Buena Vista, FL",
+      "venue": "House of Blues",
+      "notes": "CSB · dunebug81",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2004,
+      "month": 7,
+      "day": 15,
+      "dateStr": "7-15-2004",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "location": "Lake Buena Vista, FL",
+      "venue": "House of Blues",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2004,
       "month": 7,
       "day": 17,
       "dateStr": "7-17-2004",
@@ -359,6 +398,45 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2004-07-17 - Winston-Salem, NC - Ziggy's (unk) [AUD].txt"
+    },
+    {
+      "year": 2004,
+      "month": 12,
+      "day": 3,
+      "dateStr": "12-3-2004",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "location": "Lake Buena Vista, FL",
+      "venue": "House of Blues",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2005,
+      "month": 4,
+      "day": 6,
+      "dateStr": "4-6-2005",
+      "city": "Tampa",
+      "state": "FL",
+      "location": "Tampa, FL",
+      "venue": "The Masquerade",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2005,
+      "month": 4,
+      "day": 7,
+      "dateStr": "4-7-2005",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "location": "Lake Buena Vista, FL",
+      "venue": "House of Blues",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2005,
@@ -373,6 +451,19 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-12-15 - Tampa, FL - The Masquerade (Sony ECM-717) (kevdogg) [AUD].txt"
+    },
+    {
+      "year": 2005,
+      "month": 12,
+      "day": 31,
+      "dateStr": "12-31-2005",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "location": "Lake Buena Vista, FL",
+      "venue": "House of Blues",
+      "notes": "Next · Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2006,
@@ -419,6 +510,19 @@ const ARTIST_DATA = {
     {
       "year": 2006,
       "month": 12,
+      "day": 29,
+      "dateStr": "12-29-2006",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "location": "Lake Buena Vista, FL",
+      "venue": "House of Blues",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2006,
+      "month": 12,
       "day": 30,
       "dateStr": "12-30-2006",
       "city": "Ft. Lauderdale",
@@ -429,6 +533,32 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-12-30 - Ft. Lauderdale, FL - Revolution Live - MD(M) DPA 4061s) (dunebug81) [AUD].txt"
+    },
+    {
+      "year": 2007,
+      "month": 3,
+      "day": 5,
+      "dateStr": "3-5-2007",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "location": "Lake Buena Vista, FL",
+      "venue": "House of Blues",
+      "notes": "Alpha · Sony ECM-DS70P · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2007,
+      "month": 4,
+      "day": 28,
+      "dateStr": "4-28-2007",
+      "city": "Orlando",
+      "state": "FL",
+      "location": "Orlando, FL",
+      "venue": "Tinker Field",
+      "notes": "Earthday · Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -475,6 +605,32 @@ const ARTIST_DATA = {
     {
       "year": 2008,
       "month": 4,
+      "day": 9,
+      "dateStr": "4-9-2008",
+      "city": "Port St. Lucie",
+      "state": "FL",
+      "location": "Port St. Lucie, FL",
+      "venue": "The Mojo Room",
+      "notes": "Edirol R-09 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 4,
+      "day": 10,
+      "dateStr": "4-10-2008",
+      "city": "Fort Myers",
+      "state": "FL",
+      "location": "Fort Myers, FL",
+      "venue": "Ricochet",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 4,
       "day": 12,
       "dateStr": "4-12-2008",
       "city": "Panama City Beach",
@@ -485,6 +641,32 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-04-12 - Panama City Beach, FL - Club La Vela (Edirol R-09) (kevdogg) [AUD].txt"
+    },
+    {
+      "year": 2008,
+      "month": 8,
+      "day": 4,
+      "dateStr": "8-4-2008",
+      "city": "Ft. Walton Beach",
+      "state": "FL",
+      "location": "Ft. Walton Beach, FL",
+      "venue": "The Swamp",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 8,
+      "day": 5,
+      "dateStr": "8-5-2008",
+      "city": "Orlando",
+      "state": "FL",
+      "location": "Orlando, FL",
+      "venue": "House of Blues",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -527,6 +709,97 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-10-17 - Jacksonville, FL - Freebird Live (Sony ECM-717) (kevdogg) [AUD].txt"
+    },
+    {
+      "year": 2008,
+      "month": 10,
+      "day": 18,
+      "dateStr": "10-18-2008",
+      "city": "Tallahassee",
+      "state": "FL",
+      "location": "Tallahassee, FL",
+      "venue": "The Moon",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 11,
+      "day": 9,
+      "dateStr": "11-9-2008",
+      "city": "Orlando",
+      "state": "FL",
+      "location": "Orlando, FL",
+      "venue": "Hard Rock Live",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 11,
+      "day": 10,
+      "dateStr": "11-10-2008",
+      "city": "Gainesville",
+      "state": "FL",
+      "location": "Gainesville, FL",
+      "venue": "Common Grounds",
+      "notes": "CSC · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 12,
+      "day": 27,
+      "dateStr": "12-27-2008",
+      "city": "Ft. Myers",
+      "state": "FL",
+      "location": "Ft. Myers, FL",
+      "venue": "Ricochet",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 12,
+      "day": 28,
+      "dateStr": "12-28-2008",
+      "city": "Tampa",
+      "state": "FL",
+      "location": "Tampa, FL",
+      "venue": "The Ritz",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 12,
+      "day": 30,
+      "dateStr": "12-30-2008",
+      "city": "Ft. Lauderdale",
+      "state": "FL",
+      "location": "Ft. Lauderdale, FL",
+      "venue": "Revolution Live",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 12,
+      "day": 31,
+      "dateStr": "12-31-2008",
+      "city": "Orlando",
+      "state": "FL",
+      "location": "Orlando, FL",
+      "venue": "House of Blues",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -583,6 +856,19 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-09-20 - Atlanta, GA - The Masquerade - MD(M) (DPA 4061s) (dunebug81) [AUD].txt"
+    },
+    {
+      "year": 2009,
+      "month": 10,
+      "day": 11,
+      "dateStr": "10-11-2009",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "location": "Lake Buena Vista, FL",
+      "venue": "House of Blues",
+      "notes": "Sony ECM-717 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2010,
@@ -695,6 +981,19 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2026-02-26 - Manchester, UK - AO Arena (Zoom H2n) (allanm) [AUD].txt"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "dateStr": "12-3-2026",
+      "city": "Wolverhampton",
+      "state": "UK",
+      "location": "Wolverhampton, UK",
+      "venue": "KK's Steelmill",
+      "notes": "Olympus ME-51S · a11anm",
+      "version": "AUD",
+      "format": "FLAC"
     }
   ]
 };
