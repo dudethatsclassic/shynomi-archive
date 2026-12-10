@@ -2,12 +2,13 @@ const ARTIST_DATA = {
   "id": "les-claypool-friends",
   "name": "Les Claypool & Friends",
   "drive": "F",
-  "showCount": 2,
+  "showCount": 3,
   "firstYear": 2024,
-  "lastYear": 2025,
+  "lastYear": 2026,
   "years": [
     2024,
-    2025
+    2025,
+    2026
   ],
   "shows": [
     {
@@ -37,6 +38,19 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC 24",
       "textFile": "2025-11-22 - Sebastopol, CA - Hopmonk (Sennheiser + Pixel) (leifh) [MIX24].txt"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "day": 21,
+      "dateStr": "11-21-2026",
+      "city": "Sebastopol",
+      "state": "CA",
+      "location": "Sebastopol, CA",
+      "venue": "HopMonk Tavern",
+      "notes": "Dirty · CA-11 · leifh",
+      "version": "AUD",
+      "format": "FLAC"
     }
   ]
 };
