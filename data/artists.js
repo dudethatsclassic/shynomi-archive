@@ -3075,7 +3075,7 @@ const ARTISTS = [
   {
     "id": "tom-petty-the-heartbreakers",
     "name": "Tom Petty & the Heartbreakers",
-    "showCount": 326,
+    "showCount": 328,
     "firstYear": 1973,
     "lastYear": 2017
   },
