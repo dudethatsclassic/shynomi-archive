@@ -2543,7 +2543,7 @@ const ARTISTS = [
   {
     "id": "soundgarden",
     "name": "Soundgarden",
-    "showCount": 343,
+    "showCount": 344,
     "firstYear": 1985,
     "lastYear": 2022
   },
