@@ -436,7 +436,7 @@ const ARTISTS = [
   {
     "id": "chris-cornell",
     "name": "Chris Cornell",
-    "showCount": 86,
+    "showCount": 88,
     "firstYear": 1999,
     "lastYear": 2019
   },
