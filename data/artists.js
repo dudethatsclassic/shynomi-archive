@@ -1430,9 +1430,9 @@ const ARTISTS = [
   {
     "id": "les-claypool-friends",
     "name": "Les Claypool & Friends",
-    "showCount": 2,
+    "showCount": 3,
     "firstYear": 2024,
-    "lastYear": 2025
+    "lastYear": 2026
   },
   {
     "id": "les-claypool-the-holy-mackeral",
