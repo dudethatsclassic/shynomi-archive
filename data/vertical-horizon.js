@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "vertical-horizon",
   "name": "Vertical Horizon",
   "drive": "E",
-  "showCount": 67,
+  "showCount": 68,
   "firstYear": 1994,
   "lastYear": 2026,
   "years": [
@@ -416,6 +416,19 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-12-08 - St. Louis, MO - Mississippi Nights (unk) [AUD].txt"
+    },
+    {
+      "year": 1999,
+      "month": 12,
+      "day": 9,
+      "dateStr": "12-9-1999",
+      "city": "Denver",
+      "state": "CO",
+      "location": "Denver, CO",
+      "venue": "Magness Arena",
+      "notes": "Core Sound Cardioid · billtitina",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 1999,
