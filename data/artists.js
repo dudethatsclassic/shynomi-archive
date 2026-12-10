@@ -2032,7 +2032,7 @@ const ARTISTS = [
   {
     "id": "pearl-jam",
     "name": "Pearl Jam",
-    "showCount": 1697,
+    "showCount": 1698,
     "firstYear": 1990,
     "lastYear": 2026
   },
