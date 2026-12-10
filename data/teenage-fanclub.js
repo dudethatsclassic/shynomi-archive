@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "teenage-fanclub",
   "name": "Teenage Fanclub",
   "drive": "C",
-  "showCount": 22,
+  "showCount": 23,
   "firstYear": 1991,
   "lastYear": 2025,
   "years": [
@@ -146,6 +146,19 @@ const ARTIST_DATA = {
       "venue": "The Warfield",
       "notes": "unk · neekrive",
       "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 1995,
+      "month": 11,
+      "day": 20,
+      "dateStr": "11-20-1995",
+      "city": "Amsterdam",
+      "state": "Netherlands",
+      "location": "Amsterdam, Netherlands",
+      "venue": "Paradiso",
+      "notes": "FM-ANA(2) · unk",
+      "version": "FM",
       "format": "FLAC"
     },
     {
