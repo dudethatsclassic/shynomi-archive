@@ -22,10 +22,10 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "Buckinghamshire, England, UK",
       "venue": "Roxburgh Hall",
-      "notes": "Stowe \u00b7 John Bloomfield-EVSD-Goody",
+      "notes": "Stowe · John Bloomfield-EVSD-Goody",
       "version": "Silver CD",
       "format": "",
-      "textFile": "1963-04-04 -  Buckinghamshire, England, UK - Roxburgh Hall - Stowe School (John Bloomfield-EVSD-Goody) CD1 [Silver].txt"
+      "textFile": "1963-04-04 - Buckinghamshire, England, UK - Roxburgh Hall - Stowe School (John Bloomfield-EVSD 'AI Demix'-Goody) CD2 [Silver].txt"
     },
     {
       "year": 1963,
@@ -36,7 +36,7 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "Buckinghamshire, England, UK",
       "venue": "Roxburgh Hall",
-      "notes": "Stowe \u00b7 John Bloomfield-EVSD-Goody",
+      "notes": "Stowe · John Bloomfield-EVSD-Goody",
       "version": "Silver CD",
       "format": "",
       "textFile": "1963-04-04 - Buckinghamshire, England, UK - Roxburgh Hall - Stowe School (John Bloomfield-EVSD 'AI Demix'-Goody) CD2 [Silver].txt"
@@ -78,7 +78,7 @@ const ARTIST_DATA = {
       "state": "",
       "location": "Philadelphia PA",
       "venue": "Convention Hall",
-      "notes": "Mono Reel \u00b7 24.96 \u00b7 2022 \u00b7 krw_co transfer",
+      "notes": "Mono Reel · 24.96 · 2022 · krw_co transfer",
       "version": "SBD",
       "format": "",
       "textFile": "1964-09-02 - Philadelphia PA - Convention Hall (Mono Reel) (24.96) (krw_co transfer) [SBD].txt"
@@ -227,14 +227,13 @@ const ARTIST_DATA = {
       "month": 1,
       "day": 30,
       "dateStr": "1-30-1969",
-      "city": "*The Complete Rooftop Concert (The Let It Be Reheasals) (YD015)",
-      "state": "",
-      "location": "*The Complete Rooftop Concert (The Let It Be Reheasals) (YD015)",
-      "venue": "",
+      "city": "London",
+      "state": "England",
+      "location": "London, England",
+      "venue": "Apple Corps Headquarters *The Complete Rooftop Concert (The Let It Be Reheasals) {YD015}",
       "notes": "",
       "version": "Silver CD",
-      "format": "",
-      "textFile": "1969-01-30 - The Complete Rooftop Concert (YD015) [Silver].txt"
+      "format": ""
     }
   ]
 };
