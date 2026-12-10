@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "tom-petty-the-heartbreakers",
   "name": "Tom Petty & the Heartbreakers",
   "drive": "F",
-  "showCount": 326,
+  "showCount": 328,
   "firstYear": 1973,
   "lastYear": 2017,
   "years": [
@@ -2361,6 +2361,19 @@ const ARTIST_DATA = {
     {
       "year": 1997,
       "month": 1,
+      "day": 12,
+      "dateStr": "1-12-1997",
+      "city": "San Francisco",
+      "state": "CA",
+      "location": "San Francisco, CA",
+      "venue": "Fillmore",
+      "notes": "DAT(M · bill shaw",
+      "version": "AUD",
+      "format": ""
+    },
+    {
+      "year": 1997,
+      "month": 1,
       "day": 14,
       "dateStr": "1-14-1997",
       "city": "San Francisco",
@@ -2371,6 +2384,19 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "",
       "textFile": "1997-01-14 - San Francisco, CA - The Fillmore [AUD].txt"
+    },
+    {
+      "year": 1997,
+      "month": 1,
+      "day": 14,
+      "dateStr": "1-14-1997",
+      "city": "San Francisco",
+      "state": "CA",
+      "location": "San Francisco, CA",
+      "venue": "The Fillmore (DAT(M))",
+      "notes": "billshaw",
+      "version": "AUD",
+      "format": ""
     },
     {
       "year": 1997,
