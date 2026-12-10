@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "zwan",
   "name": "Zwan",
   "drive": "B",
-  "showCount": 159,
+  "showCount": 160,
   "firstYear": 2001,
   "lastYear": 2003,
   "years": [
@@ -1018,6 +1018,20 @@ const ARTIST_DATA = {
       "version": "AUD #3a",
       "format": "FLAC",
       "textFile": "2003-01-22 - Chicago, IL - The Metro (KM-140) (zach payne) [AUD #3a].txt"
+    },
+    {
+      "year": 2003,
+      "month": 1,
+      "day": 22,
+      "dateStr": "1-22-2003",
+      "city": "Chicago",
+      "state": "IL",
+      "location": "Chicago, IL",
+      "venue": "Metro",
+      "notes": "Core Sound Stealthy Cardioid · jaysonkaap",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "2003-01-22 - Chicago, IL - Metro (KM-140) [AUD].txt"
     },
     {
       "year": 2003,
