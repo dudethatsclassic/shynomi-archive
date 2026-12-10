@@ -380,7 +380,7 @@ const ARTISTS = [
   {
     "id": "butthole-surfers",
     "name": "Butthole Surfers",
-    "showCount": 5,
+    "showCount": 6,
     "firstYear": 1985,
     "lastYear": 1996
   },
@@ -1619,7 +1619,7 @@ const ARTISTS = [
   {
     "id": "mammoth",
     "name": "Mammoth",
-    "showCount": 20,
+    "showCount": 21,
     "firstYear": 2023,
     "lastYear": 2026
   },
@@ -3180,7 +3180,7 @@ const ARTISTS = [
   {
     "id": "vertical-horizon",
     "name": "Vertical Horizon",
-    "showCount": 67,
+    "showCount": 68,
     "firstYear": 1994,
     "lastYear": 2026
   },
