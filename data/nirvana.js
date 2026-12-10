@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "nirvana",
   "name": "Nirvana",
   "drive": "A",
-  "showCount": 1037,
+  "showCount": 1039,
   "firstYear": 1969,
   "lastYear": 2025,
   "years": [
@@ -13233,6 +13233,32 @@ const ARTIST_DATA = {
       "version": "SBD #1",
       "format": "FLAC",
       "textFile": "1993-12-30 - SBD #1 - CD-FLAC [FTMBOTW].txt"
+    },
+    {
+      "year": 1993,
+      "month": 12,
+      "day": 30,
+      "dateStr": "12-30-1993",
+      "city": "Inglewood",
+      "state": "CA",
+      "location": "Inglewood, CA",
+      "venue": "Great Western Forum",
+      "notes": "DAT(M) · 1 · unk",
+      "version": "SBD #2a",
+      "format": "FLAC"
+    },
+    {
+      "year": 1993,
+      "month": 12,
+      "day": 30,
+      "dateStr": "12-30-1993",
+      "city": "Inglewood",
+      "state": "CA",
+      "location": "Inglewood, CA",
+      "venue": "Great Western Forum",
+      "notes": "ANA(1) · unk",
+      "version": "SBD #2b",
+      "format": "FLAC"
     },
     {
       "year": 1993,
