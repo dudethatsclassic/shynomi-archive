@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "metallica",
   "name": "Metallica",
   "drive": "B",
-  "showCount": 1498,
+  "showCount": 1501,
   "firstYear": 1982,
   "lastYear": 2026,
   "years": [
@@ -20098,6 +20098,45 @@ const ARTIST_DATA = {
       "notes": "LiveMetallica",
       "version": "SBD",
       "format": "FLAC HD"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "day": 5,
+      "dateStr": "11-5-2026",
+      "city": "Las Vegas",
+      "state": "",
+      "location": "Las Vegas",
+      "venue": "Sphere",
+      "notes": "LiveMetallica",
+      "version": "SBD",
+      "format": "FLAC HD"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "day": 7,
+      "dateStr": "11-7-2026",
+      "city": "Las Vegas",
+      "state": "",
+      "location": "Las Vegas",
+      "venue": "Sphere",
+      "notes": "LiveMetallica",
+      "version": "SBD",
+      "format": "FLAC HD"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "day": 19,
+      "dateStr": "11-19-2026",
+      "city": "Uncasville",
+      "state": "CT",
+      "location": "Uncasville, CT",
+      "venue": "Mohegan Sun Arena",
+      "notes": "SP-CMC-8c · farve4 · vmremaster",
+      "version": "AUD",
+      "format": "FLAC"
     }
   ]
 };
