@@ -40,8 +40,7 @@ const ARTIST_DATA = {
       "venue": "Eagle's Ballroom",
       "notes": "cps",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1999-11-27 - Milwaukee, WI - Eagle's Ballroom (SM98) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2001,
@@ -54,8 +53,7 @@ const ARTIST_DATA = {
       "venue": "Adams Country Fairgrounds",
       "notes": "CSBs · sxpxdxcx",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2001-07-08 - Brighton, CO - Adams Country Fairgrounds (CSBs) (sxpxdxcx) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2006,
@@ -68,8 +66,7 @@ const ARTIST_DATA = {
       "venue": "Henry Fonda Music Box Theatre",
       "notes": "cusnuff",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-04-28 - Hollywood, CA - Henry Fonda Music Box Theatre (cusnuff) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -82,8 +79,7 @@ const ARTIST_DATA = {
       "venue": "Medford Armory",
       "notes": "faninor",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2007-03-07 - Medford, OR - Medford Armory (faninor) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2023,
@@ -96,8 +92,7 @@ const ARTIST_DATA = {
       "venue": "Discovery Park",
       "notes": "Aftershock · Schoeps MK4s · tj",
       "version": "AUD",
-      "format": "FLAC 24",
-      "textFile": "2023-10-05 - Sacramento, CA - Discovery Park - Aftershock Festival (Schoeps MK4s) (tj) [AUD24].txt"
+      "format": "FLAC 24"
     },
     {
       "year": 2024,
@@ -110,8 +105,7 @@ const ARTIST_DATA = {
       "venue": "Shoreline Amphitheatre",
       "notes": "Schoeps MK4 · loughney",
       "version": "AUD",
-      "format": "FLAC 24",
-      "textFile": "2024-09-04 - Mountain View, CA - Shoreline Amphitheatre (Schoeps MK4s) (tj) [AUD24].txt"
+      "format": "FLAC 24"
     },
     {
       "year": 2024,
@@ -124,8 +118,7 @@ const ARTIST_DATA = {
       "venue": "Shoreline Amphitheatre",
       "notes": "Schoeps MK4s · tj",
       "version": "AUD",
-      "format": "FLAC 24",
-      "textFile": "2024-09-04 - Mountain View, CA - Shoreline Amphitheatre (Schoeps MK4s) (tj) [AUD24].txt"
+      "format": "FLAC 24"
     },
     {
       "year": 2025,
@@ -138,8 +131,7 @@ const ARTIST_DATA = {
       "venue": "Corona Capital",
       "notes": "Livestream",
       "version": "WEB",
-      "format": "MP4",
-      "textFile": "2025-11-16 - CDMX, Mexico - Corona Capital (Livestream) [WEB].txt"
+      "format": "MP4"
     }
   ]
 };
