@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "nirvana",
   "name": "Nirvana",
   "drive": "A",
-  "showCount": 1035,
+  "showCount": 1036,
   "firstYear": 1969,
   "lastYear": 2025,
   "years": [
@@ -2476,6 +2476,19 @@ const ARTIST_DATA = {
       "notes": "ANA(M) · upgrade · mv",
       "version": "AUD #2  (48k)",
       "format": "FLAC 24"
+    },
+    {
+      "year": 1989,
+      "month": 12,
+      "day": 2,
+      "dateStr": "12-2-1989",
+      "city": "Ghent",
+      "state": "Belgium",
+      "location": "Ghent, Belgium",
+      "venue": "Democrazy",
+      "notes": "ANA(M) · upgrade · mv",
+      "version": "",
+      "format": ""
     },
     {
       "year": 1989,
