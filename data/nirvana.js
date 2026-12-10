@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "nirvana",
   "name": "Nirvana",
   "drive": "A",
-  "showCount": 1036,
+  "showCount": 1037,
   "firstYear": 1969,
   "lastYear": 2025,
   "years": [
@@ -2486,9 +2486,9 @@ const ARTIST_DATA = {
       "state": "Belgium",
       "location": "Ghent, Belgium",
       "venue": "Democrazy",
-      "notes": "ANA(M) · upgrade · mv",
-      "version": "",
-      "format": ""
+      "notes": "ANA(M) · 1 · unk",
+      "version": "SBD #1",
+      "format": "FLAC"
     },
     {
       "year": 1989,
@@ -9271,6 +9271,19 @@ const ARTIST_DATA = {
       "version": "AUD #2a",
       "format": "FLAC",
       "textFile": "1992-02-19 - Tokyo, Japan - Nakano Sunplaza.txt"
+    },
+    {
+      "year": 1992,
+      "month": 2,
+      "day": 21,
+      "dateStr": "2-21-1992",
+      "city": "Honolulu",
+      "state": "HI",
+      "location": "Honolulu, HI",
+      "venue": "Pink's Garage",
+      "notes": "ANA(M) · 1 · Sony ECM-909 · ron whitfield",
+      "version": "AUD #1",
+      "format": "FLAC"
     },
     {
       "year": 1992,
