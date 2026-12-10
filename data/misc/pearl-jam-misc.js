@@ -545,5 +545,12 @@ const ARTIST_MISC_DATA = [
     "format": "MP4",
     "year": 1992,
     "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Pearl Jam - 1992 - Sony Japan Promo Tape (demetrios l.)",
+    "format": "DVD",
+    "year": 1992,
+    "category": "OTHER"
   }
 ];
