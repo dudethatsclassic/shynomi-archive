@@ -154,303 +154,6 @@ const ARTIST_MISC_DATA = [
   },
   {
     "type": "release",
-    "label": "Noel Gallagher - 1989 (Pre-Oasis) Demos",
-    "format": "FLAC",
-    "year": 1989,
-    "category": "OTHER",
-    "textFile": "MISC - Noel Gallagher 1989 - Pre Oasis.txt"
-  },
-  {
-    "type": "label",
-    "label": "XX-XX-1992 / First Demo Tape",
-    "textFile": "MISC - 1992 - First Demo Tape.txt"
-  },
-  {
-    "type": "label",
-    "label": "XX-XX-1993 / Definitely Maybe Demos (MickDude)",
-    "textFile": "MISC - 1993-XX-XX - Definitely Maybe Demos (MickDude).txt"
-  },
-  {
-    "type": "show",
-    "year": 1993,
-    "month": null,
-    "day": null,
-    "dateStr": "XX-XX-1993",
-    "city": "Liverpool",
-    "state": "England",
-    "location": "Liverpool, England",
-    "venue": "Real People Studios",
-    "notes": "Demos",
-    "version": "",
-    "format": "FLAC"
-  },
-  {
-    "type": "label",
-    "label": "7-XX-1993 / Live Forever Demo (Creation for the Nation) Promo",
-    "textFile": "MISC - 1993-07-XX - Live Forever (Demo) (Creation for the Nation) Promo [Silver].txt"
-  },
-  {
-    "type": "label",
-    "label": "XX-XX-1993 / Whatever Demos",
-    "textFile": "MISC - 1993-XX-XX - Whatever Demos.flac.txt"
-  },
-  {
-    "type": "label",
-    "label": "XX-XX-1993 / Whatever Demos (MickDude Remaster)",
-    "textFile": "MISC - 1993-XX-XX - Whatever Demos (MickDude Remaster).txt"
-  },
-  {
-    "type": "release",
-    "label": "1993 - Boardwalk Rehearsal Session",
-    "format": "MP3",
-    "year": 1993,
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Definitely Maybe Safety Masters  - Whitfield Street Recording Studios (4CD)",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - MTV Unplugged 1996",
-    "format": "TS",
-    "year": 1996,
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - The Lost Tapes (KTS 561)",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - The Lost Tapes - KTS Records [SBD].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - The Acoustic Sessions",
-    "format": "FLAC",
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - The Acoustic Sessions [KTS494].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Welcome to Planet Earth",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Three Nights in a Judo Arena (Tokyo 95-98 Mix)",
-    "version": "CDR",
-    "format": "FLAC",
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - Three Nights In a Judo Arena (Tokyo 95-98 Mix).txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Step Into 96",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - Step Into 1996 [Silver].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Working Class Hero (The God-like Genius of Noel Gallagher) VU200",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Supernova (Moonchild Records)",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - Supernova (Moonchild Records) [Silver].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - J.I.L.Y. Unreleased Live Album (2006) MFSL New Edition",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "year": 2006,
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Acoustically '16 (Remastered)",
-    "version": "Compilation",
-    "format": "FLAC",
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - Acoustically '16 (Remastered) [COMPILATION].rtf"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - An Extraordinary Kind of Guy (Noel Live & Acoustic '97-98)",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Definitive!",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - The Untold Story (OACD 006)",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - The Untold Story (OACD 006) [Silver].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Rags to Riches",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - That's The Story",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Under The Boardwalk",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - Under The Boardwalk [Silver].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Urban Camouflage (Moonchild Records) (1998)",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "year": 1998,
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - Urban Camouflage (Moonchild Records) (1998) [Silver].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - 2002 Champagne Gold (Moonchild Records)",
-    "version": "Silver CD",
-    "format": "FLAC",
-    "year": 2002,
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - 2002 Champagne Gold (Moonchild Records) [Silver].txt"
-  },
-  {
-    "type": "release",
-    "label": "Standing On The Shoulder Of Giants Demos (2020 Remaster)",
-    "format": "FLAC",
-    "year": 2020,
-    "category": "OTHER",
-    "textFile": "MISC - Standing On The Shoulder Of Giants Demos (2020 Remaster).txt"
-  },
-  {
-    "type": "release",
-    "label": "Big Brother - Tokyo, Japan / Ebisu Liquidroom (Noel Gallagher, Gem Archer, Terry Kirkbridge)",
-    "version": "AUD",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Gun (Collab with Prodigy that's on a CD called Peer Music Picks)",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Lord, Don't Slow Me Down",
-    "version": "DVD",
-    "format": "MKV",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Oasis at the BBC HD - BBC Two",
-    "version": "TV",
-    "format": "TS",
-    "category": "OTHER",
-    "textFile": "MISC - Oasis at the BBC HD - BBC Two [TS].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Let There Be Love (Demo)",
-    "format": "FLAC",
-    "category": "OTHER"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Heathen Demostry (2002)",
-    "format": "MP3",
-    "year": 2002,
-    "category": "OTHER",
-    "textFile": "MISC - Oasis - Heathen Demostry (2002) [MP3].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Definitely Maybe (1994) (2014 Remastered Deluxe) (24bit)",
-    "format": "FLAC HD",
-    "year": 1994,
-    "category": "OFFICIAL RELEASES",
-    "textFile": "MISC - Oasis - Be Here Now (Remastered) (2016) (24bit) [FLAC HD].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - What's the Story Morning Glory (1995) (Deluxe_Edition 2014) (24bit) [FLAC HD]",
-    "format": "FLAC HD",
-    "year": 1995,
-    "category": "OFFICIAL RELEASES",
-    "textFile": "MISC - Oasis - Definitely Maybe (1994) (2014 Remastered Deluxe) (24bit) [FLAC HD].txt"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - The Second Summer Of Love (Limited Edition)",
-    "format": "FLAC",
-    "category": "OFFICIAL RELEASES"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Stop The Clocks (2006) (EICP 685~6)",
-    "format": "FLAC",
-    "year": 2006,
-    "category": "OFFICIAL RELEASES"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Time Flies... 1994-2009 (2010) (SICP 2760~3)",
-    "format": "FLAC",
-    "year": 1994,
-    "category": "OFFICIAL RELEASES"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Supersonic (2016)",
-    "format": "MKV",
-    "year": 2016,
-    "category": "OFFICIAL RELEASES"
-  },
-  {
-    "type": "release",
-    "label": "Oasis - Be Here Now (Remastered) (2016) (24bit)",
-    "format": "FLAC HD",
-    "year": 2016,
-    "category": "OFFICIAL RELEASES"
-  },
-  {
-    "type": "release",
     "label": "Oasis - Box Set - Complete Single Collection 94-05 (EICP 700~724) (2006)",
     "format": "FLAC",
     "year": 2006,
@@ -796,23 +499,313 @@ const ARTIST_MISC_DATA = [
   },
   {
     "type": "release",
-    "label": "XX-XX - Liverpool, England - Real People Studios (Demos)",
+    "label": "Noel Gallagher - 1989 (Pre-Oasis) Demos",
+    "format": "FLAC",
+    "year": 1989,
+    "category": "OTHER",
+    "textFile": "MISC - Noel Gallagher 1989 - Pre Oasis.txt"
+  },
+  {
+    "type": "label",
+    "label": "XX-XX-1992 / First Demo Tape",
+    "textFile": "MISC - 1992 - First Demo Tape.txt"
+  },
+  {
+    "type": "label",
+    "label": "XX-XX-1993 / Definitely Maybe Demos (MickDude)",
+    "textFile": "MISC - 1993-XX-XX - Definitely Maybe Demos (MickDude).txt"
+  },
+  {
+    "type": "show",
     "year": 1993,
-    "textFile": "MISC - 1993-XX-XX - Liverpool, England - Real People Studios (Demos).txt"
+    "month": null,
+    "day": null,
+    "dateStr": "XX-XX-1993",
+    "city": "Liverpool",
+    "state": "England",
+    "location": "Liverpool, England",
+    "venue": "Real People Studios",
+    "notes": "Demos",
+    "version": "",
+    "format": "FLAC"
+  },
+  {
+    "type": "label",
+    "label": "7-XX-1993 / Live Forever Demo (Creation for the Nation) Promo",
+    "textFile": "MISC - 1993-07-XX - Live Forever (Demo) (Creation for the Nation) Promo [Silver].txt"
+  },
+  {
+    "type": "label",
+    "label": "XX-XX-1993 / Whatever Demos",
+    "textFile": "MISC - 1993-XX-XX - Whatever Demos.flac.txt"
+  },
+  {
+    "type": "label",
+    "label": "XX-XX-1993 / Whatever Demos (MickDude Remaster)",
+    "textFile": "MISC - 1993-XX-XX - Whatever Demos (MickDude Remaster).txt"
   },
   {
     "type": "release",
-    "label": "Gun"
+    "label": "1993 - Boardwalk Rehearsal Session",
+    "format": "MP3",
+    "year": 1993,
+    "category": "OTHER"
   },
   {
     "type": "release",
-    "label": "Oasis - Big Brother",
-    "textFile": "MISC - Oasis - Big Brother.txt"
+    "label": "Definitely Maybe Safety Masters  - Whitfield Street Recording Studios (4CD)",
+    "format": "FLAC",
+    "category": "OTHER"
   },
   {
     "type": "release",
-    "label": "Working Class Hero",
+    "label": "Oasis - MTV Unplugged 1996",
+    "format": "TS",
+    "year": 1996,
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - The Lost Tapes (KTS 561)",
     "version": "Silver CD",
-    "textFile": "MISC - Working Class Hero [Silver].txt"
+    "format": "FLAC",
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - The Lost Tapes - KTS Records [SBD].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - The Acoustic Sessions",
+    "format": "FLAC",
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - The Acoustic Sessions [KTS494].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Welcome to Planet Earth",
+    "format": "FLAC",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Three Nights in a Judo Arena (Tokyo 95-98 Mix)",
+    "version": "CDR",
+    "format": "FLAC",
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - Three Nights In a Judo Arena (Tokyo 95-98 Mix).txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Step Into 96",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - Step Into 1996 [Silver].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Working Class Hero (The God-like Genius of Noel Gallagher) VU200",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Supernova (Moonchild Records)",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - Supernova (Moonchild Records) [Silver].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - J.I.L.Y. Unreleased Live Album (2006) MFSL New Edition",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "year": 2006,
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Acoustically '16 (Remastered)",
+    "version": "Compilation",
+    "format": "FLAC",
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - Acoustically '16 (Remastered) [COMPILATION].rtf"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - An Extraordinary Kind of Guy (Noel Live & Acoustic '97-98)",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Definitive!",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - The Untold Story (OACD 006)",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - The Untold Story (OACD 006) [Silver].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Rags to Riches",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - That's The Story",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Under The Boardwalk",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - Under The Boardwalk [Silver].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Urban Camouflage (Moonchild Records) (1998)",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "year": 1998,
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - Urban Camouflage (Moonchild Records) (1998) [Silver].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - 2002 Champagne Gold (Moonchild Records)",
+    "version": "Silver CD",
+    "format": "FLAC",
+    "year": 2002,
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - 2002 Champagne Gold (Moonchild Records) [Silver].txt"
+  },
+  {
+    "type": "release",
+    "label": "Standing On The Shoulder Of Giants Demos (2020 Remaster)",
+    "format": "FLAC",
+    "year": 2020,
+    "category": "OTHER",
+    "textFile": "MISC - Standing On The Shoulder Of Giants Demos (2020 Remaster).txt"
+  },
+  {
+    "type": "release",
+    "label": "Big Brother - Tokyo, Japan / Ebisu Liquidroom (Noel Gallagher, Gem Archer, Terry Kirkbridge)",
+    "version": "AUD",
+    "format": "FLAC",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Gun (Collab with Prodigy that's on a CD called Peer Music Picks)",
+    "format": "FLAC",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Lord, Don't Slow Me Down",
+    "version": "DVD",
+    "format": "MKV",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Oasis at the BBC HD - BBC Two",
+    "version": "TV",
+    "format": "TS",
+    "category": "OTHER",
+    "textFile": "MISC - Oasis at the BBC HD - BBC Two [TS].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Let There Be Love (Demo)",
+    "format": "FLAC",
+    "category": "OTHER"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Heathen Demostry (2002)",
+    "format": "MP3",
+    "year": 2002,
+    "category": "OTHER",
+    "textFile": "MISC - Oasis - Heathen Demostry (2002) [MP3].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Definitely Maybe (1994) (2014 Remastered Deluxe) (24bit)",
+    "format": "FLAC HD",
+    "year": 1994,
+    "category": "OFFICIAL RELEASES",
+    "textFile": "MISC - Oasis - Be Here Now (Remastered) (2016) (24bit) [FLAC HD].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - What's the Story Morning Glory (1995) (Deluxe_Edition 2014) (24bit) [FLAC HD]",
+    "format": "FLAC HD",
+    "year": 1995,
+    "category": "OFFICIAL RELEASES",
+    "textFile": "MISC - Oasis - Definitely Maybe (1994) (2014 Remastered Deluxe) (24bit) [FLAC HD].txt"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - The Second Summer Of Love (Limited Edition)",
+    "format": "FLAC",
+    "category": "OFFICIAL RELEASES"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Stop The Clocks (2006) (EICP 685~6)",
+    "format": "FLAC",
+    "year": 2006,
+    "category": "OFFICIAL RELEASES"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Time Flies... 1994-2009 (2010) (SICP 2760~3)",
+    "format": "FLAC",
+    "year": 1994,
+    "category": "OFFICIAL RELEASES"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Supersonic (2016)",
+    "format": "MKV",
+    "year": 2016,
+    "category": "OFFICIAL RELEASES"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Be Here Now (Remastered) (2016) (24bit)",
+    "format": "FLAC HD",
+    "year": 2016,
+    "category": "OFFICIAL RELEASES"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Knebworth 1996 (2021)",
+    "format": "MP4",
+    "year": 1996,
+    "category": "OFFICIAL RELEASES"
+  },
+  {
+    "type": "release",
+    "label": "Oasis - Don't Look Back In Anger (2026)",
+    "format": "MKV",
+    "year": 2026,
+    "category": "OFFICIAL RELEASES"
   }
 ];
