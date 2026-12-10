@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "mammoth",
   "name": "Mammoth",
   "drive": "E",
-  "showCount": 20,
+  "showCount": 21,
   "firstYear": 2023,
   "lastYear": 2026,
   "years": [
@@ -286,6 +286,19 @@ const ARTIST_DATA = {
       "location": "Cardiff, Wales",
       "venue": "Blackbird Festival- Cardiff Castle",
       "notes": "Edirol R-07 · welshylad",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "dateStr": "12-2-2026",
+      "city": "Stuttgart",
+      "state": "Germany",
+      "location": "Stuttgart, Germany",
+      "venue": "LKA Longhorn",
+      "notes": "Battery Box CA · unk",
       "version": "AUD",
       "format": "FLAC"
     }
