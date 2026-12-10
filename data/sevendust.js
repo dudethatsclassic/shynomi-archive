@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "sevendust",
   "name": "Sevendust",
   "drive": "E",
-  "showCount": 71,
+  "showCount": 72,
   "firstYear": 1998,
   "lastYear": 2026,
   "years": [
@@ -992,6 +992,19 @@ const ARTIST_DATA = {
       "location": "Wolverhampton, UK",
       "venue": "KK's Steelmill",
       "notes": "Olympus ME-51S · a11anm",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "dateStr": "12-3-2026",
+      "city": "Wolverhampton",
+      "state": "UK",
+      "location": "Wolverhampton, UK",
+      "venue": "KK's Steelmill",
+      "notes": "Zoom H2n · a11anm",
       "version": "AUD",
       "format": "FLAC"
     }
