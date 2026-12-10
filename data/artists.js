@@ -3278,7 +3278,7 @@ const ARTISTS = [
   {
     "id": "zwan",
     "name": "Zwan",
-    "showCount": 159,
+    "showCount": 160,
     "firstYear": 2001,
     "lastYear": 2003
   }
