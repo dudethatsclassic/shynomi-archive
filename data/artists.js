@@ -1976,7 +1976,7 @@ const ARTISTS = [
   {
     "id": "our-lady-peace",
     "name": "Our Lady Peace",
-    "showCount": 59,
+    "showCount": 60,
     "firstYear": 1995,
     "lastYear": 2026
   },
