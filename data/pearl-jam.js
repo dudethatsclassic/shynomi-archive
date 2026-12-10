@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "pearl-jam",
   "name": "Pearl Jam",
   "drive": "D",
-  "showCount": 1697,
+  "showCount": 1698,
   "firstYear": 1990,
   "lastYear": 2026,
   "years": [
@@ -3211,6 +3211,19 @@ const ARTIST_DATA = {
       "version": "TV",
       "format": "DVD",
       "textFile": "pj1992-09-10.tv.flac.txt"
+    },
+    {
+      "year": 1992,
+      "month": 9,
+      "day": 10,
+      "dateStr": "9-10-1992",
+      "city": "Los Angeles",
+      "state": "CA",
+      "location": "Los Angeles, CA",
+      "venue": "Park Plaza Hotel Ballrooom",
+      "notes": "Singles",
+      "version": "PRO #1",
+      "format": "DVD"
     },
     {
       "year": 1992,
