@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "butthole-surfers",
   "name": "Butthole Surfers",
   "drive": "E",
-  "showCount": 5,
+  "showCount": 6,
   "firstYear": 1985,
   "lastYear": 1996,
   "years": [
@@ -79,6 +79,19 @@ const ARTIST_DATA = {
       "version": "Silver CD",
       "format": "FLAC",
       "textFile": "1996-02-10 - Unknown City, Unknown Venue - Tejass - Live in Pepperland (Stryder LTD 026) [Silver].txt"
+    },
+    {
+      "year": 1996,
+      "month": 10,
+      "day": 4,
+      "dateStr": "10-4-1996",
+      "city": "San Francisco",
+      "state": "CA",
+      "location": "San Francisco, CA",
+      "venue": "The Fillmore",
+      "notes": "Schoeps CCM4's · blg",
+      "version": "AUD",
+      "format": "FLAC"
     }
   ]
 };
