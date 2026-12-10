@@ -2739,7 +2739,7 @@ const ARTISTS = [
   {
     "id": "teenage-fanclub",
     "name": "Teenage Fanclub",
-    "showCount": 22,
+    "showCount": 23,
     "firstYear": 1991,
     "lastYear": 2025
   },
