@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "chris-cornell",
   "name": "Chris Cornell",
   "drive": "F",
-  "showCount": 86,
+  "showCount": 88,
   "firstYear": 1999,
   "lastYear": 2019,
   "years": [
@@ -422,6 +422,19 @@ const ARTIST_DATA = {
       "format": "DVD"
     },
     {
+      "year": 2007,
+      "month": 12,
+      "day": 15,
+      "dateStr": "12-15-2007",
+      "city": "Mexico City",
+      "state": "MX",
+      "location": "Mexico City, MX",
+      "venue": "José Cuervo Salón",
+      "notes": "Sesiones · telehit",
+      "version": "PRO",
+      "format": "DVD"
+    },
+    {
       "year": 2008,
       "month": 10,
       "day": 29,
@@ -518,6 +531,19 @@ const ARTIST_DATA = {
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2009-05-30 - Landgraaf, The Netherlands - Pinkpop Festival [SBD].txt"
+    },
+    {
+      "year": 2009,
+      "month": 5,
+      "day": 30,
+      "dateStr": "5-30-2009",
+      "city": "Landgraaf",
+      "state": "Netherlands",
+      "location": "Landgraaf, Netherlands",
+      "venue": "Pinkpop Festival",
+      "notes": "TV-VHS · wdr · homie8",
+      "version": "PRO",
+      "format": "DVD"
     },
     {
       "year": 2009,
