@@ -24,7 +24,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Lounge Ax",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-01-09 - Chicago, IL - Lounge Ax [SBD].txt"
@@ -38,7 +38,7 @@ const ARTIST_DATA = {
       "state": "WA",
       "location": "Seattle, WA",
       "venue": "The Showbox",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-11-04 - Seattle, WA - The Showbox [SBD].txt"
@@ -52,7 +52,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Abbey Pub",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-09-15 - Chicago, IL - Abbey Pub [AUD].txt"
@@ -80,9 +80,9 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Abbey Pub",
-      "notes": "",
+      "notes": "Earthworks SR77s · unk",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2003-04-17 - Chicago, IL - Abbey Pub [AUD].txt"
     },
     {
@@ -94,7 +94,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "World Cafe WXPN",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2003-04-30 - Philadelphia, PA - World Cafe WXPN [FM].txt"
@@ -136,7 +136,7 @@ const ARTIST_DATA = {
       "state": "OR",
       "location": "Portland, OR",
       "venue": "Doug Fir Lounge",
-      "notes": "Core Sounds Cards · rob gronotte",
+      "notes": "Core Sound Cardioids · rob gronotte",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2022-08-05 - Portland, OR - Doug Fir Lounge (Core Sounds Cards) (rob gronotte) [AUD].txt"
@@ -150,7 +150,7 @@ const ARTIST_DATA = {
       "state": "DC",
       "location": "Washington, DC",
       "venue": "The Hamilton",
-      "notes": "Gefell MV400L-M41 · alex leary",
+      "notes": "Gefell MV400L/M41 · alex leary",
       "version": "AUD",
       "format": "FLAC 24"
     }
