@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "sevendust",
   "name": "Sevendust",
   "drive": "E",
-  "showCount": 72,
+  "showCount": 74,
   "firstYear": 1998,
   "lastYear": 2026,
   "years": [
@@ -19,6 +19,7 @@ const ARTIST_DATA = {
     2008,
     2009,
     2010,
+    2011,
     2012,
     2023,
     2024,
@@ -883,6 +884,32 @@ const ARTIST_DATA = {
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-07-23 - Knoxville, TN - Civic Coliseum (DPA 4061s) (geordy) [AUD].txt"
+    },
+    {
+      "year": 2011,
+      "month": 12,
+      "day": 30,
+      "dateStr": "12-30-2011",
+      "city": "Jacksonville",
+      "state": "FL",
+      "location": "Jacksonville, FL",
+      "venue": "Freebird Live",
+      "notes": "Panasonic MM-BSM7 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2011,
+      "month": 12,
+      "day": 31,
+      "dateStr": "12-31-2011",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "location": "Lake Buena Vista, FL",
+      "venue": "House of Blues",
+      "notes": "Panasonic MM-BSM7 · kevdogg",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2012,
