@@ -3166,7 +3166,7 @@ const ARTISTS = [
   {
     "id": "uncle-tupelo",
     "name": "Uncle Tupelo",
-    "showCount": 80,
+    "showCount": 81,
     "firstYear": 1988,
     "lastYear": 1994
   },
