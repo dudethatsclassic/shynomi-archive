@@ -36,11 +36,10 @@ const ARTIST_DATA = {
       "city": "Austin",
       "state": "TX",
       "location": "Austin, TX",
-      "venue": "SXSW",
-      "notes": "Electric · unk",
+      "venue": "Electric Lounge",
+      "notes": "SXSW · D7 · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1995-03-17 - Austin, TX - SXSW - Electric Lounge (unk) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1996,
@@ -51,7 +50,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Lounge Ax",
-      "notes": "WXRT FM · stonecutter",
+      "notes": "WXRT · stonecutter",
       "version": "FM",
       "format": "FLAC",
       "textFile": "1996-02-23 - Chicago, IL - Lounge Ax (WXRT FM) (stonecutter) [FM].txt"
@@ -121,7 +120,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "Great American Music Hall",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1996-06-26 - San Francisco, CA - Great American Music Hall [SBD].txt"
@@ -134,11 +133,10 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Lounge Ax",
-      "notes": "unk · with Soundcheck",
+      "venue": "Lounge Ax (with Soundcheck)",
+      "notes": "DAT(M) · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1996-12-31 - Chicago, IL - Lounge Ax (unk) (with Soundcheck) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1998,
@@ -149,7 +147,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "Theatre of the Living Arts",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-12-04 - Philadelphia, PA - Theatre of the Living Arts [SBD].txt"
@@ -163,7 +161,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "WNEW Idiot's Delight",
-      "notes": "stonecutter",
+      "notes": "DAT(M) · stonecutter",
       "version": "FM",
       "format": "FLAC",
       "textFile": "1998-12-06 - New York, NY - WNEW Idiot's Delight (stonecutter) [FM].txt"
@@ -177,7 +175,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "Paradise Rock Club",
-      "notes": "unk",
+      "notes": "Core Sound HEB · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1998-12-08 - Boston, MA - Paradise Rock Club (unk) [AUD].txt"
@@ -193,7 +191,7 @@ const ARTIST_DATA = {
       "venue": "The Metro",
       "notes": "unk",
       "version": "AUD",
-      "format": "",
+      "format": "FLAC",
       "textFile": "1998-12-11 - Chicago, IL - The Metro (unk) [AUD].txt"
     },
     {
@@ -205,7 +203,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "First Avenue",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-12-12 - Minneapolis, MN - First Avenue [SBD].txt"
@@ -219,7 +217,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Vic Theatre",
-      "notes": "Sonic Studios",
+      "notes": "Sonic Studios · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-09-19 - Chicago, IL - Vic Theatre (Sonic Studios) [AUD].txt"
@@ -233,7 +231,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Vic Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2006-09-19 - Chicago, IL - Vic Theatre [FM].txt"
@@ -247,7 +245,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Vic Theater",
-      "notes": "DPA 4060 · unk",
+      "notes": "DPA 4060 · dfc",
       "version": "AUD",
       "format": "FLAC 24"
     }
