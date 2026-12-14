@@ -1,0 +1,120 @@
+const ARTIST_DATA = {
+  "id": "olivia-rodrigo",
+  "name": "Olivia Rodrigo",
+  "drive": "E",
+  "showCount": 8,
+  "firstYear": 2022,
+  "lastYear": 2026,
+  "years": [
+    2022,
+    2024,
+    2025,
+    2026
+  ],
+  "shows": [
+    {
+      "year": 2022,
+      "month": 6,
+      "day": 25,
+      "dateStr": "6-25-2022",
+      "city": "Glastonbury",
+      "state": "UK",
+      "location": "Glastonbury, UK",
+      "venue": "Glastonbury Festival",
+      "notes": "Other · BBC",
+      "version": "WEB",
+      "format": "MKV"
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "day": 30,
+      "dateStr": "4-30-2024",
+      "city": "Dublin",
+      "state": "Ireland",
+      "location": "Dublin, Ireland",
+      "venue": "3Arena",
+      "notes": "Church Audio CA-14 · sabrewulf",
+      "version": "AUD",
+      "format": "FLAC 24"
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "day": 1,
+      "dateStr": "6-1-2024",
+      "city": "Berlin",
+      "state": "Germany",
+      "location": "Berlin, Germany",
+      "venue": "Uber Arena",
+      "notes": "CA-14 · unk",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "day": 13,
+      "dateStr": "8-13-2024",
+      "city": "Inglewood",
+      "state": "CA",
+      "location": "Inglewood, CA",
+      "venue": "Kia Forum",
+      "notes": "SP-CMC-4U · unk",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "day": 30,
+      "dateStr": "1-30-2025",
+      "city": "Inglewood",
+      "state": "CA",
+      "location": "Inglewood, CA",
+      "venue": "Intuit Dome",
+      "notes": "yt-dlp",
+      "version": "WEB",
+      "format": "MP4"
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "day": 6,
+      "dateStr": "6-6-2026",
+      "city": "Barcelona",
+      "state": "Spain",
+      "location": "Barcelona, Spain",
+      "venue": "Estrella Damm at Parc del Fòrum",
+      "notes": "youtube",
+      "version": "WEB",
+      "format": "MP4"
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "day": 26,
+      "dateStr": "9-26-2026",
+      "city": "Hartford",
+      "state": "CT",
+      "location": "Hartford, CT",
+      "venue": "Peoples Bank Arena",
+      "notes": "Schoeps MK41's · spitback",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "day": 22,
+      "dateStr": "10-22-2026",
+      "city": "Montreal",
+      "state": "QC",
+      "location": "Montreal, QC",
+      "venue": "Bell Centre",
+      "notes": "Insta360 Mic Pro · palm0014",
+      "version": "AUD",
+      "format": "FLAC 24"
+    }
+  ]
+};
