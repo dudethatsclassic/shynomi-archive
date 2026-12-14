@@ -22,10 +22,10 @@ const ARTIST_DATA = {
       "day": 20,
       "dateStr": "11-20-1996",
       "city": "Toronto",
-      "state": "Ontario",
-      "location": "Toronto, Ontario",
+      "state": "Canada",
+      "location": "Toronto, Canada",
       "venue": "C'est What",
-      "notes": "with Jay Bennett",
+      "notes": "with Jay Bennett · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1996-11-20 - Toronto, Ontario - C'est What (with Jay Bennett) [AUD].txt"
@@ -39,7 +39,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Lounge Ax",
-      "notes": "with Jay Bennett",
+      "notes": "with Jay Bennett · Oade Micro Mics · marksound",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-07-09 - Chicago, IL - Lounge Ax (with Jay Bennett) [AUD].txt"
@@ -53,7 +53,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Northampton, MA",
       "venue": "The Iron Horse",
-      "notes": "with Jay Bennett",
+      "notes": "with Jay Bennett · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-11-24 - Northampton, MA - The Iron Horse (with Jay Bennett) [AUD].txt"
@@ -67,7 +67,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Cambridge, MA",
       "venue": "The Middle East",
-      "notes": "with Jay Bennett",
+      "notes": "with Jay Bennett · robert",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-11-25 - Cambridge, MA - The Middle East (with Jay Bennett) [AUD].txt"
@@ -77,14 +77,13 @@ const ARTIST_DATA = {
       "month": 5,
       "day": 23,
       "dateStr": "5-23-1998",
-      "city": "Angel's Camp",
-      "state": "CA - Calaveras County Fairgrounds - (with Jay Bennett)",
-      "location": "Angel's Camp, CA - Calaveras County Fairgrounds - (with Jay Bennett)",
-      "venue": "",
-      "notes": "",
+      "city": "Angels Camp",
+      "state": "CA",
+      "location": "Angels Camp, CA",
+      "venue": "Calaveras County Fairgrounds",
+      "notes": "Mountain · with Jay Bennett · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1998-05-23 - Angel's Camp, CA - Calaveras County Fairgrounds - (with Jay Bennett) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -92,13 +91,12 @@ const ARTIST_DATA = {
       "day": 20,
       "dateStr": "1-20-2007",
       "city": "Dallas",
-      "state": "TX - The Grenada Theater (with Scott McCaughey)",
-      "location": "Dallas, TX - The Grenada Theater (with Scott McCaughey)",
-      "venue": "",
-      "notes": "",
+      "state": "TX",
+      "location": "Dallas, TX",
+      "venue": "The Granada Theater",
+      "notes": "with Scott McCaughey · Audix 1290 · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2007-01-20 - Dallas, TX - The Grenada Theater (with Scott McCaughey) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2017,
@@ -121,22 +119,21 @@ const ARTIST_DATA = {
       "city": "North Adams",
       "state": "MA",
       "location": "North Adams, MA",
-      "venue": "Joe's Field",
-      "notes": "Mass",
+      "venue": "Joe's Field, Mass MoCA",
+      "notes": "Beyerdynamic MC-930 · chris seremet",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2019-06-30 - North Adams, MA - Joe's Field - Solid Sound Festival [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2019,
-      "month": 7,
+      "month": 6,
       "day": 30,
-      "dateStr": "7-30-2019",
+      "dateStr": "6-30-2019",
       "city": "North Adams",
       "state": "MA",
       "location": "North Adams, MA",
-      "venue": "Joe's Field",
-      "notes": "Solid",
+      "venue": "Joe's Field, Mass MoCA",
+      "notes": "Solid · Beyerdynamic MC-930 · chris seremet",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -163,10 +160,9 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "North Adams, MA",
       "venue": "Joe's Field",
-      "notes": "MASS · Schoeps MK4V + CA-11 · musicjaime + manofstealth",
-      "version": "AUD",
-      "format": "FLAC 24",
-      "textFile": "2022-05-29 - North Adams, MA - Joe's Field - MASS MoCA (Schoeps MK4V + CA-11) (musicjaime + manofstealth) [MIX].txt"
+      "notes": "MASS · Schoeps MK4V · jim kelly, manofstealth",
+      "version": "MIX",
+      "format": "FLAC 24"
     },
     {
       "year": 2024,
@@ -176,11 +172,10 @@ const ARTIST_DATA = {
       "city": "North Adams",
       "state": "MA",
       "location": "North Adams, MA",
-      "venue": "Joe's Field MASS MoCA",
-      "notes": "Schoeps MK4V+SP-BMC-12 · jim kelly",
+      "venue": "Joe's Field, MASS MoCA",
+      "notes": "Schoeps MK4V · jim kelly, manofstealth",
       "version": "MIX",
-      "format": "FLAC 24",
-      "textFile": "2024-06-30 - North Adams, MA - Joe's Field MASS MoCA (Schoeps MK4V+SP-BMC-12) (jim kelly) [MIX24].txt"
+      "format": "FLAC 24"
     }
   ]
 };
