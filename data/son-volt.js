@@ -46,11 +46,10 @@ const ARTIST_DATA = {
       "city": "Northampton",
       "state": "MA",
       "location": "Northampton, MA",
-      "venue": "Pearl Street Ballroom (Zoom H2) (bcc32065) (2025 remaster) [",
-      "notes": "",
+      "venue": "Pearl Street Ballroom",
+      "notes": "Zoom H2 · bcc32065 · 2025 remaster",
       "version": "AUD",
-      "format": "FLAC 24",
-      "textFile": "2009-09-19 - Northampton, MA - Pearl Street Ballroom (Zoom H2) (bcc32065) (2025 remaster) [AUD24].txt"
+      "format": "FLAC 24"
     }
   ]
 };
