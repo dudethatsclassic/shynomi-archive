@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "uncle-tupelo",
   "name": "Uncle Tupelo",
   "drive": "E",
-  "showCount": 79,
+  "showCount": 80,
   "firstYear": 1988,
   "lastYear": 1994,
   "years": [
@@ -24,9 +24,9 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "Blue Note",
-      "notes": "",
+      "notes": "DAT(M) · unk",
       "version": "SBD",
-      "format": "FLAC"
+      "format": "SHN"
     },
     {
       "year": 1988,
@@ -36,8 +36,8 @@ const ARTIST_DATA = {
       "city": "Columbia",
       "state": "MO",
       "location": "Columbia, MO",
-      "venue": "Blue Note",
-      "notes": "shane stacy",
+      "venue": "The Blue Note",
+      "notes": "SBD(M) · shane stacy",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -50,7 +50,20 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Cicero's",
-      "notes": "",
+      "notes": "unk",
+      "version": "SBD",
+      "format": "SHN"
+    },
+    {
+      "year": 1989,
+      "month": 8,
+      "day": 25,
+      "dateStr": "8-25-1989",
+      "city": "St. Louis",
+      "state": "MO",
+      "location": "St. Louis, MO",
+      "venue": "Cicero's Basement Bar",
+      "notes": "SBD(M) · unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -62,22 +75,9 @@ const ARTIST_DATA = {
       "city": "St. Louis",
       "state": "MO",
       "location": "St. Louis, MO",
-      "venue": "Cicero's",
-      "notes": "",
+      "venue": "Ciceros",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC"
-    },
-    {
-      "year": 1989,
-      "month": 8,
-      "day": 25,
-      "dateStr": "8-25-1989",
-      "city": "St. Louis",
-      "state": "MO",
-      "location": "St. Louis, MO",
-      "venue": "Cicero's",
-      "notes": "shane stacy",
-      "version": "SBD",
       "format": "FLAC"
     },
     {
@@ -88,8 +88,8 @@ const ARTIST_DATA = {
       "city": "St. Louis",
       "state": "MO",
       "location": "St. Louis, MO",
-      "venue": "Cicero's",
-      "notes": "",
+      "venue": "Cicero's Basement Bar",
+      "notes": "SBD(M) · tim albert",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -102,7 +102,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "KCOU Studios",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC"
     },
@@ -111,11 +111,11 @@ const ARTIST_DATA = {
       "month": 7,
       "day": 18,
       "dateStr": "7-18-1990",
-      "city": "Live on Heat with John Hockenberry (NPR Radio)",
-      "state": "",
-      "location": "Live on Heat with John Hockenberry (NPR Radio)",
-      "venue": "",
-      "notes": "",
+      "city": "New York",
+      "state": "NY",
+      "location": "New York, NY",
+      "venue": "Heat w/John Hockenberry",
+      "notes": "NPR radio show · unk",
       "version": "FM",
       "format": "FLAC"
     },
@@ -128,7 +128,7 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "East Orange, NJ",
       "venue": "WFMU",
-      "notes": "Acoustic",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC"
     },
@@ -141,7 +141,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Off Broadway",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -154,7 +154,7 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Bloomington, IN",
       "venue": "Jake's",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -167,7 +167,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Chapel Hill, NC",
       "venue": "Cat's Cradle",
-      "notes": "",
+      "notes": "ANA(M) · caleb southern",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -179,8 +179,8 @@ const ARTIST_DATA = {
       "city": "St. Louis",
       "state": "MO",
       "location": "St. Louis, MO",
-      "venue": "Cicero's",
-      "notes": "Audio Technica",
+      "venue": "Cicero's Basement Bar",
+      "notes": "Audio Technica Stereo · unk",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -193,9 +193,9 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "KCOU Radio",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
-      "format": "FLAC"
+      "format": "SHN"
     },
     {
       "year": 1990,
@@ -206,7 +206,20 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "The Blue Note",
-      "notes": "",
+      "notes": "unk",
+      "version": "SBD",
+      "format": "SHN"
+    },
+    {
+      "year": 1991,
+      "month": 2,
+      "day": 16,
+      "dateStr": "2-16-1991",
+      "city": "Columbia",
+      "state": "MO",
+      "location": "Columbia, MO",
+      "venue": "The Blue Note (Upgrade)",
+      "notes": "DAT(M) · doug morris and gary busch",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -219,21 +232,8 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "The Blue Note",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC"
-    },
-    {
-      "year": 1991,
-      "month": 2,
-      "day": 16,
-      "dateStr": "2-16-1991",
-      "city": "Columbia",
-      "state": "MO",
-      "location": "Columbia, MO",
-      "venue": "The Blue Note",
-      "notes": "Upgrade",
-      "version": "",
       "format": "FLAC"
     },
     {
@@ -241,11 +241,11 @@ const ARTIST_DATA = {
       "month": 2,
       "day": 24,
       "dateStr": "2-24-1991",
-      "city": "Boston",
+      "city": "Cambridge",
       "state": "MA",
-      "location": "Boston, MA",
+      "location": "Cambridge, MA",
       "venue": "WMBR",
-      "notes": "Acoustic",
+      "notes": "Acoustic · unk",
       "version": "FM",
       "format": "FLAC"
     },
@@ -254,11 +254,24 @@ const ARTIST_DATA = {
       "month": 2,
       "day": 24,
       "dateStr": "2-24-1991",
-      "city": "Boston",
+      "city": "Cambridge",
       "state": "MA",
-      "location": "Boston, MA",
-      "venue": "88.1",
-      "notes": "",
+      "location": "Cambridge, MA",
+      "venue": "WMBR 88.1",
+      "notes": "unk",
+      "version": "FM",
+      "format": "FLAC 24"
+    },
+    {
+      "year": 1991,
+      "month": 2,
+      "day": 24,
+      "dateStr": "2-24-1991",
+      "city": "Cambridge",
+      "state": "MA",
+      "location": "Cambridge, MA",
+      "venue": "WMBR 88.1",
+      "notes": "FM(M) · unk",
       "version": "FM",
       "format": "FLAC 24"
     },
@@ -271,9 +284,9 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "KDHX Studios",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
-      "format": "FLAC"
+      "format": "SHN"
     },
     {
       "year": 1991,
@@ -284,9 +297,9 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Live at Mississippi",
-      "notes": "",
+      "notes": "DAT(M) · unk",
       "version": "AUD",
-      "format": "FLAC"
+      "format": "SHN"
     },
     {
       "year": 1991,
@@ -297,7 +310,7 @@ const ARTIST_DATA = {
       "state": "VA",
       "location": "Charlottesville, VA",
       "venue": "Trax",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -310,7 +323,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Lounge Ax",
-      "notes": "",
+      "notes": "Custom built stealth mics · jeff s",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -323,7 +336,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Cambridge, MA",
       "venue": "Charlie's Tap",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -336,7 +349,7 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Bloomington, IN",
       "venue": "Jake's",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -349,7 +362,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "Club Lingerie",
-      "notes": "JEMS 2021 transfer",
+      "notes": "rg",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -362,7 +375,7 @@ const ARTIST_DATA = {
       "state": "MS",
       "location": "Oxford, MS",
       "venue": "Lafayette's",
-      "notes": "",
+      "notes": "DAT(M) · unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -375,7 +388,7 @@ const ARTIST_DATA = {
       "state": "MS",
       "location": "Oxford, MS",
       "venue": "Lafayette's",
-      "notes": "mr pember",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
