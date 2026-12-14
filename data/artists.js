@@ -1008,6 +1008,13 @@ const ARTISTS = [
     "lastYear": 1999
   },
   {
+    "id": "gracie-abrams",
+    "name": "Gracie Abrams",
+    "showCount": 1,
+    "firstYear": 2025,
+    "lastYear": 2025
+  },
+  {
     "id": "green-day",
     "name": "Green Day",
     "showCount": 357,
@@ -1960,6 +1967,13 @@ const ARTISTS = [
     "lastYear": 2026
   },
   {
+    "id": "olivia-rodrigo",
+    "name": "Olivia Rodrigo",
+    "showCount": 8,
+    "firstYear": 2022,
+    "lastYear": 2026
+  },
+  {
     "id": "orgy",
     "name": "Orgy",
     "showCount": 1,
@@ -2403,7 +2417,7 @@ const ARTISTS = [
   {
     "id": "sevendust",
     "name": "Sevendust",
-    "showCount": 48,
+    "showCount": 74,
     "firstYear": 1998,
     "lastYear": 2026
   },
