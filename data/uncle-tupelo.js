@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "uncle-tupelo",
   "name": "Uncle Tupelo",
   "drive": "E",
-  "showCount": 80,
+  "showCount": 81,
   "firstYear": 1988,
   "lastYear": 1994,
   "years": [
@@ -401,7 +401,7 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Iowa City, IA",
       "venue": "Gabe's",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -414,7 +414,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "The Paradise",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -427,7 +427,7 @@ const ARTIST_DATA = {
       "state": "RI",
       "location": "Providence, RI",
       "venue": "Club Babyhead",
-      "notes": "",
+      "notes": "Sony PC-62 · phil h.",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -440,7 +440,7 @@ const ARTIST_DATA = {
       "state": "CT",
       "location": "New Haven, CT",
       "venue": "Toad's Place",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -453,7 +453,7 @@ const ARTIST_DATA = {
       "state": "OH",
       "location": "Columbus, OH",
       "venue": "Staches",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -466,7 +466,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Mississippi Nights",
-      "notes": "tennessee jed",
+      "notes": "ANA(M) · Realistic PZM · tennessee jed",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -479,7 +479,20 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Beloit, WI",
       "venue": "Beloit College",
-      "notes": "mr. pember upgrade",
+      "notes": "DAT(M) · unk",
+      "version": "SBD",
+      "format": "FLAC"
+    },
+    {
+      "year": 1992,
+      "month": 9,
+      "day": 11,
+      "dateStr": "9-11-1992",
+      "city": "Beloit",
+      "state": "WI",
+      "location": "Beloit, WI",
+      "venue": "Beloit College",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -492,7 +505,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Lounge Ax",
-      "notes": "",
+      "notes": "DAT(M) · Shure VP88 · jeff s.",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -505,7 +518,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Lounge Ax",
-      "notes": "jeff s.",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -517,8 +530,8 @@ const ARTIST_DATA = {
       "city": "Odense",
       "state": "Denmark",
       "location": "Odense, Denmark",
-      "venue": "Rocks",
-      "notes": "",
+      "venue": "Odense Rocks",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -531,7 +544,7 @@ const ARTIST_DATA = {
       "state": "Denmark",
       "location": "Copenhagen, Denmark",
       "venue": "Loppen",
-      "notes": "",
+      "notes": "Sony ECM-155 · unk",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -544,7 +557,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Frankfurt, Germany",
       "venue": "Batschkapp",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -556,8 +569,8 @@ const ARTIST_DATA = {
       "city": "Munich",
       "state": "Germany",
       "location": "Munich, Germany",
-      "venue": "Nachtwork",
-      "notes": "andreas · with interview",
+      "venue": "Nachtwerk",
+      "notes": "ANA(M) · andreas",
       "version": "FM",
       "format": "FLAC"
     },
