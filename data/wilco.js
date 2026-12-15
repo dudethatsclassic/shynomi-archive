@@ -3676,7 +3676,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Diego, CA",
       "venue": "4th and B",
-      "notes": "",
+      "notes": "Sony ECM-MS907 · dylan75",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-09-12 - San Diego, CA - 4th and B [AUD].txt"
@@ -3690,7 +3690,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Denver, CO",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2002-09-14 - Denver, CO - The Fillmore [SBD].txt"
@@ -3704,7 +3704,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "The Blue Note",
-      "notes": "",
+      "notes": "Roland UA-30 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-09-16 - Columbia, MO - The Blue Note [AUD].txt"
@@ -3717,11 +3717,10 @@ const ARTIST_DATA = {
       "city": "Austin",
       "state": "TX",
       "location": "Austin, TX",
-      "venue": "Mercury Entertainment",
-      "notes": "Jazz · SPSC · unk",
+      "venue": "Mercury Entertainment @ Jazz",
+      "notes": "Sound Professional Standard Cardioid · neil",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2002-09-27 - Austin, TX - Mercury Entertainment - Jazz (SPSC) (unk) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2002,
@@ -3729,10 +3728,10 @@ const ARTIST_DATA = {
       "day": 14,
       "dateStr": "10-14-2002",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
+      "state": "DC",
+      "location": "Washington, DC",
       "venue": "9:30 Club",
-      "notes": "",
+      "notes": "DPA 4022 · george wang",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-10-14 - Washington, D.C. - 930 Club [AUD].txt"
@@ -3743,13 +3742,12 @@ const ARTIST_DATA = {
       "day": 15,
       "dateStr": "10-15-2002",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
-      "venue": "9:30 Club",
-      "notes": "",
+      "state": "DC",
+      "location": "Washington, DC",
+      "venue": "930 Club",
+      "notes": "DPA 4022 · george wang",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2002-10-15 - Washington, D.C. - 930 Club [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2002,
@@ -3759,11 +3757,10 @@ const ARTIST_DATA = {
       "city": "Boston",
       "state": "MA",
       "location": "Boston, MA",
-      "venue": "The Orpheum",
-      "notes": "",
+      "venue": "Orpheum Theatre",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "2002-10-19 - Boston, MA - The Orpheum [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2002,
@@ -3774,7 +3771,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "The Electric Factory",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2002-10-22 - Philadelphia, PA - The Electric Factory [SBD].txt"
@@ -3788,7 +3785,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Ann Arbor, MI",
       "venue": "Michigan Theater",
-      "notes": "Core Binaural Mics · unk",
+      "notes": "Core Sound Binaurals · neil",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-10-25 - Ann Arbor, MI - Michigan Theater (Core Binaural Mics) (unk) [AUD].txt"
@@ -3802,7 +3799,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Champaign, IL",
       "venue": "University of IL at Urbana",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-10-27 - Champaign, IL - University of IL at Urbana [AUD].txt"
@@ -3816,7 +3813,7 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Nashville, TN",
       "venue": "The Ryman Auditorium",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2002-10-29 - Nashville, TN - The Ryman Auditorium [SBD].txt"
@@ -3830,7 +3827,7 @@ const ARTIST_DATA = {
       "state": "FL",
       "location": "Tampa, FL",
       "venue": "Tampa Theatre",
-      "notes": "",
+      "notes": "jim fiesler",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2002-11-02 - Tampa, FL - Tampa Theatre [SBD].txt"
@@ -3844,9 +3841,9 @@ const ARTIST_DATA = {
       "state": "FL",
       "location": "Gainesville, FL",
       "venue": "The Palace Theater",
-      "notes": "",
+      "notes": "Schoeps MK4 · kevin k.",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2002-11-03 - Gainesville, FL - The Palace Theater [AUD].txt"
     },
     {
@@ -3858,9 +3855,9 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "The Pageant",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2002-11-09 - St. Louis, MO - The Pageant [SBD].txt"
     },
     {
@@ -3872,7 +3869,7 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Iowa City, IA",
       "venue": "University of Iowa Memorial Union",
-      "notes": "Main",
+      "notes": "Main · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-11-10 - Iowa City, IA - University of Iowa Memorial Union - Main Lounge [AUD].txt"
