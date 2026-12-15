@@ -3153,7 +3153,7 @@ const ARTIST_DATA = {
       "state": "AZ",
       "location": "Phoenix, AZ",
       "venue": "The Cajun House",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-03-11 - Phoenix, AZ - The Cajun House [AUD].txt"
@@ -3167,7 +3167,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Anaheim, CA",
       "venue": "House of Blues",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2002-03-13- Anaheim, CA - House of Blues [SBD].txt"
@@ -3181,7 +3181,7 @@ const ARTIST_DATA = {
       "state": "NV",
       "location": "Las Vegas, NV",
       "venue": "House of Blues",
-      "notes": "ECM12 · luke freteluco",
+      "notes": "Sony ECM-12 · luke freteluco",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-03-14 - Las Vegas, NV - House of Blues (ECM12) (luke freteluco) [AUD].txt"
@@ -3208,11 +3208,10 @@ const ARTIST_DATA = {
       "city": "Los Angeles",
       "state": "CA",
       "location": "Los Angeles, CA",
-      "venue": "UCLA",
-      "notes": "All · Sony ECM12s · luke",
+      "venue": "Royce Hall, UCLA Campus",
+      "notes": "Sony ECM12s · luke",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2002-03-16 - Los Angeles, CA - Royce Hall - UCLA Campus (Sony ECM12s) (luke) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2002,
@@ -3223,7 +3222,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "UCLA",
-      "notes": "All",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC"
     },
@@ -3235,11 +3234,10 @@ const ARTIST_DATA = {
       "city": "Boulder",
       "state": "CO",
       "location": "Boulder, CO",
-      "venue": "University of CO at Boulder",
-      "notes": "Mackay",
+      "venue": "Macky Auditorium",
+      "notes": "University · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2002-03-19 - Boulder, CO - Mackay Auditorium - University of CO at Boulder [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2002,
@@ -3247,10 +3245,10 @@ const ARTIST_DATA = {
       "day": 21,
       "dateStr": "4-21-2002",
       "city": "Toronto",
-      "state": "Ontario",
-      "location": "Toronto, Ontario",
+      "state": "Canada",
+      "location": "Toronto, Canada",
       "venue": "Convocation Hall",
-      "notes": "",
+      "notes": "CSB · david klein",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-04-21 - Toronto, Ontario - Convocation Hall [AUD].txt"
@@ -3264,7 +3262,7 @@ const ARTIST_DATA = {
       "state": "RI",
       "location": "Providence, RI",
       "venue": "Lupo's Heartbreak Hotel",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-04-24 - Providence, RI - Lupo's Heartbreak Hotel [AUD].txt"
@@ -3278,7 +3276,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "Schenectady, NY",
       "venue": "Union College",
-      "notes": "Memorial",
+      "notes": "Memorial · unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2002-04-27 - Schenectady, NY - Union College - Memorial Chapel [SBD].txt"
@@ -3292,9 +3290,9 @@ const ARTIST_DATA = {
       "state": "MD",
       "location": "Towson, MD",
       "venue": "Recher Theatre",
-      "notes": "",
+      "notes": "Shure BG 4.0 · unk",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2002-04-28 - Towson, MD - Recher Theatre [AUD].txt"
     },
     {
@@ -3306,7 +3304,7 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "Manchester, England",
       "venue": "Manchester University Student Union",
-      "notes": "",
+      "notes": "Main · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-05-12 - Manchester, England - Manchester University Student Union [AUD].txt"
@@ -3333,11 +3331,10 @@ const ARTIST_DATA = {
       "city": "Hamburg",
       "state": "Germany",
       "location": "Hamburg, Germany",
-      "venue": "Gruenspan",
-      "notes": "MD · unk",
+      "venue": "Grünspan",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2002-05-16 - Hamburg, Germany - Gruenspan [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2002,
@@ -3347,22 +3344,21 @@ const ARTIST_DATA = {
       "city": "Hamburg",
       "state": "Germany",
       "location": "Hamburg, Germany",
-      "venue": "Gruenspan",
+      "venue": "Grünspan",
       "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "2002-05-16 - Hamburg, Germany - Gruenspan [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2002,
       "month": 5,
       "day": 17,
       "dateStr": "5-17-2002",
-      "city": "Koln",
+      "city": "Cologne",
       "state": "Germany",
-      "location": "Koln, Germany",
+      "location": "Cologne, Germany",
       "venue": "Prime Club",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2002-05-17 - Koln, Germany - Prime Club [SBD].txt"
@@ -3376,7 +3372,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Nurburgring, Germany",
       "venue": "Rock am Ring",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2002-05-18 - Nurburgring, Germany - Rock am Ring [SBD].txt"
@@ -3386,14 +3382,13 @@ const ARTIST_DATA = {
       "month": 5,
       "day": 19,
       "dateStr": "5-19-2002",
-      "city": "Nurnberg",
+      "city": "Nürnberg",
       "state": "Germany",
-      "location": "Nurnberg, Germany",
-      "venue": "Rock im Park Festival",
-      "notes": "",
+      "location": "Nürnberg, Germany",
+      "venue": "Frankenstadion",
+      "notes": "Rock · unk",
       "version": "FM",
-      "format": "FLAC",
-      "textFile": "2002-05-19 - Nurnberg, Germany - Rock im Park Festival [FM].txt"
+      "format": "FLAC"
     },
     {
       "year": 2002,
@@ -3415,10 +3410,10 @@ const ARTIST_DATA = {
       "day": 25,
       "dateStr": "5-25-2002",
       "city": "Utrecht",
-      "state": "The Netherlands",
-      "location": "Utrecht, The Netherlands",
+      "state": "Netherlands",
+      "location": "Utrecht, Netherlands",
       "venue": "Tivoli",
-      "notes": "",
+      "notes": "DAT(M) · OKM II · oecourt",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-05-25 - Utrecht, The Netherlands - Tivoli [AUD].txt"
@@ -3429,10 +3424,10 @@ const ARTIST_DATA = {
       "day": 26,
       "dateStr": "5-26-2002",
       "city": "Amsterdam",
-      "state": "The Netherlands",
-      "location": "Amsterdam, The Netherlands",
+      "state": "Netherlands",
+      "location": "Amsterdam, Netherlands",
       "venue": "Melkweg",
-      "notes": "",
+      "notes": "DAT(M) · OKM II · oecourt",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-05-26 - Amsterdam, The Netherlands - Melkweg [AUD].txt"
@@ -3443,10 +3438,10 @@ const ARTIST_DATA = {
       "day": 26,
       "dateStr": "5-26-2002",
       "city": "Amsterdam",
-      "state": "The Netherlands",
-      "location": "Amsterdam, The Netherlands",
+      "state": "Netherlands",
+      "location": "Amsterdam, Netherlands",
       "venue": "Melkweg",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2002-05-26 - Amsterdam, The Netherlands - Melkweg [FM].txt"
@@ -3457,10 +3452,10 @@ const ARTIST_DATA = {
       "day": 26,
       "dateStr": "5-26-2002",
       "city": "Amsterdam",
-      "state": "The Netherlands",
-      "location": "Amsterdam, The Netherlands",
+      "state": "Netherlands",
+      "location": "Amsterdam, Netherlands",
       "venue": "Melkweg",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2002-05-26 - Amsterdam, The Netherlands - Melkweg [SBD].txt"
@@ -3473,11 +3468,10 @@ const ARTIST_DATA = {
       "city": "Detroit",
       "state": "MI",
       "location": "Detroit, MI",
-      "venue": "WDET 101.9 FM",
-      "notes": "The",
+      "venue": "WDET 101.9",
+      "notes": "The · unk",
       "version": "FM",
-      "format": "FLAC",
-      "textFile": "2002-07-20 - Detroit, MI - WDET 101.9 - The Martin Bandyke Show [FM].txt"
+      "format": "FLAC"
     },
     {
       "year": 2002,
@@ -3488,7 +3482,7 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Atlanta, GA",
       "venue": "The Tabernacle",
-      "notes": "",
+      "notes": "AKG 483 · c.cage",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-07-25 - Atlanta, GA - The Tabernacle [AUD].txt"
@@ -3502,9 +3496,9 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "Orpheum Theatre",
-      "notes": "",
+      "notes": "Sound Professionals SPCMC16 · unk",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2002-07-30 - Minneapolis, MN - Orpheum Theatre [AUD].txt"
     },
     {
@@ -3526,12 +3520,12 @@ const ARTIST_DATA = {
       "day": 31,
       "dateStr": "8-31-2002",
       "city": "Vancouver",
-      "state": "BC",
-      "location": "Vancouver, BC",
+      "state": "Canada",
+      "location": "Vancouver, Canada",
       "venue": "Commodore Ballroom",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2002-08-31 - Vancouver, BC - Commodore Ballroom [SBD].txt"
     },
     {
@@ -3542,11 +3536,10 @@ const ARTIST_DATA = {
       "city": "Seattle",
       "state": "WA",
       "location": "Seattle, WA",
-      "venue": "Bumbershoot",
-      "notes": "",
+      "venue": "Seattle Center",
+      "notes": "Bumbershoot · unk",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "2002-09-02 - Seattle, WA - Bumbershoot [SBD].txt"
+      "format": "SHN"
     },
     {
       "year": 2002,
@@ -3557,9 +3550,9 @@ const ARTIST_DATA = {
       "state": "OR",
       "location": "Portland, OR",
       "venue": "Roseland Theatre",
-      "notes": "",
+      "notes": "MG200s · ian clark",
       "version": "MTX",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2002-09-03 - Portland, OR - Roseland Theatre [MTX].txt"
     },
     {
@@ -3571,7 +3564,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Warfield",
-      "notes": "DAT(M) · Schoeps CCM4 · unk · blg mastering",
+      "notes": "DAT(M) · Schoeps CCM4 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2002-09-06 - San Francisco, CA - The Warfield - DAT(M) (Schoeps CCM4) (unk) (blg mastering) [AUD].txt"
@@ -3585,7 +3578,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Warfield",
-      "notes": "SBD + Schoeps · blg mix",
+      "notes": "Schoeps · unk",
       "version": "MIX",
       "format": "FLAC",
       "textFile": "2002-09-07 - San Francisco, CA - The Warfield (SBD + Schoeps) (blg mix) [MIX].txt"
@@ -3613,7 +3606,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "John Anson Ford Theatre",
-      "notes": "SBD + Sony ECM-12 · anonymous + luke freteluco",
+      "notes": "Sony ECM-12 · anonymous + luke freteluco",
       "version": "MIX",
       "format": "FLAC",
       "textFile": "2002-09-09 - Los Angeles, CA - John Anson Ford Theatre (SBD + Sony ECM-12) (anonymous + luke freteluco) [MIX].txt"
@@ -3641,9 +3634,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Santa Monica, CA",
       "venue": "KCRW Studios",
-      "notes": "Morning",
+      "notes": "unk",
       "version": "FM",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2002-09-10 -  Santa Monica, CA - KCRW Studios - Morning Becomes Eclectic [FM].txt"
     },
     {
