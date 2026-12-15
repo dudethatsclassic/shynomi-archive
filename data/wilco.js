@@ -1736,15 +1736,15 @@ const ARTIST_DATA = {
       "textFile": "1998-12-31 - San Francisco, CA - The Fillmore - DAT(M) [SBD].txt"
     },
     {
-      "year": 1998,
+      "year": 1999,
       "month": 3,
       "day": 11,
-      "dateStr": "3-11-1998",
+      "dateStr": "3-11-1999",
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Tower Records",
-      "notes": "WXRT",
+      "venue": "Tower Records On N. Clark St.",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC"
     },
@@ -1756,11 +1756,10 @@ const ARTIST_DATA = {
       "city": "Hamburg",
       "state": "Germany",
       "location": "Hamburg, Germany",
-      "venue": "Gruenspan",
-      "notes": "",
+      "venue": "Grünspan",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1999-03-25 - Hamburg, Germany - Gruenspan [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1999,
@@ -1770,11 +1769,10 @@ const ARTIST_DATA = {
       "city": "London",
       "state": "UK",
       "location": "London, UK",
-      "venue": "Shepherd's Bush",
-      "notes": "",
+      "venue": "Shepherd's Bush Empire",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "1999-03-27 - London, UK - Shepherd's Bush [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1999,
@@ -1798,7 +1796,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Madison, WI",
       "venue": "Barrymore Theater",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-04-14 - Madison, WI - Barrymore Theater [SBD].txt"
@@ -1811,11 +1809,10 @@ const ARTIST_DATA = {
       "city": "Champaign",
       "state": "IL",
       "location": "Champaign, IL",
-      "venue": "Canopy Theater",
-      "notes": "",
+      "venue": "Canopy Theatre",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1999-04-15 - Champaign, IL - Canopy Theater [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1999,
@@ -1826,7 +1823,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Irving Plaza",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-04-20 - New York, NY - Irving Plaza [AUD].txt"
@@ -1840,10 +1837,9 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Irving Plaza",
-      "notes": "",
-      "version": "AUD",
-      "format": "DVD",
-      "textFile": "1999-04-21 - New York, NY - Irving Plaza [DVD].txt"
+      "notes": "unk",
+      "version": "DVD",
+      "format": "DVD"
     },
     {
       "year": 1999,
@@ -1854,9 +1850,9 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Irving Plaza",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "1999-04-21 - New York, NY - Irving Plaza [SBD].txt"
     },
     {
@@ -1868,7 +1864,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "Avalon Ballroom",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-04-23 - Boston, MA - Avalon Ballroom [AUD].txt"
@@ -1881,11 +1877,11 @@ const ARTIST_DATA = {
       "city": "Philadelphia",
       "state": "PA",
       "location": "Philadelphia, PA",
-      "venue": "TLA",
-      "notes": "",
+      "venue": "Theatre of the Living Arts",
+      "notes": "Schoeps CMC 441 · billydee",
       "version": "AUD",
       "format": "FLAC",
-      "textFile": "1999-04-26 - Philadelphia, PA - TLA [AUD].txt"
+      "textFile": "1999-04-26 - Philadelphia, PA - Theatre of the Living Arts - DAT(M) (Schoeps MK4V) (keytohwy) [AUD].txt"
     },
     {
       "year": 1999,
@@ -1910,10 +1906,24 @@ const ARTIST_DATA = {
       "state": "VA",
       "location": "Virginia Beach, VA",
       "venue": "The Abyss",
-      "notes": "",
+      "notes": "Schoeps MK4V · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-04-27 - Virginia Beach, VA - The Abyss [AUD].txt"
+    },
+    {
+      "year": 1999,
+      "month": 5,
+      "day": 7,
+      "dateStr": "5-7-1999",
+      "city": "Chicago",
+      "state": "IL",
+      "location": "Chicago, IL",
+      "venue": "Riviera Theatre",
+      "notes": "AKG 481 · unk",
+      "version": "MIX",
+      "format": "FLAC",
+      "textFile": "1999-05-07 - Chicago, IL - Riviera Theatre (SBD & AKG 481) [MIX].txt"
     },
     {
       "year": 1999,
@@ -1938,24 +1948,10 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Riviera Theatre",
-      "notes": "",
+      "notes": "feldott",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-05-07 - Chicago, IL - Riviera Theatre [SBD].txt"
-    },
-    {
-      "year": 1999,
-      "month": 5,
-      "day": 7,
-      "dateStr": "5-7-1999",
-      "city": "Chicago",
-      "state": "IL",
-      "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "SBD & AKG 481",
-      "version": "MIX",
-      "format": "FLAC",
-      "textFile": "1999-05-07 - Chicago, IL - Riviera Theatre (SBD & AKG 481) [MIX].txt"
     },
     {
       "year": 1999,
@@ -1965,11 +1961,10 @@ const ARTIST_DATA = {
       "city": "Grinnell",
       "state": "IA",
       "location": "Grinnell, IA",
-      "venue": "Grinnell College",
-      "notes": "Harris",
+      "venue": "Harris Center, Grinnell College",
+      "notes": "DAT(M) · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1999-05-08 - Grinnell, IA - Grinnell College - Harris Center [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1999,
@@ -1980,7 +1975,7 @@ const ARTIST_DATA = {
       "state": "WA",
       "location": "Seattle, WA",
       "venue": "King Cat Theater",
-      "notes": "",
+      "notes": "SBD(M) · unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-05-20 - Seattle, WA - King Cat Theater [SBD].txt"
@@ -2008,7 +2003,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "West Hollywood, CA",
       "venue": "House of Blues",
-      "notes": "blg mastering",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-05-24 - West Hollywood, CA - House of Blues (blg mastering) [SBD].txt"
@@ -2022,7 +2017,7 @@ const ARTIST_DATA = {
       "state": "Ireland",
       "location": "Dublin, Ireland",
       "venue": "Olympia Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-06-19 - Dublin, Ireland - Olympia Theatre [SBD].txt"
@@ -2036,7 +2031,7 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "London, England",
       "venue": "Earl's Court",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-06-23- London, England - Earl's Court [SBD].txt"
@@ -2050,7 +2045,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Frankfurt, Germany",
       "venue": "Festhalle",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-06-27 - Frankfurt, Germany - Festhalle [AUD].txt"
@@ -2064,7 +2059,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Berlin, Germany",
       "venue": "Columbia Fritz",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-06-29 - Berlin, Germany - Columbia Fritz [AUD].txt"
@@ -2078,7 +2073,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Bielefeld, Germany",
       "venue": "Hechelei",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-06-30 - Bielefeld, Germany - Hechelei [SBD].txt"
@@ -2092,7 +2087,7 @@ const ARTIST_DATA = {
       "state": "Denmark",
       "location": "Roskilde, Denmark",
       "venue": "Roskilde Festival",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-07-02 - Roskilde, Denmark - Roskilde Festival [AUD].txt"
@@ -2106,7 +2101,7 @@ const ARTIST_DATA = {
       "state": "Denmark",
       "location": "Roskilde, Denmark",
       "venue": "Roskilde Festival",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "1999-07-02 - Roskilde, UK - Roskilde Festival [FM] .txt"
@@ -2120,7 +2115,7 @@ const ARTIST_DATA = {
       "state": "Belgium",
       "location": "Werchter, Belgium",
       "venue": "Werchter Festival",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-07-03 - Werchter, Belgium - Werchter Festival [SBD].txt"
@@ -2134,23 +2129,10 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Stuttgart, Germany",
       "venue": "Roehre",
-      "notes": "",
+      "notes": "OKM II R · weizman",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "1999-07-07 - Stuttgart, Germany - Roehre [MTX].txt"
-    },
-    {
-      "year": 1999,
-      "month": 7,
-      "day": 8,
-      "dateStr": "7-8-1999",
-      "city": "Loreley",
-      "state": "Germany",
-      "location": "Loreley, Germany",
-      "venue": "Rockpalast",
-      "notes": "",
-      "version": "FM",
-      "format": "FLAC"
     },
     {
       "year": 1999,
@@ -2160,11 +2142,23 @@ const ARTIST_DATA = {
       "city": "Loreley",
       "state": "Germany",
       "location": "Loreley, Germany",
-      "venue": "Rockpalast Airbase",
-      "notes": "",
+      "venue": "Rockpalast",
+      "notes": "unk",
+      "version": "FM",
+      "format": "SHN"
+    },
+    {
+      "year": 1999,
+      "month": 7,
+      "day": 9,
+      "dateStr": "7-9-1999",
+      "city": "Loreley",
+      "state": "Germany",
+      "location": "Loreley, Germany",
+      "venue": "Rockpalast",
+      "notes": "unk",
       "version": "TV",
-      "format": "FLAC",
-      "textFile": "1999-07-09 - Loreley, Germany - Rockpalast [FM].txt"
+      "format": "SHN"
     },
     {
       "year": 1999,
