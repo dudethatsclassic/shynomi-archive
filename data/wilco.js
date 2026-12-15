@@ -49,7 +49,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Cicero's",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1994-11-17 - St. Louis, MO - Cicero's [SBD].txt"
@@ -63,7 +63,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "7th Street Entry",
-      "notes": "ANA(M?) · unk",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1994-11-21 - Minneapolis, MN - 7th Street Entry [AUD].txt"
@@ -77,35 +77,35 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Lounge Ax",
+      "notes": "Source 2 · CSB · mrpember",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "1994-11-23 - Chicago, IL - Lounge Ax [AUD] .txt"
+    },
+    {
+      "year": 1994,
+      "month": 11,
+      "day": 23,
+      "dateStr": "11-23-1994",
+      "city": "Chicago",
+      "state": "IL",
+      "location": "Chicago, IL",
+      "venue": "Lounge Ax",
+      "notes": "Shure VP88 · jeff s",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "1994-11-23 - Chicago, IL - Lounge Ax [AUD] .txt"
+    },
+    {
+      "year": 1994,
+      "month": 11,
+      "day": 23,
+      "dateStr": "11-23-1994",
+      "city": "Chicago",
+      "state": "IL",
+      "location": "Chicago, IL",
+      "venue": "Lounge Ax",
       "notes": "unk",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1994-11-23 - Chicago, IL - Lounge Ax [AUD] .txt"
-    },
-    {
-      "year": 1994,
-      "month": 11,
-      "day": 23,
-      "dateStr": "11-23-1994",
-      "city": "Chicago",
-      "state": "IL",
-      "location": "Chicago, IL",
-      "venue": "Lounge Ax",
-      "notes": "Shure VP88 · jeff s. master",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1994-11-23 - Chicago, IL - Lounge Ax [AUD] .txt"
-    },
-    {
-      "year": 1994,
-      "month": 11,
-      "day": 23,
-      "dateStr": "11-23-1994",
-      "city": "Chicago",
-      "state": "IL",
-      "location": "Chicago, IL",
-      "venue": "Lounge Ax",
-      "notes": "Source 2 · CSB · mr. pember master",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1994-11-23 - Chicago, IL - Lounge Ax [AUD] .txt"
@@ -133,7 +133,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Mississippi Nights",
-      "notes": "CSB · mrpember",
+      "notes": "DAT(M) · CSB · mrpember",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1994-12-23 - St. Louis, MO - Mississippi Nights (mrpember) [AUD].txt"
@@ -160,11 +160,10 @@ const ARTIST_DATA = {
       "city": "Ames",
       "state": "IA",
       "location": "Ames, IA",
-      "venue": "People's Bar & Grill",
-      "notes": "",
+      "venue": "People's Bar and Grill",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "1995-04-24 - Ames, IA - People's Bar and Grill [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1995,
@@ -175,7 +174,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Mississippi Nights",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-04-28 - St. Louis, MO - Mississippi Nights [SBD].txt"
@@ -245,7 +244,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Boulder, CO",
       "venue": "The Fox Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "",
       "format": "DVD",
       "textFile": "1995-05-23 - Boulder, CO - The Fox Theatre [DVD].txt"
@@ -287,7 +286,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "WMMR Studios",
-      "notes": "",
+      "notes": "DAT(M) · unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "1995-06-08a - Philadelphia, PA - WMMR Studios [FM].txt"
@@ -315,7 +314,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Tramps",
-      "notes": "",
+      "notes": "Sony WM-D3 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1995-06-09 - New York, NY - Tramps [AUD].txt"
@@ -329,7 +328,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Tramps",
-      "notes": "",
+      "notes": "Sony WM-D3 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1995-06-09 - New York, NY - Tramps [AUD].txt"
@@ -340,12 +339,12 @@ const ARTIST_DATA = {
       "day": 12,
       "dateStr": "6-12-1995",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
-      "venue": "9:30 Club",
-      "notes": "",
+      "state": "DC",
+      "location": "Washington, DC",
+      "venue": "930 Club",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC"
+      "format": "SHN"
     },
     {
       "year": 1995,
@@ -353,13 +352,12 @@ const ARTIST_DATA = {
       "day": 5,
       "dateStr": "7-5-1995",
       "city": "Cologne",
-      "state": "Germany - MTC (unk) (bobfather)",
-      "location": "Cologne, Germany - MTC (unk) (bobfather)",
-      "venue": "",
-      "notes": "",
+      "state": "Germany",
+      "location": "Cologne, Germany",
+      "venue": "MTC",
+      "notes": "bobfather",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1995-07-05 - Cologne, Germany - MTC (unk) (bobfather) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1995,
@@ -398,7 +396,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Winston-Salem, NC",
       "venue": "Ziggy's",
-      "notes": "",
+      "notes": "Sony MZR2 · stripeydave",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1995-07-28 - Winston-Salem, NC - Ziggy's [AUD].txt"
@@ -426,7 +424,7 @@ const ARTIST_DATA = {
       "state": "WV",
       "location": "Charleston, WV",
       "venue": "Mountain Stage",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-07-30 - Charleston, WV - Mountain Stage [SBD].txt"
@@ -440,7 +438,7 @@ const ARTIST_DATA = {
       "state": "VA",
       "location": "Richmond, VA",
       "venue": "Flood Zone",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-08-01 - Richmond, VA - Flood Zone [SBD].txt"
@@ -454,7 +452,7 @@ const ARTIST_DATA = {
       "state": "OH",
       "location": "Cincinnati, OH",
       "venue": "River Bend Music Center",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-08-17 - Cincinnati, OH - River Bend Music Center [SBD].txt"
@@ -468,7 +466,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "World Music Theater",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-08-18 - Chicago, IL - World Music Theater [SBD].txt"
@@ -482,7 +480,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Milwaukee, WI",
       "venue": "Marcus Amphitheater",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-08-19 - Milwaukee, WI - Marcus Amphitheater [SBD].txt"
@@ -496,7 +494,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "Mann Music Center",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-08-24 - Philadelphia, PA - Mann Music Center [SBD].txt"
@@ -510,7 +508,7 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Atlanta, GA",
       "venue": "Lakewood Amphitheater",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-08-27 - Atlanta, GA - Lakewood Amphitheater [SBD].txt"
@@ -524,7 +522,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Dallas, TX",
       "venue": "Starplex Amphitheater",
-      "notes": "",
+      "notes": "Horde · M · Sonic Studios DSM6 · chris milazzo",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1995-08-30 - Dallas, TX - Dallas, TX - Starplex Amphitheater [AUD].txt"
@@ -538,7 +536,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Mountain View, CA",
       "venue": "Shoreline Amphitheatre",
-      "notes": "unk · neekrive",
+      "notes": "neekrive",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -565,7 +563,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "First Avenue",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-09-09 - Minneaplis, MN - First Avenue [SBD].txt"
@@ -579,7 +577,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "First Avenue",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-09-10 - Minneapolis, MN - First Avenue [SBD].txt"
@@ -593,10 +591,9 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "The Courtyard",
-      "notes": "",
-      "version": "SBD",
-      "format": "FLAC",
-      "textFile": "1995-10-07 - Columbia, MO - THe Courtyard [SBD Replacement].txt"
+      "notes": "unk",
+      "version": "SBD Replacement",
+      "format": "FLAC"
     },
     {
       "year": 1995,
@@ -607,10 +604,10 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "The Courtyard",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "1995-10-07 - Columbia, MO - The Courtyard [SBD].txt"
+      "notes": "unk",
+      "version": "SBD",
+      "format": "SHN",
+      "textFile": "1995-10-07 - Columbia, MO - THe Courtyard [SBD Replacement].txt"
     },
     {
       "year": 1995,
@@ -621,7 +618,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Winston-Salem, NC",
       "venue": "Ziggy's",
-      "notes": "",
+      "notes": "Nakamichi 300's · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1995-10-20 - Winston-Salem, NC - Ziggy's [AUD].txt"
@@ -635,7 +632,7 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "Hoboken, NJ",
       "venue": "Maxwell's",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1995-10-25 - Hoboken, NJ - Maxwell's [SBD].txt"
@@ -661,11 +658,10 @@ const ARTIST_DATA = {
       "city": "New York",
       "state": "NY",
       "location": "New York, NY",
-      "venue": "Static Cable Radio Show",
-      "notes": "Prior to Irving show",
+      "venue": "Static Cable Radio Show (Prior to Irving show)",
+      "notes": "DAT(M) · unk",
       "version": "FM",
-      "format": "FLAC",
-      "textFile": "1995-10-26a - New York, NY - Static Cable Radio Show [FM].txt"
+      "format": "FLAC"
     },
     {
       "year": 1995,
@@ -676,7 +672,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "American Theater",
-      "notes": "",
+      "notes": "ANA(M) · Custom PZM Mics · robert",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1995-11-22 - St. Louis, MO - American Theater [AUD].txt"
@@ -703,11 +699,10 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Grant Park",
-      "notes": "",
+      "venue": "Petrillo Band Shell, Grant Park",
+      "notes": "unk",
       "version": "FM",
-      "format": "FLAC",
-      "textFile": "1996-07-04 - Chicago, IL - Grant Park [FM].txt"
+      "format": "FLAC"
     },
     {
       "year": 1996,
@@ -718,7 +713,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Irving Plaza",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1996-09-07 - New York, NY - Irving Plaza [AUD] .txt"
@@ -760,7 +755,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "Liberty Lunch",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1996-11-05 - Austin, TX - Liberty Lunch [SBD].txt"
@@ -770,11 +765,11 @@ const ARTIST_DATA = {
       "month": 11,
       "day": 11,
       "dateStr": "11-11-1996",
-      "city": "W. Hollywood",
+      "city": "West Hollywood",
       "state": "CA",
-      "location": "W. Hollywood, CA",
+      "location": "West Hollywood, CA",
       "venue": "The Troubadour",
-      "notes": "",
+      "notes": "Sony TCD-D3 · markp",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1996-11-11 - W. Hollywood, CA - The Troubadour [AUD].txt"
@@ -784,14 +779,13 @@ const ARTIST_DATA = {
       "month": 11,
       "day": 12,
       "dateStr": "11-12-1996",
-      "city": "W. Hollywood",
+      "city": "Los Angeles",
       "state": "CA",
-      "location": "W. Hollywood, CA",
+      "location": "Los Angeles, CA",
       "venue": "The Troubadour",
-      "notes": "",
-      "version": "preFM",
-      "format": "FLAC",
-      "textFile": "1996-11-12 - W. Hollywood, CA - The Troubadour [preFM].txt"
+      "notes": "unk",
+      "version": "PREFM",
+      "format": "FLAC"
     },
     {
       "year": 1996,
@@ -802,7 +796,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Santa Monica, CA",
       "venue": "KCRW Studios",
-      "notes": "Morning",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "1996-11-13 - Santa Monica, CA - KCRW Studios - Morning Becomes Eclectic [FM].txt"
@@ -816,10 +810,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "Great American Music Hall",
-      "notes": "DAT(M)",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1996-11-14 - San Francisco, CA - Great American Music Hall - DAT(M) [SBD].txt"
+      "notes": "DAT(M) · unk",
+      "version": "SBD",
+      "format": "FLAC"
     },
     {
       "year": 1996,
@@ -830,10 +823,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "Great American Music Hall",
-      "notes": "DAT(M)",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1996-11-15 - San Francisco, CA - Great American Music Hall - DAT(M) [SBD].txt"
+      "notes": "DAT(M) · unk",
+      "version": "SBD",
+      "format": "FLAC"
     },
     {
       "year": 1996,
@@ -844,7 +836,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Mercury Lounge",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1996-12-02 - New York, NY - Mercury Lounge [AUD].txt"
@@ -858,7 +850,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Cologne, Germany",
       "venue": "Luxor",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1996-12-06 - Cologne, Germany - Luxor [AUD].txt"
@@ -872,7 +864,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Berlin, Germany",
       "venue": "Loft",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1996-12-08 - Berlin, Germany - Loft [AUD].txt"
@@ -886,7 +878,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Hamburg, Germany",
       "venue": "Knust",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1996-12-09 - Hamburg, Germany - Knust [SBD].txt"
@@ -900,7 +892,7 @@ const ARTIST_DATA = {
       "state": "Denmark",
       "location": "Copenhagen, Denmark",
       "venue": "Loppen",
-      "notes": "",
+      "notes": "Sony WM-D3 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1996-12-10 - Copenhagen, Denmark - Loppen [AUD].txt"
@@ -911,10 +903,10 @@ const ARTIST_DATA = {
       "day": 14,
       "dateStr": "12-14-1996",
       "city": "Amsterdam",
-      "state": "The Netherlands",
-      "location": "Amsterdam, The Netherlands",
+      "state": "Netherlands",
+      "location": "Amsterdam, Netherlands",
       "venue": "Melkweg",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1996-12-14 - Amsterdam, The Netherlands - Melkweg [SBD].txt"
