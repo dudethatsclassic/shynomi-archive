@@ -1213,7 +1213,7 @@ const ARTISTS = [
   {
     "id": "jeff-tweedy",
     "name": "Jeff Tweedy",
-    "showCount": 247,
+    "showCount": 248,
     "firstYear": 1994,
     "lastYear": 2026
   },
