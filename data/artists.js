@@ -3243,7 +3243,7 @@ const ARTISTS = [
   {
     "id": "wilco",
     "name": "Wilco",
-    "showCount": 1282,
+    "showCount": 1283,
     "firstYear": 1994,
     "lastYear": 2026
   },
