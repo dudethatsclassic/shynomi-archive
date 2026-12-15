@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "wilco",
   "name": "Wilco",
   "drive": "E2",
-  "showCount": 1283,
+  "showCount": 1284,
   "firstYear": 1994,
   "lastYear": 2026,
   "years": [
@@ -2169,7 +2169,7 @@ const ARTIST_DATA = {
       "state": "Italy",
       "location": "Bologna, Italy",
       "venue": "Stadio Renato Dall'Ara",
-      "notes": "",
+      "notes": "Sony WM-D6C · zuma66",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-07-11 - Bologna, Italy - Stadio Renato Dall'Ara [AUD].txt"
@@ -2183,7 +2183,7 @@ const ARTIST_DATA = {
       "state": "Switzerland",
       "location": "Zurich, Switzerland",
       "venue": "Hallenstadion",
-      "notes": "zuma66",
+      "notes": "Aiwa CM30 · zuma66",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-07-14 - Zurich, Switzerland - Hallenstadion (zuma66) [AUD].txt"
@@ -2197,7 +2197,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "Antone's",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-08-15 - Austin, TX - Antone's [AUD].txt"
@@ -2210,11 +2210,10 @@ const ARTIST_DATA = {
       "city": "Tinley Park",
       "state": "IL",
       "location": "Tinley Park, IL",
-      "venue": "World Music Theatre",
-      "notes": "",
+      "venue": "New World Music Theatre",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1999-08-20 - Tinley Park, IL - New World Music Theatre [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1999,
@@ -2225,7 +2224,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Raleigh, NC",
       "venue": "Walnut Creek Amphitheatre",
-      "notes": "",
+      "notes": "Schoeps MK4V · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-08-27 - Raleigh, NC - Walnut Creek Amphitheatre [AUD].txt"
@@ -2253,9 +2252,10 @@ const ARTIST_DATA = {
       "state": "FL",
       "location": "St. Petersburg, FL",
       "venue": "Jannus Landing",
-      "notes": "",
-      "version": "",
-      "format": "FLAC"
+      "notes": "DAT(M) · steve washick",
+      "version": "SBD",
+      "format": "FLAC",
+      "textFile": "1999-08-31 - St. Petersburg, FL - Jannus Landing [SBD].txt"
     },
     {
       "year": 1999,
@@ -2266,7 +2266,7 @@ const ARTIST_DATA = {
       "state": "FL",
       "location": "St. Petersburg, FL",
       "venue": "Jannus Landing",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-08-31 - St. Petersburg, FL - Jannus Landing [SBD].txt"
@@ -2280,7 +2280,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Pontiac, MI",
       "venue": "Phoenix Amphitheatre",
-      "notes": "Arts,",
+      "notes": "Arts, · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-09-03 - Pontiac, MI - Phoenix Amphitheatre - Arts, Beats & Eats Festival [AUD].txt"
@@ -2294,7 +2294,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "3rd Annual Hideout Block Party",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-09-11 - Chicago, IL - 3rd Annual Hideout Block Party [SBD].txt"
@@ -2308,9 +2308,9 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Sessions at West 54th",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "1999-10-04 - New York, NY - Sessions at West 54th [SBD].txt"
     },
     {
@@ -2322,7 +2322,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Madison, WI",
       "venue": "Headliners",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1999-10-28 - Madison, WI - Headliners [AUD].txt"
@@ -2336,7 +2336,7 @@ const ARTIST_DATA = {
       "state": "OH",
       "location": "Cincinnati, OH",
       "venue": "Bogart's",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-11-05 - Cincinnati, OH - Bogart's [SBD].txt"
@@ -2350,7 +2350,7 @@ const ARTIST_DATA = {
       "state": "OH",
       "location": "Columbus, OH",
       "venue": "Newport Music Hall",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-11-06 - Columbus, OH - Newport Music Hall [SBD].txt"
@@ -2361,13 +2361,12 @@ const ARTIST_DATA = {
       "day": 16,
       "dateStr": "11-16-1999",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
-      "venue": "9:30 Club",
-      "notes": "",
+      "state": "DC",
+      "location": "Washington, DC",
+      "venue": "930 Club",
+      "notes": "keytohwy",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "1999-11-16 - Washington, D.C. - 930 Club [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1999,
@@ -2378,7 +2377,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "Trocadero Theater",
-      "notes": "",
+      "notes": "DAT(M) · billydee",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-11-19 - Philadelphia, PA - Trocadero Theater [SBD].txt"
@@ -2386,16 +2385,15 @@ const ARTIST_DATA = {
     {
       "year": 1999,
       "month": 11,
-      "day": 23,
-      "dateStr": "11-23-1999",
-      "city": "Detroit",
-      "state": "MI",
-      "location": "Detroit, MI",
-      "venue": "Majestic Theater",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "1999-11-23 - Detroit, MI - Majestic Theatre [AUD].txt"
+      "day": 22,
+      "dateStr": "11-22-1999",
+      "city": "Indianapolis",
+      "state": "IN",
+      "location": "Indianapolis, IN",
+      "venue": "Vogue Theater",
+      "notes": "unk",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 1999,
@@ -2406,10 +2404,23 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Detroit, MI",
       "venue": "Majestic Theater",
-      "notes": "",
+      "notes": "Shure KSM · nick71",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "1999-11-23 - Detroit, MI - Majestic Theater [MTX].txt"
+    },
+    {
+      "year": 1999,
+      "month": 11,
+      "day": 23,
+      "dateStr": "11-23-1999",
+      "city": "Detroit",
+      "state": "MI",
+      "location": "Detroit, MI",
+      "venue": "Majestic Theatre",
+      "notes": "Radio Shack condenser mics · unk",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 1999,
@@ -2420,7 +2431,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Riviera Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1999-12-31 - Chicago, IL - Riviera Theatre [SBD].txt"
@@ -2434,9 +2445,9 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "The Lounge Ax",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2000-01-09 - Chicago, IL - The Lounge Ax [SBD].txt"
     },
     {
@@ -2448,7 +2459,7 @@ const ARTIST_DATA = {
       "state": "LA",
       "location": "New Orleans, LA",
       "venue": "The Howlin' Wolf",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-04-28 - New Orleans, LA - The Howlin Wolf [SBD].txt"
@@ -2476,7 +2487,7 @@ const ARTIST_DATA = {
       "state": "ME",
       "location": "Camden, ME",
       "venue": "Camden Opera House",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-07-03 - Camden, ME - Camden Opera House [SBD] .txt"
@@ -2518,7 +2529,7 @@ const ARTIST_DATA = {
       "state": "CT",
       "location": "Danbury, CT",
       "venue": "Charles Ives Center for the Arts",
-      "notes": "unk",
+      "notes": "DAT(M) · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2000-07-08 - Danbury, CT - Charles Ives Center for the Arts (unk) [AUD].txt"
@@ -2531,11 +2542,10 @@ const ARTIST_DATA = {
       "city": "Vienna",
       "state": "VA",
       "location": "Vienna, VA",
-      "venue": "Wolf Trap",
-      "notes": "",
-      "version": "FM",
-      "format": "FLAC",
-      "textFile": "2000-07-10 - Vienna, VA - Wolf Trap [FM].txt"
+      "venue": "Filene Center at Wolf Trap",
+      "notes": "unk",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2000,
@@ -2547,9 +2557,9 @@ const ARTIST_DATA = {
       "location": "Vienna, VA",
       "venue": "Wolf Trap",
       "notes": "unk",
-      "version": "AUD",
+      "version": "FM",
       "format": "FLAC",
-      "textFile": "2000-07-10 - Vienna, VA - Filene Center at Wolf Trap (unk) [AUD].txt"
+      "textFile": "2000-07-10 - Vienna, VA - Wolf Trap [FM].txt"
     },
     {
       "year": 2000,
@@ -2560,7 +2570,7 @@ const ARTIST_DATA = {
       "state": "MD",
       "location": "Baltimore, MD",
       "venue": "Pier 6",
-      "notes": "",
+      "notes": "DAT(M) · unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-07-11 - Baltimore, MD - Pier 6 [SBD].txt"
@@ -2574,7 +2584,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Rochester Hills, MI",
       "venue": "Meadow Brook Music Festival",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-07-13 - Rochester Hills, MI - Meadow Brook Music Festival [SBD].txt"
@@ -2588,7 +2598,7 @@ const ARTIST_DATA = {
       "state": "WA",
       "location": "Seattle, WA",
       "venue": "Pier 62-63",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-07-27 - Seattle, WA - Pier 62-63 [SBD].txt"
@@ -2602,9 +2612,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2000-07-29 - San Francisco, CA - The Fillmore [AUD].txt"
     },
     {
@@ -2616,9 +2626,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2000-07-30 - San Francisco, CA - The Fillmore [AUD].txt"
     },
     {
@@ -2630,7 +2640,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-07-30 - San Francisco, CA - The Fillmore [SBD].txt"
@@ -2644,9 +2654,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2000-07-31 - San Francisco, CA - The Fillmore [AUD].txt"
     },
     {
@@ -2658,7 +2668,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "DAT(M) · Schoeps CCM4 · unk",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "2000-07-31 - San Francisco, CA - The Fillmore [MTX].txt"
@@ -2672,9 +2682,9 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Tribune Tower Plaza",
-      "notes": "",
+      "notes": "Rock · M · unk",
       "version": "SBD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2000-08-12 - Chicago, IL - Tribune Tower Plaza [SBD].txt"
     },
     {
@@ -2686,7 +2696,7 @@ const ARTIST_DATA = {
       "state": "MD",
       "location": "Towson, MD",
       "venue": "Recher Theatre",
-      "notes": "",
+      "notes": "DAT(M) · unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-09-15 - Towson, MD - Recher Theatre [SBD].txt"
@@ -2700,7 +2710,7 @@ const ARTIST_DATA = {
       "state": "CT",
       "location": "New Haven, CT",
       "venue": "Toad's Place",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-09-16 - New Haven, CT - Toad's Place [SBD].txt"
@@ -2714,7 +2724,21 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "Pennsauken, NJ",
       "venue": "Cooper River Park",
-      "notes": "Shoeps CMC4 · billydee",
+      "notes": "Schoeps CMC4/MK41 · billydee",
+      "version": "MIX",
+      "format": "FLAC",
+      "textFile": "2000-09-17 - Pennsauken, NJ - Cooper River Park (SBD+Schoeps CMC4) [MIX].txt"
+    },
+    {
+      "year": 2000,
+      "month": 9,
+      "day": 17,
+      "dateStr": "9-17-2000",
+      "city": "Pennsauken",
+      "state": "NJ",
+      "location": "Pennsauken, NJ",
+      "venue": "Cooper River Park",
+      "notes": "DAT(M) · Schoeps CMC4/MK41 · billydee",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2000-09-17 - Pennsauken, NJ - Cooper River Park [AUD].txt"
@@ -2728,24 +2752,10 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "Pennsauken, NJ",
       "venue": "Cooper River Park",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-09-17 - Pennsauken, NJ - Cooper River Park [SBD].txt"
-    },
-    {
-      "year": 2000,
-      "month": 9,
-      "day": 17,
-      "dateStr": "9-17-2000",
-      "city": "Pennsauken",
-      "state": "NJ",
-      "location": "Pennsauken, NJ",
-      "venue": "Cooper River Park",
-      "notes": "SBD+Schoeps CMC4",
-      "version": "MIX",
-      "format": "FLAC",
-      "textFile": "2000-09-17 - Pennsauken, NJ - Cooper River Park (SBD+Schoeps CMC4) [MIX].txt"
     },
     {
       "year": 2000,
@@ -2756,7 +2766,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Bowery Ballroom",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-09-18 - New York, NY - Bowery Ballroom [SBD].txt"
@@ -2770,7 +2780,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Madison, WI",
       "venue": "Barrymore Theater",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2000-11-16 - Madison, WI - Barrymore Theater [SBD].txt"
@@ -2812,7 +2822,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "First Avenue",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2000-11-18 - Minneapolis, MN - First Avenue [AUD].txt"
@@ -2826,7 +2836,7 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Iowa City, IA",
       "venue": "Union Bar",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2000-11-19 - Iowa City, IA - Union Bar [AUD].txt"
@@ -2840,7 +2850,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Riviera Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2000-11-22 - Chicago, IL - Riviera Theatre [FM].txt"
@@ -2854,7 +2864,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "First Avenue",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-06-29 - Minneapolis, MN - First Avenue [AUD].txt"
@@ -2868,7 +2878,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "First Avenue",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-06-30 - Minneapolis, MN - First Avenue [AUD].txt"
@@ -2882,7 +2892,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Grant Park",
-      "notes": "Petrillo",
+      "notes": "Petrillo · unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2001-07-04 - Chicago, IL - Grant Park - Petrillo Music Shell [FM].txt"
@@ -2896,10 +2906,9 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Dallas, TX",
       "venue": "Gypsy Tea Room",
-      "notes": "",
-      "version": "AUD #1",
-      "format": "FLAC",
-      "textFile": "2001-09-21 - Dallas, TX - Gypsy Tea Room [AUD1].txt"
+      "notes": "unk",
+      "version": "AUD1",
+      "format": "FLAC"
     },
     {
       "year": 2001,
@@ -2910,10 +2919,9 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Dallas, TX",
       "venue": "Gypsy Tea Room",
-      "notes": "",
-      "version": "AUD #2",
-      "format": "FLAC",
-      "textFile": "2001-09-21 - Dallas, TX - Gypsy Tea Room [AUD2].txt"
+      "notes": "unk",
+      "version": "AUD2",
+      "format": "FLAC"
     },
     {
       "year": 2001,
@@ -2924,7 +2932,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "Stubb's BBQ",
-      "notes": "",
+      "notes": "Sonics · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-09-22 - Austin, TX - Stubb's BBQ [AUD].txt"
@@ -2937,11 +2945,10 @@ const ARTIST_DATA = {
       "city": "Washington",
       "state": "DC",
       "location": "Washington, DC",
-      "venue": "9:30 Club",
-      "notes": "",
+      "venue": "930 Club",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "2001-09-26 - Washington, DC - 930 Club [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2001,
@@ -2952,7 +2959,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Town Hall",
-      "notes": "",
+      "notes": "Schoeps MK4V · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-09-27 - New York, NY - Town Hall [AUD].txt"
@@ -2966,7 +2973,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Town Hall",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-09-27 - New York, NY - Town Hall [AUD].txt"
@@ -2980,7 +2987,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "The Avalon",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-10-02 - Boston, MA - The Avalon [AUD].txt"
@@ -2994,7 +3001,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Detroit, MI",
       "venue": "Majestic Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2001-10-05 - Detroit, MI - Majestic Theatre [SBD].txt"
@@ -3008,7 +3015,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Riviera Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2001-11-24 - Chicago, IL - Riviera Theatre [SBD].txt"
@@ -3021,11 +3028,10 @@ const ARTIST_DATA = {
       "city": "Seattle",
       "state": "WA",
       "location": "Seattle, WA",
-      "venue": "Moore Theatre",
-      "notes": "",
+      "venue": "The Moore Theatre",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "2001-11-28 - Seattle, WA - The Moore Theatre [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2001,
@@ -3036,10 +3042,38 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-12-01 - San Francisco, CA - The Fillmore [AUD].txt"
+    },
+    {
+      "year": 2001,
+      "month": 12,
+      "day": 2,
+      "dateStr": "12-2-2001",
+      "city": "San Francisco",
+      "state": "CA",
+      "location": "San Francisco, CA",
+      "venue": "The Fillmore",
+      "notes": "SBD(M) · Schoeps · unk",
+      "version": "MIX",
+      "format": "FLAC",
+      "textFile": "2001-12-02 - San Francisco, CA - The Fillmore (SBD + Schoeps) (blg mix) [MIX].txt"
+    },
+    {
+      "year": 2001,
+      "month": 12,
+      "day": 2,
+      "dateStr": "12-2-2001",
+      "city": "San Francisco",
+      "state": "CA",
+      "location": "San Francisco, CA",
+      "venue": "The Fillmore",
+      "notes": "neekrive",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "2001-12-02 - San Francisco, CA - The Fillmore [AUD].txt"
     },
     {
       "year": 2001,
@@ -3058,41 +3092,13 @@ const ARTIST_DATA = {
     {
       "year": 2001,
       "month": 12,
-      "day": 2,
-      "dateStr": "12-2-2001",
-      "city": "San Francisco",
-      "state": "CA",
-      "location": "San Francisco, CA",
-      "venue": "The Fillmore",
-      "notes": "unk · neekrive",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2001-12-02 - San Francisco, CA - The Fillmore [AUD].txt"
-    },
-    {
-      "year": 2001,
-      "month": 12,
-      "day": 2,
-      "dateStr": "12-2-2001",
-      "city": "San Francisco",
-      "state": "CA",
-      "location": "San Francisco, CA",
-      "venue": "The Fillmore",
-      "notes": "SBD + Schoeps · blg mix",
-      "version": "MIX",
-      "format": "FLAC",
-      "textFile": "2001-12-02 - San Francisco, CA - The Fillmore (SBD + Schoeps) (blg mix) [MIX].txt"
-    },
-    {
-      "year": 2001,
-      "month": 12,
       "day": 3,
       "dateStr": "12-3-2001",
       "city": "San Francisco",
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "unk · neekrive",
+      "notes": "neekrive",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-12-03 - San Francisco, CA - The Fillmore [AUD].txt"
@@ -3106,7 +3112,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-12-03 - San Francisco, CA - The Fillmore [AUD].txt"
@@ -3133,7 +3139,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "El Rey Theatre",
-      "notes": "",
+      "notes": "marksounds",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2001-12-05 - Los Angeles, CA - El Rey Theatre [AUD].txt"
