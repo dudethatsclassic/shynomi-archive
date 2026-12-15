@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "wilco",
   "name": "Wilco",
   "drive": "E2",
-  "showCount": 1282,
+  "showCount": 1283,
   "firstYear": 1994,
   "lastYear": 2026,
   "years": [
@@ -920,7 +920,7 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Bloomington, IN",
       "venue": "Mars",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-01-29 - Bloomington, IN - Mars [AUD].txt"
@@ -934,9 +934,9 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Mississippi Nights",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "1997-01-31 - St. Louis, MO - Mississippi Nights [SBD].txt"
     },
     {
@@ -948,7 +948,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Mississippi Nights",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-02-01 - St. Louis, MO - Mississippi Nights [SBD].txt"
@@ -962,7 +962,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Madison, WI",
       "venue": "Barrymore Theater",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-02-04 - Madison, WI - Barrymore Theater [AUD].txt"
@@ -976,7 +976,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Palatine, IL",
       "venue": "Harper College",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-02-05 - Palatine, IL - Harper College [SBD].txt"
@@ -990,7 +990,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "Trocadero",
-      "notes": "",
+      "notes": "DAT(M) · Schoeps CMC4/MK41 · billydee",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-02-14 - Philadelphia, PA - Trocadero [AUD].txt"
@@ -1003,11 +1003,10 @@ const ARTIST_DATA = {
       "city": "Philadelphia",
       "state": "PA",
       "location": "Philadelphia, PA",
-      "venue": "Trocadero",
-      "notes": "",
+      "venue": "Trocadero Theatre",
+      "notes": "unk",
       "version": "FM",
-      "format": "FLAC",
-      "textFile": "1997-02-14 - Philadelphia, PA - Trocadero [FM].txt"
+      "format": "FLAC"
     },
     {
       "year": 1997,
@@ -1018,7 +1017,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Irving Plaza",
-      "notes": "",
+      "notes": "Schoeps CMC4/MK41 · billydee",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-02-15 - New York, NY - Irving Plaza - HBO Reverb [DVD].txt"
@@ -1032,7 +1031,20 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Irving Plaza",
-      "notes": "",
+      "notes": "HBO · unk",
+      "version": "",
+      "format": "DVD"
+    },
+    {
+      "year": 1997,
+      "month": 2,
+      "day": 15,
+      "dateStr": "2-15-1997",
+      "city": "New York",
+      "state": "NY",
+      "location": "New York, NY",
+      "venue": "Irving Plaza",
+      "notes": "Schoeps · danlynch",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-02-15 - New York, NY - Irving Plaza - HBO Reverb [DVD].txt"
@@ -1046,24 +1058,9 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Irving Plaza",
-      "notes": "",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1997-02-15 - New York, NY - Irving Plaza - HBO Reverb [DVD].txt"
-    },
-    {
-      "year": 1997,
-      "month": 2,
-      "day": 15,
-      "dateStr": "2-15-1997",
-      "city": "New York",
-      "state": "NY",
-      "location": "New York, NY",
-      "venue": "Irving Plaza",
-      "notes": "",
-      "version": "AUD",
-      "format": "DVD",
-      "textFile": "1997-02-15 - New York, NY - Irving Plaza - HBO Reverb [DVD].txt"
+      "notes": "unk",
+      "version": "SBD",
+      "format": "FLAC"
     },
     {
       "year": 1997,
@@ -1074,7 +1071,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "Avalon",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-02-16 - Boston, MA - Avalon [AUD].txt"
@@ -1085,10 +1082,10 @@ const ARTIST_DATA = {
       "day": 18,
       "dateStr": "2-18-1997",
       "city": "Ottawa",
-      "state": "Ontario",
-      "location": "Ottawa, Ontario",
+      "state": "Canada",
+      "location": "Ottawa, Canada",
       "venue": "The Cave",
-      "notes": "",
+      "notes": "Audio Technica ATN55 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-02-18 - Ottawa, Ontario - The Cave [AUD].txt"
@@ -1099,41 +1096,13 @@ const ARTIST_DATA = {
       "day": 19,
       "dateStr": "2-19-1997",
       "city": "Toronto",
-      "state": "Ontario",
-      "location": "Toronto, Ontario",
+      "state": "Canada",
+      "location": "Toronto, Canada",
       "venue": "The Horseshoe Tavern",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "1997-02-19 - Toronto, Ontario - The Horseshoe Tavern [FM].txt"
-    },
-    {
-      "year": 1997,
-      "month": 2,
-      "day": 21,
-      "dateStr": "2-21-1997",
-      "city": "Detroit",
-      "state": "MI",
-      "location": "Detroit, MI",
-      "venue": "WNNX Studios",
-      "notes": "",
-      "version": "FM",
-      "format": "FLAC",
-      "textFile": "1997-02-21 - Detroit, MI - WNNX Studios [FM].txt"
-    },
-    {
-      "year": 1997,
-      "month": 2,
-      "day": 21,
-      "dateStr": "2-21-1997",
-      "city": "Detroit",
-      "state": "MI",
-      "location": "Detroit, MI",
-      "venue": "Majestic Theatre",
-      "notes": "",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1997-02-21 - Detroit, MI - Majestic Theater (Schoeps CMC54) (michael pfeil) [AUD].txt"
     },
     {
       "year": 1997,
@@ -1152,13 +1121,41 @@ const ARTIST_DATA = {
     {
       "year": 1997,
       "month": 2,
+      "day": 21,
+      "dateStr": "2-21-1997",
+      "city": "Detroit",
+      "state": "MI",
+      "location": "Detroit, MI",
+      "venue": "Majestic Theatre",
+      "notes": "unk",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "1997-02-21 - Detroit, MI - Majestic Theater (Schoeps CMC54) (michael pfeil) [AUD].txt"
+    },
+    {
+      "year": 1997,
+      "month": 2,
+      "day": 21,
+      "dateStr": "2-21-1997",
+      "city": "Detroit",
+      "state": "MI",
+      "location": "Detroit, MI",
+      "venue": "WNNX Studios",
+      "notes": "unk",
+      "version": "FM",
+      "format": "FLAC",
+      "textFile": "1997-02-21 - Detroit, MI - WNNX Studios [FM].txt"
+    },
+    {
+      "year": 1997,
+      "month": 2,
       "day": 28,
       "dateStr": "2-28-1997",
       "city": "Columbia",
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "The Blue Note",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-02-28 - Columbia, MO - The Blue Note [SBD].txt"
@@ -1172,7 +1169,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Cologne, Germany",
       "venue": "Luxor",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-03-25 - Cologne, Germany - Luxor [AUD].txt"
@@ -1186,10 +1183,9 @@ const ARTIST_DATA = {
       "state": "Belgium",
       "location": "Brussels, Belgium",
       "venue": "Ancienne Belgique",
-      "notes": "",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1997-03-28 - Brussels, Belgium - Ancienne Belgique [SBD].txt"
+      "notes": "unk",
+      "version": "SBD",
+      "format": "FLAC"
     },
     {
       "year": 1997,
@@ -1197,10 +1193,10 @@ const ARTIST_DATA = {
       "day": 31,
       "dateStr": "3-31-1997",
       "city": "Amsterdam",
-      "state": "Holland",
-      "location": "Amsterdam, Holland",
+      "state": "Netherlands",
+      "location": "Amsterdam, Netherlands",
       "venue": "Melkweg",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-03-31 - Amsterdam, Holland - Melkweg [AUD].txt"
@@ -1214,7 +1210,7 @@ const ARTIST_DATA = {
       "state": "Norway",
       "location": "Oslo, Norway",
       "venue": "Rockefeller",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-04-04 - Oslo, Norway - Rockefeller [AUD].txt"
@@ -1227,11 +1223,10 @@ const ARTIST_DATA = {
       "city": "London",
       "state": "UK",
       "location": "London, UK",
-      "venue": "Shepherd's Bush Empire *I've Seen Worse",
-      "notes": "",
+      "venue": "Shepherd's Bush Empire",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "1997-04-13 - London, UK - Shepherd's Bush Empire - I've Seen Worse [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1997,
@@ -1241,11 +1236,10 @@ const ARTIST_DATA = {
       "city": "New York",
       "state": "NY",
       "location": "New York, NY",
-      "venue": "Sony Studios",
-      "notes": "VH1",
+      "venue": "Sony Studios At West 54th Street",
+      "notes": "VH1 · unk",
       "version": "TV",
-      "format": "FLAC",
-      "textFile": "1997-04-24 - New York, NY - Sony Studios - VH1 Hard Rock Live [TV].txt"
+      "format": "FLAC"
     },
     {
       "year": 1997,
@@ -1256,7 +1250,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-05-09 - San Francisco, CA - The Fillmore [SBD].txt"
@@ -1270,7 +1264,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-05-10 - San Francisco, CA - The Fillmore [SBD].txt"
@@ -1284,7 +1278,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "El Rey Theater",
-      "notes": "",
+      "notes": "DAT(M) · unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-05-13 - Los Angeles, CA - El Rey Theater [SBD].txt"
@@ -1298,7 +1292,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Boulder, CO",
       "venue": "Fox Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-05-18 - Boulder, CO - Fox Theatre [SBD].txt"
@@ -1312,10 +1306,10 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Riviera Theater",
-      "notes": "",
-      "version": "",
+      "notes": "unk",
+      "version": "MTX",
       "format": "FLAC",
-      "textFile": "1997-05-23 - Chicago, IL - Riviera Theater [SBD].txt"
+      "textFile": "1997-05-23 - Chicago, IL - Riviera Theater [MTX].txt"
     },
     {
       "year": 1997,
@@ -1326,10 +1320,9 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Riviera Theater",
-      "notes": "",
-      "version": "MTX",
-      "format": "FLAC",
-      "textFile": "1997-05-23 - Chicago, IL - Riviera Theater [MTX].txt"
+      "notes": "unk",
+      "version": "SBD",
+      "format": "FLAC"
     },
     {
       "year": 1997,
@@ -1355,7 +1348,7 @@ const ARTIST_DATA = {
       "venue": "Le Bar Bat",
       "notes": "Jonny Lang, Big Head Todd ATM",
       "version": "Silver CD",
-      "format": "",
+      "format": "FLAC",
       "textFile": "1997-06-07 - Manhattan, NY - Le Bar Bat (Jonny Lang, Big Head Todd ATM) [Silver].txt"
     },
     {
@@ -1367,7 +1360,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "Darien Lakes, NY",
       "venue": "Darien Lake Performing Arts Center",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-07-30  - Darien Lakes, NY - Darien Lake Performing Arts Center [AUD].txt"
@@ -1381,7 +1374,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Berkeley, CA",
       "venue": "KFOG Fantasy Studios",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "1997-09-04 - Berkeley, CA - KFOG Fantasy Studios [FM].txt"
@@ -1395,7 +1388,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "The Backyard",
-      "notes": "",
+      "notes": "marcsound cardoids · markp",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-09-14 - Austin, TX - The Backyard [AUD].txt"
@@ -1409,7 +1402,7 @@ const ARTIST_DATA = {
       "state": "SC",
       "location": "Charleston, SC",
       "venue": "Brittlebank Park",
-      "notes": "WAVF Festival",
+      "notes": "WAVF Festival · unk",
       "version": "SBD",
       "format": "SHN",
       "textFile": "1997-10-19 - Charleston, SC - Brittlebank Park (WAVF Festival) [SBD].txt"
@@ -1423,7 +1416,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "First Avenue",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-10-29 - Minneapolis, MN - First Avenue [SBD].txt"
@@ -1437,7 +1430,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "First Avenue",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-10-30 - Minneapolis, MN - First Avenue [SBD].txt"
@@ -1451,7 +1444,7 @@ const ARTIST_DATA = {
       "state": "KS",
       "location": "Lawrence, KS",
       "venue": "The Granada",
-      "notes": "",
+      "notes": "john frank",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1997-11-03 - Lawrence, KS - The Granada [AUD].txt"
@@ -1465,7 +1458,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "The Blue Note",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-11-04 - Columbia, MO - The Blue Note [SBD].txt"
@@ -1479,7 +1472,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "Liberty Lunch",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1997-11-07 - Austin, TX - Liberty Lunch [SBD].txt"
@@ -1493,7 +1486,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Lounge Ax",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "1998-06-12 - Chicago, IL - Lounge Ax [AUD].txt"
@@ -1503,14 +1496,13 @@ const ARTIST_DATA = {
       "month": 6,
       "day": 13,
       "dateStr": "6-13-1998",
-      "city": "Randall's Island",
+      "city": "New York",
       "state": "NY",
-      "location": "Randall's Island, NY",
-      "venue": "Fleadh Festival",
-      "notes": "",
+      "location": "New York, NY",
+      "venue": "Randalls Island",
+      "notes": "Fleadh · unk",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "1998-06-13 - Randalls Island, NY - Fleadh Festival [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1998,
@@ -1521,7 +1513,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Jose, CA",
       "venue": "Spartan Stadium",
-      "notes": "",
+      "notes": "Fleadh · Sony TCD-D100 · markp",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "1998-06-26 - San Jose, CA - Spartan Stadium [MTX].txt"
@@ -1535,7 +1527,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Jose, CA",
       "venue": "Spartan Stadium",
-      "notes": "Fleadh",
+      "notes": "Fleadh · unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-06-28 - San Jose, CA - Spartan Stadium - Fleadh Festival [MTX].txt"
@@ -1549,10 +1541,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Jose, CA",
       "venue": "Spartan Stadium",
-      "notes": "Fleadh",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "1998-06-28 - San Jose, CA - Spartan Stadium - Fleadh Festival [SBD].txt"
+      "notes": "San · Marcsounds · markp",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 1998,
@@ -1563,7 +1554,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Milwaukee, WI",
       "venue": "Summerfest",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-07-04 - Milwaukee, WI - Summerfest [SBD].txt"
@@ -1591,7 +1582,7 @@ const ARTIST_DATA = {
       "state": "OR",
       "location": "North Plains, OR",
       "venue": "Horning's Hideout",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-08-30 - North Plains, OR - Horning's Hideout [SBD].txt"
@@ -1605,7 +1596,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Rockford, IL",
       "venue": "On the Waterfront Festival",
-      "notes": "",
+      "notes": "marke, mikeyd",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-09-04 - Rockford, IL - On the Waterfront Festival [SBD].txt"
@@ -1632,7 +1623,7 @@ const ARTIST_DATA = {
       "state": "KS",
       "location": "Lawrence, KS",
       "venue": "Clinton Lake State Park",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-09-12 - Lawrence, KS - Clinton Lake State Park [SBD].txt"
@@ -1646,10 +1637,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "Greek Theatre",
-      "notes": "Newport",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "1998-09-20 - Los Angeles, CA - Greek Theatre - Newport Folk Festival [MTX].txt"
+      "notes": "Sony TCD-D100 · markp",
+      "version": "MTX2",
+      "format": "FLAC"
     },
     {
       "year": 1998,
@@ -1660,10 +1650,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "Greek Theatre",
-      "notes": "Newport",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "1998-09-20 - Los Angeles, CA - Greek Theatre - Newport Folk Festival [MTX].txt"
+      "notes": "Newport · Sony TCD-D100 · markp",
+      "version": "MTX3",
+      "format": "FLAC"
     },
     {
       "year": 1998,
@@ -1674,10 +1663,9 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "Greek Theatre",
-      "notes": "Newport",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "1998-09-20 - Los Angeles, CA - Greek Theatre - Newport Folk Festival [MTX].txt"
+      "notes": "Sony TCD-D100 · markp",
+      "version": "MTX",
+      "format": "FLAC"
     },
     {
       "year": 1998,
@@ -1688,10 +1676,23 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "Greek Theatre",
-      "notes": "Newport",
+      "notes": "Newport · unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-09-20 - Los Angeles, CA - Greek Theatre - Newport Folk Festival [SBD].txt"
+    },
+    {
+      "year": 1998,
+      "month": 9,
+      "day": 20,
+      "dateStr": "9-20-1998",
+      "city": "Los Angeles",
+      "state": "CA",
+      "location": "Los Angeles, CA",
+      "venue": "Greek Theatre",
+      "notes": "Sony TCD-D100 · markp",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 1998,
@@ -1701,11 +1702,10 @@ const ARTIST_DATA = {
       "city": "Tinley Park",
       "state": "IL",
       "location": "Tinley Park, IL",
-      "venue": "World Music Theater",
-      "notes": "",
+      "venue": "World Music Theatre",
+      "notes": "unk",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "1998-10-03 - Tinley Park, IL - World Music Theatre [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 1998,
@@ -1716,7 +1716,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-12-30 - San Francisco, CA - The Fillmore [SBD].txt"
@@ -1730,7 +1730,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "DAT(M)",
+      "notes": "DAT(M) · unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "1998-12-31 - San Francisco, CA - The Fillmore - DAT(M) [SBD].txt"
