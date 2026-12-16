@@ -15071,7 +15071,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Chicago Theatre",
-      "notes": "",
+      "notes": "Tascam DR-07 · cajunjoe",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-02-23 - Chicago, IL - Chicago Theatre (DR-07) [AUD].txt"
@@ -15098,7 +15098,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Chicago Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2017-02-25 - Chicago, IL - Chicago Theatre [FM].txt"
@@ -15125,7 +15125,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Beacon Theatre",
-      "notes": "",
+      "notes": "AKG CK63 · bob hundertmark",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-03-18 - New York, NY - Beacon Theatre (CM-33) [AUD].txt"
@@ -15139,7 +15139,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Beacon Theatre",
-      "notes": "",
+      "notes": "Berliner CM-33 · opsopcopolis",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-03-18 - New York, NY - Beacon Theatre (CM-33) [AUD].txt"
@@ -15153,7 +15153,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Beacon Theatre",
-      "notes": "",
+      "notes": "AKG CK63 · bob hundertmark",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-03-19 - New York, NY - Beacon Theatre (CK63) [AUD].txt"
@@ -15167,7 +15167,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Beacon Theatre",
-      "notes": "",
+      "notes": "Microtech Gefell M210 · jon pasternak",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-03-21 - New York, NY - Beacon Theatre (Schoeps) [AUD].txt"
@@ -15181,7 +15181,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Beacon Theatre",
-      "notes": "",
+      "notes": "Schoeps CCM4V · z-man",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-03-21 - New York, NY - Beacon Theatre (Schoeps) [AUD].txt"
@@ -15205,13 +15205,12 @@ const ARTIST_DATA = {
       "day": 9,
       "dateStr": "6-9-2017",
       "city": "Vienna",
-      "state": "VA - Wolf Trap",
-      "location": "Vienna, VA - Wolf Trap",
-      "venue": "",
-      "notes": "",
+      "state": "VA",
+      "location": "Vienna, VA",
+      "venue": "Wolf Trap",
+      "notes": "DPA 4023 · alex leary",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2017-06-09 - Vienna, VA - Wolf Trap [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2017,
@@ -15222,7 +15221,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Rockford, IL",
       "venue": "Coronado Performing Arts Center",
-      "notes": "",
+      "notes": "Nokia Lumia 930 · eckythump",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-06-14 - Rockford, IL - Coronado Performing Arts Center [AUD].txt"
@@ -15236,7 +15235,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Milwaukee, WI",
       "venue": "Riverside Theater",
-      "notes": "",
+      "notes": "CA-11 · bersey",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-06-18 - Milwaukee, WI - Riverside Theater (CA-11) [AUD].txt"
@@ -15247,13 +15246,12 @@ const ARTIST_DATA = {
       "day": 23,
       "dateStr": "6-23-2017",
       "city": "North Adams",
-      "state": "MA - Mass MoCA - Joe's Field",
-      "location": "North Adams, MA - Mass MoCA - Joe's Field",
-      "venue": "",
-      "notes": "",
+      "state": "MA",
+      "location": "North Adams, MA",
+      "venue": "Mass MoCA",
+      "notes": "Joe's · AKG 460B · bob hundertmark",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2017-06-23 - North Adams, MA - Mass MoCA - Joe's Field (AKG 460B) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2017,
@@ -15274,13 +15272,12 @@ const ARTIST_DATA = {
       "day": 24,
       "dateStr": "6-24-2017",
       "city": "North Adams",
-      "state": "MA - Mass MoCA - Joe's Field",
-      "location": "North Adams, MA - Mass MoCA - Joe's Field",
-      "venue": "",
-      "notes": "",
+      "state": "MA",
+      "location": "North Adams, MA",
+      "venue": "Mass MoCA",
+      "notes": "Joe's · AKG CK63 · bob hundertmark",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2017-06-24 - North Adams, MA - Mass MoCA - Joe's Field (AKG CK63) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2017,
@@ -15304,7 +15301,7 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "Camden, NJ",
       "venue": "BB&T Pavilion",
-      "notes": "",
+      "notes": "Shure Beta 98s · jerseyboy",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-07-28 - Camden, NJ - BB&T Pavilion [AUD].txt"
@@ -15318,7 +15315,7 @@ const ARTIST_DATA = {
       "state": "RI",
       "location": "Newport, RI",
       "venue": "Newport Folk Festival",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2017-07-29 - Newport, RI - Newport Folk Festival [FM].txt"
@@ -15332,7 +15329,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Denver, CO",
       "venue": "River North Neighborhood",
-      "notes": "Velorama",
+      "notes": "Velorama · Tascam PE-120 · billydee",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-08-11 - Denver, CO - River North Neighborhood - Velorama Music Festival [AUD].txt"
@@ -15346,7 +15343,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Irving, TX",
       "venue": "Toyota Music Factory",
-      "notes": "The",
+      "notes": "The · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-10-03 - Irving, TX - Toyoto Music Factory - The Pavilion [AUD].txt"
@@ -15360,7 +15357,7 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Atlanta, GA",
       "venue": "Fox Theatre",
-      "notes": "",
+      "notes": "DPA 4023 · george wang",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-10-08 - Atlanta, GA - Fox Theatre (DPA 4023) [AUD].txt"
@@ -15370,25 +15367,24 @@ const ARTIST_DATA = {
       "month": 10,
       "day": 9,
       "dateStr": "10-9-2017",
-      "city": "Ashevilee",
+      "city": "Asheville",
       "state": "NC",
-      "location": "Ashevilee, NC",
-      "venue": "Thomas Wolfe Auditorium",
-      "notes": "US",
+      "location": "Asheville, NC",
+      "venue": "US Cellular Center",
+      "notes": "Thomas · M · DPA 4023 · george wang",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2017-10-09 - Asheville, NC - Thomas Wolfe Auditorium - US Cellular Center (MK41s) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2017,
       "month": 10,
       "day": 9,
       "dateStr": "10-9-2017",
-      "city": "Ashevilee",
+      "city": "Asheville",
       "state": "NC",
-      "location": "Ashevilee, NC",
+      "location": "Asheville, NC",
       "venue": "Thomas Wolfe Auditorium",
-      "notes": "US",
+      "notes": "US · Schoeps MK41s · john bell",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-10-09 - Asheville, NC - Thomas Wolfe Auditorium - US Cellular Center (MK41s) [AUD].txt"
@@ -15402,7 +15398,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "The Pageant Theatre",
-      "notes": "",
+      "notes": "Studio Projects C4 MKII · shane e. calhoon",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2017-11-13 - St. Louis, MO - The Pageant Theatre [AUD].txt"
@@ -15481,7 +15477,7 @@ const ARTIST_DATA = {
       "state": "Belgium",
       "location": "Brussels, Belgium",
       "venue": "Ancienne Belgique",
-      "notes": "",
+      "notes": "Edirol R-09 · c",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-06-12 - Brussels, Belgium - Ancienne Belgique (R-09) [AUD].txt"
@@ -15495,7 +15491,7 @@ const ARTIST_DATA = {
       "state": "Belgium",
       "location": "Brussels, Belgium",
       "venue": "Ancienne Belgique",
-      "notes": "",
+      "notes": "Edirol R-09 · c",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-06-13 - Brussels, Belgium - Ancienne Belgique (R-09) [AUD].txt"
@@ -15506,10 +15502,10 @@ const ARTIST_DATA = {
       "day": 15,
       "dateStr": "6-15-2019",
       "city": "Amsterdam",
-      "state": "The Netherlands",
-      "location": "Amsterdam, The Netherlands",
+      "state": "Netherlands",
+      "location": "Amsterdam, Netherlands",
       "venue": "Paradiso",
-      "notes": "",
+      "notes": "Core Sound Binaural Mics · 3dogs",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-06-15 - Amsterdam, Holland - Paradiso [AUD].txt"
@@ -15523,7 +15519,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "North Adams, MA",
       "venue": "Mass MoCA",
-      "notes": "Solid",
+      "notes": "Solid · Beyerdynamic M700 · hunting sound man",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-06-28 - North Adams, MA - Mass MoCA - Solid Sound Festival (M700) [AUD].txt"
@@ -15550,7 +15546,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "North Adams, MA",
       "venue": "Mass MoCA",
-      "notes": "Solid",
+      "notes": "Solid · Beyerdynamic M700 · chris seremet",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-06-29 - North Adams, MA - Mass MoCA - Solid Sound Festival (M700) [AUD].txt"
@@ -15590,7 +15586,7 @@ const ARTIST_DATA = {
       "state": "CT",
       "location": "Bridgeport, CT",
       "venue": "Webster Bank Arena",
-      "notes": "",
+      "notes": "DPA 4061 · spot",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-07-13 - Bridgeport, CT - Webster Bank Arena [AUD].txt"
@@ -15604,7 +15600,7 @@ const ARTIST_DATA = {
       "state": "Norway",
       "location": "Trondheim, Norway",
       "venue": "Tapperiet Scene",
-      "notes": "",
+      "notes": "Zoom · r.a.",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-09-04 - Trondheim, Norway - Tapperiet Scene (Zoom) [AUD].txt"
@@ -15618,7 +15614,7 @@ const ARTIST_DATA = {
       "state": "Norway",
       "location": "Oslo, Norway",
       "venue": "Sentrum Scene",
-      "notes": "",
+      "notes": "Schoeps MK41 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-09-08 - Oslo, Norway - Sentrum Scene [AUD].txt"
@@ -15632,7 +15628,7 @@ const ARTIST_DATA = {
       "state": "Denmark",
       "location": "Copenhagen, Denmark",
       "venue": "Den Gra Hal",
-      "notes": "",
+      "notes": "CA-14s · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-09-10 - Copenhagen, Denmark - Den Gra Hal [AUD].txt"
@@ -15642,11 +15638,11 @@ const ARTIST_DATA = {
       "month": 9,
       "day": 13,
       "dateStr": "9-13-2019",
-      "city": "Koln",
+      "city": "Köln",
       "state": "Germany",
-      "location": "Koln, Germany",
+      "location": "Köln, Germany",
       "venue": "Carlswerk Victoria",
-      "notes": "",
+      "notes": "Schoeps CMC541V · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-09-13 - Koln, Germany - Carlswerk Victoria (Schoeps) [AUD].txt"
@@ -15659,11 +15655,10 @@ const ARTIST_DATA = {
       "city": "Hamburg",
       "state": "Germany",
       "location": "Hamburg, Germany",
-      "venue": "Elbphilharmonie",
-      "notes": "Grober",
+      "venue": "Elbphilharmonie, Großer Saal",
+      "notes": "Edirol R-09 · c",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2019-09-14 - Hamburg, Germany - Elbphilharmonie - Grober Saal (R-09) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2019,
@@ -15674,7 +15669,7 @@ const ARTIST_DATA = {
       "state": "Switzerland",
       "location": "Zurich, Switzerland",
       "venue": "Volkshaus",
-      "notes": "",
+      "notes": "Schoeps CMC541V · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-09-18 - Zurich, Switzerland - Volkshaus (Schoeps) [AUD].txt"
@@ -15688,7 +15683,7 @@ const ARTIST_DATA = {
       "state": "Italy",
       "location": "Milan, Italy",
       "venue": "Fabrique",
-      "notes": "",
+      "notes": "Neumann KM140 · romeo",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-09-19 - Milan, Italy - Fabrique [AUD].txt"
@@ -15698,11 +15693,11 @@ const ARTIST_DATA = {
       "month": 9,
       "day": 20,
       "dateStr": "9-20-2019",
-      "city": "Padove",
+      "city": "Padova",
       "state": "Italy",
-      "location": "Padove, Italy",
+      "location": "Padova, Italy",
       "venue": "Gran Teatro Geox",
-      "notes": "",
+      "notes": "Neumann KM140 · romeo",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-09-20 - Padova, Italy - Gran Teatro Geox [AUD].txt"
@@ -15716,7 +15711,7 @@ const ARTIST_DATA = {
       "state": "France",
       "location": "Paris, France",
       "venue": "Le Trianon",
-      "notes": "",
+      "notes": "CSB · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-09-22 - Paris, France - Le Trianon (CSB) [AUD].txt"
@@ -15730,7 +15725,7 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "London, England",
       "venue": "Eventim Apollo",
-      "notes": "",
+      "notes": "AT833b · sirmick",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-09-28 - London, England - Eventim Apollo [AUD].txt"
@@ -15785,7 +15780,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "Wang Theatre",
-      "notes": "",
+      "notes": "CM3 · bob hundertmark",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-10-10 - Boston, MA - Wang Theatre (CM3) [AUD].txt"
@@ -15799,9 +15794,9 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Radio City Music Hall",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC"
+      "format": "FLAC 24"
     },
     {
       "year": 2019,
@@ -15812,7 +15807,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "Brooklyn, NY",
       "venue": "Brooklyn Bowl",
-      "notes": "",
+      "notes": "Microtech Gefell M210s · jon pasternak",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-10-13 - Brooklyn, NY - Brooklyn Bowl [AUD].txt"
@@ -15839,7 +15834,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Irving, TX",
       "venue": "The Pavilion at Toyota Music Factory",
-      "notes": "AT829s",
+      "notes": "AT 829s · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-10-23 - Irving, TX - The Pavilion at Toyota Music Factory (DPA 4061) [AUD].txt"
@@ -15867,7 +15862,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "Moody Theatre",
-      "notes": "",
+      "notes": "Schoeps MK4 · seedy",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-10-27 - Austin, TX - Moody Theatre [AUD].txt"
@@ -15880,11 +15875,10 @@ const ARTIST_DATA = {
       "city": "St. Louis",
       "state": "MO",
       "location": "St. Louis, MO",
-      "venue": "The Fox Theatre",
+      "venue": "Fox Theatre",
       "notes": "SP-CMC-1 · shane e. calhoon",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2019-11-14 - St. Louis, MO - Fox Theatre [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2019,
@@ -15987,7 +15981,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Chicago Athletic Association",
-      "notes": "Stagg",
+      "notes": "Stagg · Sonic Studios DSM-6 · samntuck",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-12-16 - Chicago, IL - Chicago Athletic Association - Stagg Court [AUD].txt"
@@ -16001,7 +15995,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Chicago Theater",
-      "notes": "",
+      "notes": "Church Audio CA-11 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2019-12-18 - Chicago, IL - Chicago Theater [AUD].txt"
@@ -16015,7 +16009,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Chicago Theater",
-      "notes": "",
+      "notes": "tapeworm48",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2019-12-19 - Chicago, IL - Chicago Theater [FM].txt"
@@ -16042,7 +16036,7 @@ const ARTIST_DATA = {
       "state": "Mexico",
       "location": "Riviera Maya, Mexico",
       "venue": "Hard Rock Hotel",
-      "notes": "Night 1",
+      "notes": "Night 1 · Nokia Lumia 930 · eckythump",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2020-01-18 - Riviera Maya, Mexico - Hard Rock Hotel (Night 1) [AUD].txt"
@@ -16056,7 +16050,7 @@ const ARTIST_DATA = {
       "state": "Mexico",
       "location": "Riviera Maya, Mexico",
       "venue": "Hard Rock Hotel",
-      "notes": "Night 2",
+      "notes": "Night 2 · Nokia Lumia 930 · eckythump",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2020-01-19 - Riviera Maya, Mexico - Hard Rock Hotel (Night 2) [AUD].txt"
@@ -16082,11 +16076,10 @@ const ARTIST_DATA = {
       "city": "Riviera Maya",
       "state": "Mexico",
       "location": "Riviera Maya, Mexico",
-      "venue": "Hard Rock Hotel",
-      "notes": "Night 4",
+      "venue": "Hard Rock Hotel (Night 4)",
+      "notes": "Sky · Nokia Lumia 930 · eckythump",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2020-01-21 - Riviera Maya, Mexico - Hard Rock Hotel (Night 4) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2020,
@@ -16107,10 +16100,10 @@ const ARTIST_DATA = {
       "day": 11,
       "dateStr": "3-11-2020",
       "city": "Winnipeg",
-      "state": "MB",
-      "location": "Winnipeg, MB",
+      "state": "Canada",
+      "location": "Winnipeg, Canada",
       "venue": "Centennial Concert Hall",
-      "notes": "",
+      "notes": "Sony ECM-DS70P · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2020-03-11 - Winnipeg, MB - Centennial Concert Hall [AUD].txt"
@@ -16601,7 +16594,7 @@ const ARTIST_DATA = {
       "city": "New Orleans",
       "state": "LA",
       "location": "New Orleans, LA",
-      "venue": "Civic Theater,",
+      "venue": "Civic Theater",
       "notes": "Nugs.net",
       "version": "SBD",
       "format": "FLAC"
@@ -16614,7 +16607,7 @@ const ARTIST_DATA = {
       "city": "New Orleans",
       "state": "LA",
       "location": "New Orleans, LA",
-      "venue": "Civic Theater,",
+      "venue": "Civic Theater",
       "notes": "Nugs.net",
       "version": "SBD",
       "format": "FLAC"
