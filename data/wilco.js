@@ -5076,20 +5076,6 @@ const ARTIST_DATA = {
       "city": "Los Angeles",
       "state": "CA",
       "location": "Los Angeles, CA",
-      "venue": "Wiltern Theatre",
-      "notes": "",
-      "version": "SBD",
-      "format": "FLAC",
-      "textFile": "2004-11-18 - Los Angeles, CA - The Wiltern - DAT(M) (anonymous) [SBD].txt"
-    },
-    {
-      "year": 2004,
-      "month": 11,
-      "day": 18,
-      "dateStr": "11-18-2004",
-      "city": "Los Angeles",
-      "state": "CA",
-      "location": "Los Angeles, CA",
       "venue": "The Wiltern",
       "notes": "DAT(M) · anonymous",
       "version": "SBD",
@@ -5099,16 +5085,16 @@ const ARTIST_DATA = {
     {
       "year": 2004,
       "month": 11,
-      "day": 19,
-      "dateStr": "11-19-2004",
+      "day": 18,
+      "dateStr": "11-18-2004",
       "city": "Los Angeles",
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "Wiltern Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
-      "textFile": "2004-11-19 - Los Angeles, CA - Wiltern Theatre [SBD].txt"
+      "textFile": "2004-11-18 - Los Angeles, CA - The Wiltern - DAT(M) (anonymous) [SBD].txt"
     },
     {
       "year": 2004,
@@ -5119,7 +5105,20 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "Wiltern Theatre",
-      "notes": "",
+      "notes": "Oade Bros. micro-mics · unk",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2004,
+      "month": 11,
+      "day": 19,
+      "dateStr": "11-19-2004",
+      "city": "Los Angeles",
+      "state": "CA",
+      "location": "Los Angeles, CA",
+      "venue": "Wiltern Theatre",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2004-11-19 - Los Angeles, CA - Wiltern Theatre [SBD].txt"
@@ -5174,7 +5173,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "Austin City Limits",
-      "notes": "",
+      "notes": "unk",
       "version": "TV",
       "format": "FLAC",
       "textFile": "2005-01-08 - Austin, TX - Austin City Limits [TV].txt"
@@ -5188,7 +5187,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Urbana, IL",
       "venue": "Foellinger Auditorium",
-      "notes": "SM-81 · mark makdad",
+      "notes": "Shure SM-81 · mark makdad",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-02-08 - Urbana, IL - Foellinger Auditorium (SM-81) (mark makdad) [AUD].txt"
@@ -5202,7 +5201,7 @@ const ARTIST_DATA = {
       "state": "OH",
       "location": "Cincinnati, OH",
       "venue": "Taft Theater",
-      "notes": "",
+      "notes": "AKG 393s · bob mouk & chad hobbs",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-02-11 - Cincinnati, OH - Taft Theater [AUD].txt"
@@ -5216,7 +5215,7 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Memphis, TN",
       "venue": "Orpheum Theater",
-      "notes": "",
+      "notes": "ADK-TLs · andrew pierce",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-02-12 - Memphis, TN - Orpheum Theater [AUD].txt"
@@ -5226,11 +5225,11 @@ const ARTIST_DATA = {
       "month": 2,
       "day": 19,
       "dateStr": "2-19-2005",
-      "city": "Myrtle Beach",
+      "city": "North Myrtle Beach",
       "state": "SC",
-      "location": "Myrtle Beach, SC",
+      "location": "North Myrtle Beach, SC",
       "venue": "House of Blues",
-      "notes": "",
+      "notes": "Nakamichi CM300 · patrick moore",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-02-19 - Myrtle Beach, SC - House of Blues [AUD].txt"
@@ -5244,7 +5243,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Charlotte, NC",
       "venue": "Ovens Auditorium",
-      "notes": "",
+      "notes": "AT 853-H · rob",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-02-21 - Charlotte, NC - Ovens Auditorium [AUD].txt"
@@ -5255,13 +5254,12 @@ const ARTIST_DATA = {
       "day": 23,
       "dateStr": "2-23-2005",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
-      "venue": "9:30 Club",
-      "notes": "",
+      "state": "DC",
+      "location": "Washington, DC",
+      "venue": "930 Club",
+      "notes": "craig davis",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "2005-02-23 - Washington, D.C. - 930 Club [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2005,
@@ -5269,27 +5267,27 @@ const ARTIST_DATA = {
       "day": 24,
       "dateStr": "2-24-2005",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
-      "venue": "NPR Studio 4",
-      "notes": "",
-      "version": "FM",
-      "format": "FLAC",
-      "textFile": "2005-02-24 - Washington, D.C. - NPR Studio 4 [FM].txt"
-    },
-    {
-      "year": 2005,
-      "month": 2,
-      "day": 24,
-      "dateStr": "2-24-2005",
-      "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
+      "state": "DC",
+      "location": "Washington, DC",
       "venue": "9:30 Club",
-      "notes": "",
+      "notes": "charlies",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2005-02-24 - Washington, D.C. - 930 Club [SBD].txt"
+    },
+    {
+      "year": 2005,
+      "month": 2,
+      "day": 24,
+      "dateStr": "2-24-2005",
+      "city": "Washington",
+      "state": "DC",
+      "location": "Washington, DC",
+      "venue": "NPR Studio 4",
+      "notes": "unk",
+      "version": "FM",
+      "format": "FLAC",
+      "textFile": "2005-02-24 - Washington, D.C. - NPR Studio 4 [FM].txt"
     },
     {
       "year": 2005,
@@ -5300,7 +5298,7 @@ const ARTIST_DATA = {
       "state": "OH",
       "location": "Cleveland, OH",
       "venue": "House of Blues",
-      "notes": "",
+      "notes": "AKG 391 · rhett",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-02-25 - Cleveland, OH - House of Blues [AUD].txt"
@@ -5314,7 +5312,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Kalamazoo, MI",
       "venue": "State Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-02-26 - Kalamazoo, MI - State Theatre [AUD].txt"
@@ -5328,7 +5326,7 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "Nottingham, England",
       "venue": "Rock City",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-03-13 - Nottingham, England - Rock City [AUD].txt"
@@ -5342,7 +5340,7 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "London, England",
       "venue": "Hammersmith Apollo",
-      "notes": "",
+      "notes": "Sony TCD-D8 · mrk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-03-14 - London, England - Hammersmith Apollo [AUD].txt"
@@ -5356,7 +5354,7 @@ const ARTIST_DATA = {
       "state": "France",
       "location": "Paris, France",
       "venue": "Elysee Montmartre",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-03-16 - Paris, France - Elysee Montmartre [AUD].txt"
@@ -5370,7 +5368,7 @@ const ARTIST_DATA = {
       "state": "Spain",
       "location": "Barcelona, Spain",
       "venue": "Sala Razzmatazz",
-      "notes": "",
+      "notes": "SP-CMC-2 · big ray",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-03-20 - Barcelona, Spain - Sala Razzmatazz [AUD].txt"
@@ -5384,24 +5382,10 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Houston, TX",
       "venue": "Verizon Wireless Theater",
-      "notes": "",
+      "notes": "Sonic Studios DSM-6S · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-04-23 - Houston, TX - Verizon Wireless Theater [AUD].txt"
-    },
-    {
-      "year": 2005,
-      "month": 4,
-      "day": 25,
-      "dateStr": "4-25-2005",
-      "city": "Oklahoma City",
-      "state": "OK",
-      "location": "Oklahoma City, OK",
-      "venue": "Bricktown Events Center",
-      "notes": "",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2005-04-25 - Oklahoma City, OK - Bricktown Events Center (CSB) (unk) [AUD].txt"
     },
     {
       "year": 2005,
@@ -5420,13 +5404,27 @@ const ARTIST_DATA = {
     {
       "year": 2005,
       "month": 4,
+      "day": 25,
+      "dateStr": "4-25-2005",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "location": "Oklahoma City, OK",
+      "venue": "Bricktown Events Center",
+      "notes": "unk",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "2005-04-25 - Oklahoma City, OK - Bricktown Events Center (CSB) (unk) [AUD].txt"
+    },
+    {
+      "year": 2005,
+      "month": 4,
       "day": 29,
       "dateStr": "4-29-2005",
       "city": "La Jolla",
       "state": "CA",
       "location": "La Jolla, CA",
       "venue": "Price Center Ballroom",
-      "notes": "",
+      "notes": "UCSD · zspaul",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-04-29 - La Jolla, CA - Price Center Ballroom - UCSD [AUD].txt"
@@ -5440,7 +5438,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Indio, CA",
       "venue": "Empire Polo Grounds",
-      "notes": "Coachella",
+      "notes": "Coachella · DPA 6040 · col. hapablap",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-04-30 - Indio, CA - Empire Polo Grounds - Coachella (Sleepypedro) [AUD].txt"
@@ -5454,7 +5452,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Indio, CA",
       "venue": "Empire Polo Grounds",
-      "notes": "Coachella",
+      "notes": "Coachella · Schoeps CCM4 · sleepypedro",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-04-30 - Indio, CA - Empire Polo Grounds - Coachella (Sleepypedro) [AUD].txt"
@@ -5468,7 +5466,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Berkeley, CA",
       "venue": "Greek Theatre",
-      "notes": "",
+      "notes": "AKG C414 B-XLS · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-06-11 - Berkeley, CA - Greek Theatre [AUD].txt"
@@ -5482,7 +5480,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Telluride, CO",
       "venue": "Telluride Bluegrass Festival",
-      "notes": "",
+      "notes": "Schoeps CCM5 · nashphil",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-06-16 - Telluride, CO - Telluride Bluegrass Festival [AUD].txt"
@@ -5496,7 +5494,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Morrison, CO",
       "venue": "Red Rocks Amphitheatre",
-      "notes": "",
+      "notes": "Sonic Studios 6P · p dub",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-06-17 - Morrison, CO - Red Rocks Amphitheatre [AUD].txt"
@@ -5510,7 +5508,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "Agganis Arena",
-      "notes": "",
+      "notes": "AKG 480b/CK63 · pgrow",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-06-24 - Boston, MA - Agganis Arena [AUD].txt"
@@ -5524,7 +5522,7 @@ const ARTIST_DATA = {
       "state": "MD",
       "location": "Columbia, MD",
       "venue": "Merriweather Post Pavilion",
-      "notes": "",
+      "notes": "B&K 4022 · craig davis",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-06-26 - Columbia, MD - Merriweather Post Pavilion [AUD].txt"
@@ -5538,7 +5536,7 @@ const ARTIST_DATA = {
       "state": "MD",
       "location": "Columbia, MD",
       "venue": "Merriweather Post Pavilion",
-      "notes": "B&K4022 · craig davis",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-06-26 - Columbia, MD - Merriweather Post Pavilion [AUD].txt"
@@ -5549,10 +5547,10 @@ const ARTIST_DATA = {
       "day": 28,
       "dateStr": "6-28-2005",
       "city": "Montreal",
-      "state": "Quebec",
-      "location": "Montreal, Quebec",
+      "state": "Canada",
+      "location": "Montreal, Canada",
       "venue": "Metropolis",
-      "notes": "",
+      "notes": "blane",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2005-06-28 - Montreal, Quebec - Metropolis [SBD].txt"
@@ -5566,7 +5564,7 @@ const ARTIST_DATA = {
       "state": "KY",
       "location": "Louisville, KY",
       "venue": "The Louisville Palace Theater",
-      "notes": "",
+      "notes": "Schoeps MK41 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-06-30 - Louisville, KY - The Louisville Palace Theater [AUD].txt"
@@ -5580,7 +5578,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Munich, Germany",
       "venue": "Backstage",
-      "notes": "",
+      "notes": "Microtech Gefell M21 · bigray",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-09-07 - Munich, Germany - Backstage [AUD].txt"
@@ -5590,11 +5588,11 @@ const ARTIST_DATA = {
       "month": 9,
       "day": 8,
       "dateStr": "9-8-2005",
-      "city": "Koln",
+      "city": "Cologne",
       "state": "Germany",
-      "location": "Koln, Germany",
+      "location": "Cologne, Germany",
       "venue": "Live Music Hall",
-      "notes": "",
+      "notes": "Microtech Gefell M21 · bigray",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-09-08 - Koln, Germany - Live Music Hall [AUD].txt"
@@ -5621,9 +5619,9 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "The Blue Note",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2005-09-21 - Columbia, MO - The Blue Note [AUD].txt"
     },
     {
@@ -5634,11 +5632,10 @@ const ARTIST_DATA = {
       "city": "Austin",
       "state": "TX",
       "location": "Austin, TX",
-      "venue": "ACL Festival",
-      "notes": "Zilker · jim o'brien",
+      "venue": "Zilker Park",
+      "notes": "ACL · jim o'brien",
       "version": "SBD",
-      "format": "FLAC",
-      "textFile": "2005-09-25 - Austin, TX - ACL Festival - Zilker Park (jim o'brien) [SBD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2005,
@@ -5649,7 +5646,7 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Indianapolis, IN",
       "venue": "Murat Theater",
-      "notes": "",
+      "notes": "AKG 483 · jb3",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -5662,7 +5659,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Auditorium Theatre",
-      "notes": "Hurricane",
+      "notes": "Hurricane · AKG C414B-XLS · brian skalinder",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2005-11-01 - Chicago, IL - Auditorium Theatre - Hurricane Relief Benefit [AUD].txt"
@@ -5676,7 +5673,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Chapel Hill, NC",
       "venue": "Memorial Auditorium",
-      "notes": "",
+      "notes": "Schoeps MK4 · robbie dunn",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-03-06 - Chapel Hill, NC - Memorial Auditorium [AUD].txt"
@@ -5690,7 +5687,7 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Knoxville, TN",
       "venue": "TN Theater",
-      "notes": "",
+      "notes": "AT853RX · brian meccia",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-03-16 - Knoxville, TN - TN Theater [AUD].txt"
@@ -5704,7 +5701,7 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Nashville, TN",
       "venue": "Ryman Auditorium",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-03-17 - Nashville, TN - Ryman Auditorium [AUD].txt"
@@ -5718,7 +5715,7 @@ const ARTIST_DATA = {
       "state": "AR",
       "location": "Fayetteville, AR",
       "venue": "Walton Arts Center",
-      "notes": "",
+      "notes": "Sonic Studios 6P · p dub",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-03-18 - Fayetteville, AR - Walton Arts Center [AUD].txt"
@@ -5732,7 +5729,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Kansas City, MO",
       "venue": "Uptown Theater",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-03-21 - Kansas City, MO - Uptown Theater [AUD].txt"
@@ -5746,7 +5743,7 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Des Moines, IA",
       "venue": "Val Air Ballroom",
-      "notes": "",
+      "notes": "AKG C1000S · matt b.",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-03-22 - Des Moines, IA - Val Air Ballroom [AUD].txt"
@@ -5760,7 +5757,7 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Des Moines, IA",
       "venue": "Val Air Ballroom",
-      "notes": "",
+      "notes": "DAT(M) · unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2006-03-22 - Des Moines, IA - Val Air Ballroom [SBD].txt"
@@ -5774,7 +5771,7 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Bloomington, IN",
       "venue": "IU Auditorium",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-04-17 - Bloomington, IN - IU Auditorium [AUD].txt"
@@ -5788,7 +5785,7 @@ const ARTIST_DATA = {
       "state": "ME",
       "location": "Portland, ME",
       "venue": "Merrill Auditorium",
-      "notes": "",
+      "notes": "Neumann KM140 · mkhstudios",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-04-19 - Portland, ME - Merrill Auditorium [AUD].txt"
@@ -5802,7 +5799,7 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "Sayreville, NJ",
       "venue": "Starland Ballroom",
-      "notes": "",
+      "notes": "DPA 4021 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-04-21 - Sayreville, NJ - Starland Ballroom [AUD].txt"
@@ -5816,7 +5813,7 @@ const ARTIST_DATA = {
       "state": "VA",
       "location": "Williamsburg, VA",
       "venue": "The College of William & Mary Hall",
-      "notes": "",
+      "notes": "AKG 461 · john paradiso; brad manning",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "2006-04-22 - Williamsburg, VA - The College of William & Mary Hall [MTX].txt"
@@ -5843,7 +5840,7 @@ const ARTIST_DATA = {
       "state": "VA",
       "location": "Charlottesville, VA",
       "venue": "Charlottesville Pavilion",
-      "notes": "",
+      "notes": "B&K 4026 · craig davis",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-04-23 - Charlottesville, VA - Charlottesville Pavilion [AUD].txt"
@@ -5857,7 +5854,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Milwaukee, WI",
       "venue": "Summerfest",
-      "notes": "SP-BMC-12 · matt krueger + kevin kohl",
+      "notes": "MD(M) · SP-BMC-12 · matt krueger, kevin kohl",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-07-05 - Milwaukee, WI - Summerfest (SP-BMC-12) (matt krueger + kevin kohl) [AUD].txt"
@@ -5868,10 +5865,10 @@ const ARTIST_DATA = {
       "day": 7,
       "dateStr": "7-7-2006",
       "city": "Toronto",
-      "state": "Ontario",
-      "location": "Toronto, Ontario",
+      "state": "Canada",
+      "location": "Toronto, Canada",
       "venue": "Massey Hall",
-      "notes": "KM184+SBD · david klein",
+      "notes": "Neumann KM184 · david klein",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "2006-07-07 - Toronto, Ontario - Massey Hall [MTX].txt"
@@ -5881,14 +5878,13 @@ const ARTIST_DATA = {
       "month": 7,
       "day": 12,
       "dateStr": "7-12-2006",
-      "city": "Dartmouth",
-      "state": "NS",
-      "location": "Dartmouth, NS",
-      "venue": "Alderney Landing",
-      "notes": "",
+      "city": "Chicago",
+      "state": "IL",
+      "location": "Chicago, IL",
+      "venue": "Riviera Theatre",
+      "notes": "AKG 481 · jamie syrek",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-07-12 - Dartmouth, NS - Alderney Landing [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2006,
@@ -5896,10 +5892,10 @@ const ARTIST_DATA = {
       "day": 13,
       "dateStr": "7-13-2006",
       "city": "Fredericton",
-      "state": "NB",
-      "location": "Fredericton, NB",
+      "state": "Canada",
+      "location": "Fredericton, Canada",
       "venue": "The Playhouse",
-      "notes": "",
+      "notes": "Neumann KM140 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-07-13 - Fredericton, NB - The Playhouse[AUD].txt"
@@ -5922,11 +5918,11 @@ const ARTIST_DATA = {
       "month": 7,
       "day": 14,
       "dateStr": "7-14-2006",
-      "city": "Quebec",
+      "city": "Quebec City",
       "state": "Canada",
-      "location": "Quebec, Canada",
+      "location": "Quebec City, Canada",
       "venue": "Festival d'ete de Quebec",
-      "notes": "",
+      "notes": "Sony MZ-RH10 · patook",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-07-14 - Quebec, Canada - Festival d'ete de Quebec [AUD].txt"
@@ -5940,7 +5936,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Florence, MA",
       "venue": "Pines Theater",
-      "notes": "",
+      "notes": "DPA 4027 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-07-16 - Florence, MA - Pines Theater [AUD].txt"
@@ -5954,7 +5950,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Grant Park",
-      "notes": "Lollapalooza",
+      "notes": "Lollapalooza · Schoeps CMC6 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-08-06 - Chicago, IL - Grant Park - Lollapalooza [AUD].txt"
@@ -5965,13 +5961,12 @@ const ARTIST_DATA = {
       "day": 4,
       "dateStr": "10-4-2006",
       "city": "West Lafayette",
-      "state": "IN - Elliot Hall -  Perdue University",
-      "location": "West Lafayette, IN - Elliot Hall -  Perdue University",
-      "venue": "",
-      "notes": "",
+      "state": "IN",
+      "location": "West Lafayette, IN",
+      "venue": "Elliot Hall, Purdue University",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-10-04 - West Lafayette, IN - Elliot Hall - Perdue University [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2006,
@@ -5982,38 +5977,38 @@ const ARTIST_DATA = {
       "state": "KY",
       "location": "Louisville, KY",
       "venue": "Iroquois Amphitheater",
-      "notes": "CK63 · jon ice",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-10-08 - Louisville, KY - Iroquois Amphitheater (Schoeps) [AUD].txt"
-    },
-    {
-      "year": 2006,
-      "month": 10,
-      "day": 8,
-      "dateStr": "10-8-2006",
-      "city": "Louisville",
-      "state": "KY",
-      "location": "Louisville, KY",
-      "venue": "Iroquois Amphitheater",
-      "notes": "Schoeps MK4/CMC6 · stuart tackett",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-10-08 - Louisville, KY - Iroquois Amphitheater (Schoeps) [AUD].txt"
-    },
-    {
-      "year": 2006,
-      "month": 10,
-      "day": 8,
-      "dateStr": "10-8-2006",
-      "city": "Louisville",
-      "state": "KY",
-      "location": "Louisville, KY",
-      "venue": "Iroquois Amphitheater",
-      "notes": "MK4 + CK63",
+      "notes": "Schoeps MK4 · stuart tackett, jon ice",
       "version": "MIX",
       "format": "FLAC",
       "textFile": "2006-10-08 -  Louisville,KY - Iroquois Amphitheater (MK4 + CK63) [MIX].txt"
+    },
+    {
+      "year": 2006,
+      "month": 10,
+      "day": 8,
+      "dateStr": "10-8-2006",
+      "city": "Louisville",
+      "state": "KY",
+      "location": "Louisville, KY",
+      "venue": "Iroquois Amphitheater",
+      "notes": "CK 63 · jon ice",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "2006-10-08 - Louisville, KY - Iroquois Amphitheater (Schoeps) [AUD].txt"
+    },
+    {
+      "year": 2006,
+      "month": 10,
+      "day": 8,
+      "dateStr": "10-8-2006",
+      "city": "Louisville",
+      "state": "KY",
+      "location": "Louisville, KY",
+      "venue": "Iroquois Amphitheater",
+      "notes": "Schoeps MK4 · stuart tackett",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "2006-10-08 - Louisville, KY - Iroquois Amphitheater (Schoeps) [AUD].txt"
     },
     {
       "year": 2006,
@@ -6023,11 +6018,10 @@ const ARTIST_DATA = {
       "city": "Huntsville",
       "state": "AL",
       "location": "Huntsville, AL",
-      "venue": "Von Brawn Concert Hall",
-      "notes": "",
+      "venue": "Von Braun Concert Hall",
+      "notes": "Schoeps MK4 · stuart tackett",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-10-09 - Huntsville, AL - Von Brawn Concert Hall [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2006,
@@ -6051,11 +6045,10 @@ const ARTIST_DATA = {
       "city": "Oxford",
       "state": "MS",
       "location": "Oxford, MS",
-      "venue": "Gertrude Castello Ford Center",
-      "notes": "AKG C 460 + CK 61 · ole diz & pedro",
+      "venue": "Gertrude Ford Center, University of Mississippi",
+      "notes": "AKG C 460 · ole diz & pedro",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-10-10 - Oxford, MS - University of Mississippi - Gertrude Ford Center [AUD].rtf"
+      "format": "FLAC"
     },
     {
       "year": 2006,
@@ -6064,12 +6057,11 @@ const ARTIST_DATA = {
       "dateStr": "10-10-2006",
       "city": "Oxford",
       "state": "MS",
-      "location": "Oxford,MS",
-      "venue": "GCFC",
-      "notes": "UofMS · 2-source Mix · Schoeps MK4 + AKG C 460 · ole diz & pedro",
+      "location": "Oxford, MS",
+      "venue": "Gertrude Castello Ford Center, University of MS",
+      "notes": "Schoeps MK4 · stuart tackett, ole diz, pedro",
       "version": "MIX",
-      "format": "FLAC",
-      "textFile": "2006-10-10 - Oxford,MS - GCFC - UofMS (2-source Mix) (Schoeps MK4 + AKG C 460) (ole diz & pedro) [MIX].txt"
+      "format": "FLAC"
     },
     {
       "year": 2006,
@@ -6080,7 +6072,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Fort Worth, TX",
       "venue": "Will Rogers Auditorium",
-      "notes": "",
+      "notes": "Milab VM-44 Link · nakguy",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-10-12 - Fort Worth, TX - Will Rogers Auditorium [AUD].txt"
@@ -6094,7 +6086,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "San Antonio, TX",
       "venue": "Sunset Station",
-      "notes": "",
+      "notes": "Microtech Gefell M300 · richard alun davis",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-10-13 - San Antonio, TX - Sunset Station [AUD].txt"
@@ -6108,7 +6100,7 @@ const ARTIST_DATA = {
       "state": "WV",
       "location": "Morgantown, WV",
       "venue": "WVU",
-      "notes": "Mountain",
+      "notes": "Mountain · AKG CK91/SE300B · shane mcgraw",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-10-18 - Morgantown, WV - WVU - Mountain Lair Ballroom [AUD].txt"
@@ -6119,13 +6111,12 @@ const ARTIST_DATA = {
       "day": 19,
       "dateStr": "10-19-2006",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
-      "venue": "9:30 Club",
-      "notes": "",
+      "state": "DC",
+      "location": "Washington, DC",
+      "venue": "930 Club",
+      "notes": "Neumann KM140 · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-10-19 - Washington, D.C. - 930 Club [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2006,
@@ -6136,7 +6127,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Madison, WI",
       "venue": "Barrymore Theater",
-      "notes": "",
+      "notes": "Earthworks SR77s · jerry eaglebarger",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2006-11-22 - Madison, WI - Barrymore Theater [AUD].txt"
@@ -6149,11 +6140,10 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Auditorium Theater",
-      "notes": "",
+      "venue": "Auditorium Theatre",
+      "notes": "Earthworks SR77s · jerry eaglebarger",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-11-24 - Chicago, IL - Auditorium Theatre [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2006,
@@ -6163,11 +6153,10 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Auditorium Theater",
-      "notes": "",
+      "venue": "Auditorium Theatre",
+      "notes": "Earthworks SR77s · jerry eaglebarger",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2006-11-25 - Chicago, IL - Auditorium Theatre [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -6178,7 +6167,7 @@ const ARTIST_DATA = {
       "state": "Australia",
       "location": "Brisbane, Australia",
       "venue": "The Tivoli",
-      "notes": "Binaural SP mics · brendan eales",
+      "notes": "ANA(M) · Soundpro · brendan eales",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-04-16 - Brisbane, Australia - The Tivoli [AUD].txt"
@@ -6220,7 +6209,7 @@ const ARTIST_DATA = {
       "state": "Australia",
       "location": "Sydney, Australia",
       "venue": "Enmore Theatre",
-      "notes": "",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2007-04-21 - Sydney, Australia - Enmore Theatre [SBD].txt"
@@ -6230,14 +6219,13 @@ const ARTIST_DATA = {
       "month": 5,
       "day": 12,
       "dateStr": "5-12-2007",
-      "city": "A Prairie Home Companion",
-      "state": "",
-      "location": "A Prairie Home Companion",
-      "venue": "Public Radio",
-      "notes": "",
-      "version": "WEB",
-      "format": "MP3",
-      "textFile": "2007-05-12 - A Prairie Home Companion [WEB-LOSSY].txt"
+      "city": "Minneapolis",
+      "state": "MN",
+      "location": "Minneapolis, MN",
+      "venue": "State Theater",
+      "notes": "unk",
+      "version": "WEB-LOSSY",
+      "format": "MP3"
     },
     {
       "year": 2007,
@@ -6248,7 +6236,7 @@ const ARTIST_DATA = {
       "state": "UK",
       "location": "London, UK",
       "venue": "Shepherds Bush Empire",
-      "notes": "SS-DSM6 · soledriver",
+      "notes": "Sonic Studios DSM6 · soledriver",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-05-20 - London, UK - Shepherds Bush Empire (SS-DSM6) (soledriver) [AUD].txt"
@@ -6276,7 +6264,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Hamburg, Germany",
       "venue": "Grosse Freiheit",
-      "notes": "",
+      "notes": "tomyoungster",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2007-05-25 - Hamburg, Germany - Grosse Freiheit [FM].txt"
@@ -6290,7 +6278,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Stuttgart, Germany",
       "venue": "LKA Longhorn",
-      "notes": "",
+      "notes": "MBHO MBP 603 A / KA 200 N · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-05-28 - Stuttgart, Germany - LKA Longhorn [AUD].txt"
@@ -6304,7 +6292,7 @@ const ARTIST_DATA = {
       "state": "France",
       "location": "Paris, France",
       "venue": "Bataclan",
-      "notes": "",
+      "notes": "CSB · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-05-29 - Paris, France - Bataclan [AUD].txt"
@@ -6318,7 +6306,7 @@ const ARTIST_DATA = {
       "state": "Belgium",
       "location": "Gent, Belgium",
       "venue": "De Vooruit",
-      "notes": "",
+      "notes": "Neumann KM150 · samuel",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-05-30 - Gent, Belgium - De Vooruit [AUD].txt"
@@ -6328,14 +6316,13 @@ const ARTIST_DATA = {
       "month": 6,
       "day": 2,
       "dateStr": "6-2-2007",
-      "city": "Barcelona",
-      "state": "Spain",
-      "location": "Barcelona, Spain",
-      "venue": "Primavera Sound Festival",
-      "notes": "",
+      "city": "Columbia",
+      "state": "MD",
+      "location": "Columbia, MD",
+      "venue": "Merriweather Post Pavilion",
+      "notes": "AKG 460/CK63s · timothy brown",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2007-06-02 - Barcelona, Spain - Primavera Sound Festival [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -6346,24 +6333,10 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Davenport, IA",
       "venue": "Adler Theater",
-      "notes": "",
+      "notes": "Core Sound Binaural · rbryant",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-13 - Davenport, IA - Adler Theater [AUD].txt"
-    },
-    {
-      "year": 2007,
-      "month": 6,
-      "day": 15,
-      "dateStr": "6-15-2007",
-      "city": "Philadelphia",
-      "state": "PA",
-      "location": "Philadelphia, PA",
-      "venue": "WXPN Studios",
-      "notes": "Broadcast Date",
-      "version": "FM",
-      "format": "FLAC",
-      "textFile": "2007-06-15 - Philadelphia, PA - WXPN Studios [FM].txt"
     },
     {
       "year": 2007,
@@ -6374,10 +6347,24 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Indianapolis, IN",
       "venue": "The Murat Theater",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "SHN",
       "textFile": "2007-06-15 - Indianapolis, IN - The Murat Theater [AUD].txt"
+    },
+    {
+      "year": 2007,
+      "month": 6,
+      "day": 15,
+      "dateStr": "6-15-2007",
+      "city": "Philadelphia",
+      "state": "PA",
+      "location": "Philadelphia, PA",
+      "venue": "WXPN Studios",
+      "notes": "unk",
+      "version": "FM",
+      "format": "FLAC",
+      "textFile": "2007-06-15 - Philadelphia, PA - WXPN Studios [FM].txt"
     },
     {
       "year": 2007,
@@ -6388,7 +6375,7 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Manchester, TN",
       "venue": "Bonnaroo",
-      "notes": "",
+      "notes": "Beyerdynamic MC930 · jon buffington",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-17 - Manchester, TN - Bonnaroo [AUD].txt"
@@ -6402,7 +6389,7 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Atlanta, GA",
       "venue": "Chastain Park Amphitheater",
-      "notes": "",
+      "notes": "Neumann KM-184 · sloan simpson",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-19 - Atlanta, GA - Chastain Park Amphitheater [AUD].txt"
@@ -6416,7 +6403,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Charlotte, NC",
       "venue": "Ovens Auditorium",
-      "notes": "",
+      "notes": "AKG 460/CK61 · brian hadella",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-20 - Charlotte, NC - Ovens Auditorium (DPA 4023) [AUD].txt"
@@ -6430,7 +6417,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Charlotte, NC",
       "venue": "Ovens Auditorium",
-      "notes": "",
+      "notes": "DPA 4023 · george wang",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-20 - Charlotte, NC - Ovens Auditorium (DPA 4023) [AUD].txt"
@@ -6444,7 +6431,7 @@ const ARTIST_DATA = {
       "state": "MD",
       "location": "Columbia, MD",
       "venue": "Merriweather Post Pavilion",
-      "notes": "",
+      "notes": "AKG 460/CK63s · timothy brown",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-21 - Columbia, MD - Merriweather Post Pavilion [AUD].txt"
@@ -6458,7 +6445,7 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "Red Bank, NJ",
       "venue": "Count Basie Theatre",
-      "notes": "",
+      "notes": "DPA 4027 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-22 - Red Bank, NJ - Count Basie Theatre [AUD].txt"
@@ -6482,13 +6469,12 @@ const ARTIST_DATA = {
       "day": 24,
       "dateStr": "6-24-2007",
       "city": "Northampton",
-      "state": "MA - Pines Theater at Look Park (KM140s)",
-      "location": "Northampton, MA - Pines Theater at Look Park (KM140s)",
-      "venue": "",
-      "notes": "",
+      "state": "MA",
+      "location": "Northampton, MA",
+      "venue": "Pines Theater at Look Park",
+      "notes": "Neumann KM140 · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2007-06-24 - Northampton, MA - Pines Theater at Look Park [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -6499,7 +6485,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Hammerstein Ballroom",
-      "notes": "",
+      "notes": "Schoeps MK4 · david barfield",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-25 - New York, NY - Hammerstein Ballroom [AUD].txt"
@@ -6513,7 +6499,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "Brooklyn, NY",
       "venue": "Warsaw",
-      "notes": "",
+      "notes": "AKG C414B-XLii · bill haegele",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-26 - Brooklyn, NY - Warsaw [AUD].txt"
@@ -6527,7 +6513,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "Bank of America Pavilion",
-      "notes": "",
+      "notes": "Neumann AK40 · pg",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-28 - Boston, MA - Bank of America Pavilion [AUD].txt"
@@ -6540,11 +6526,10 @@ const ARTIST_DATA = {
       "city": "Shelburne",
       "state": "VT",
       "location": "Shelburne, VT",
-      "venue": "Shelburne Museum",
-      "notes": "",
+      "venue": "The Green at Shelburne Museum, Shelburne, VT",
+      "notes": "DPA 4060s · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2007-06-29 - Shelburne, VT - Shelburne Museum [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -6552,10 +6537,10 @@ const ARTIST_DATA = {
       "day": 30,
       "dateStr": "6-30-2007",
       "city": "Toronto",
-      "state": "Ontario",
-      "location": "Toronto, Ontario",
+      "state": "Canada",
+      "location": "Toronto, Canada",
       "venue": "Massey Hall",
-      "notes": "",
+      "notes": "DPA 4023 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-06-30 - Toronto, Ontario - Massey Hall [AUD].txt"
@@ -6569,9 +6554,9 @@ const ARTIST_DATA = {
       "state": "Norway",
       "location": "Kongsberg, Norway",
       "venue": "Tubaloon",
-      "notes": "Kongsberg",
+      "notes": "Kongsberg · Neumann MK48 · mujtaba hussain",
       "version": "AUD",
-      "format": "FLAC",
+      "format": "FLAC 24",
       "textFile": "2007-07-07 - Kongsberg, Norway - Tubaloon - Kongsberg Jazz Festival [AUD].txt"
     },
     {
@@ -6583,7 +6568,7 @@ const ARTIST_DATA = {
       "state": "Denmark",
       "location": "Roskilde, Denmark",
       "venue": "Roskilde Festival",
-      "notes": "",
+      "notes": "Audio-Technica AT933 · unk",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "2007-07-08 - Roskilde, Denmark - Roskilde Festival [MTX].txt"
@@ -6597,7 +6582,7 @@ const ARTIST_DATA = {
       "state": "UK",
       "location": "Glasgow, UK",
       "venue": "Victoria Park",
-      "notes": "Indian",
+      "notes": "Indian · SP CMC-2As · evangeline",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-07-14 - Glasgow, UK - Victoria Park - Indian Summer [AUD].txt"
@@ -6611,7 +6596,7 @@ const ARTIST_DATA = {
       "state": "Italy",
       "location": "Torino, Italy",
       "venue": "Spazio 211",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2007-07-17 - Torino, Italy - Spazio 211 [FM].txt"
@@ -6625,7 +6610,7 @@ const ARTIST_DATA = {
       "state": "Spain",
       "location": "Benicassim, Spain",
       "venue": "FIB",
-      "notes": "",
+      "notes": "davidpm",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2007-07-20 - Benicassim, Spain - FIB [FM].txt"
@@ -6639,7 +6624,7 @@ const ARTIST_DATA = {
       "state": "WA",
       "location": "Redmond, WA",
       "venue": "Marymoor Park",
-      "notes": "",
+      "notes": "SP-CMC-4U · basshead",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-08-21 - Redmond, WA - Marymoor Park [AUD].txt"
@@ -6653,7 +6638,7 @@ const ARTIST_DATA = {
       "state": "OR",
       "location": "Troutdale, OR",
       "venue": "Edgefield",
-      "notes": "",
+      "notes": "Nakamichi CM300 · yltfan",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "2007-08-22 - Troutdale, OR - Edgefield [MTX].txt"
@@ -6666,11 +6651,10 @@ const ARTIST_DATA = {
       "city": "Berkeley",
       "state": "CA",
       "location": "Berkeley, CA",
-      "venue": "Greek Theater",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2007-08-24 - Berkeley, CA - Greek Theater (Litmus) [AUD].txt"
+      "venue": "Greek Theatre",
+      "notes": "Sony ECM MS907 · litmus",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -6681,7 +6665,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Berkeley, CA",
       "venue": "Greek Theater",
-      "notes": "",
+      "notes": "WEB(M) · Core Sound Binaurals · unk",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "2007-08-24 - Berkeley, CA - Greek Theater [MTX].txt"
@@ -6695,7 +6679,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Santa Barbara, CA",
       "venue": "Santa Barbara Bowl",
-      "notes": "DAT(M) · anonymous · blg mastering",
+      "notes": "DAT(M) · anonymous",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2007-08-26 - Santa Barbara, CA - Santa Barbara Bowl - DAT(M) (anonymous) (blg mastering) [SBD].txt"
@@ -6708,11 +6692,10 @@ const ARTIST_DATA = {
       "city": "Los Angeles",
       "state": "CA",
       "location": "Los Angeles, CA",
-      "venue": "Greek Theater",
-      "notes": "CA STC-11 · brennan murphy",
+      "venue": "The Greek Theatre",
+      "notes": "Church-Audio STC-11 · brennan murphy",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2007-08-29 - Los Angeles, CA - Greek Theater [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -6723,7 +6706,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "Greek Theatre",
-      "notes": "DAT(M) · anonymous · blg mastering",
+      "notes": "DAT(M) · anonymous",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2007-08-29 - Los Angeles, CA - Greek Theatre - DAT(M) (anonymous) (blg mastering) [SBD].txt"
@@ -6737,7 +6720,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "Greek Theatre",
-      "notes": "MD(M) · Sony MD mic · dennis orr",
+      "notes": "Sony MD mic · manofshealth",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-08-29 - Los Angeles, CA - Greek Theatre - MD(M) (Sony MD mic) (dennis orr) [AUD].txt"
@@ -6751,7 +6734,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Denver, CO",
       "venue": "Fillmore Auditorium",
-      "notes": "",
+      "notes": "AT853a · jeromejello",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-09-01 - Denver, CO - Fillmore Auditorium [AUD].txt"
@@ -6765,7 +6748,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Denver, CO",
       "venue": "Fillmore Auditorium",
-      "notes": "",
+      "notes": "AT853a · jeromejello",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-09-02 - Denver, CO - Fillmore Auditorium [AUD].txt"
@@ -6779,7 +6762,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Jay Pritzker Pavilion",
-      "notes": "Millenium",
+      "notes": "Millennium · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-09-12 - Chicago, IL - Jay Pritzker Pavilion - Millenium Park [AUD].txt"
@@ -6793,7 +6776,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Dallas, TX",
       "venue": "The Palladium Ballroom",
-      "notes": "",
+      "notes": "Milab VM44 Link · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-09-14 - Dallas, TX - The Palladium Ballroom [AUD].txt"
@@ -6807,7 +6790,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Columbia, MO",
       "venue": "9th Street Summerfest",
-      "notes": "",
+      "notes": "B&K 4021s · steve brothers",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-09-19 - Columbia, MO - 9th Street Summerfest [AUD].txt"
@@ -6821,7 +6804,7 @@ const ARTIST_DATA = {
       "state": "KY",
       "location": "Louisville, KY",
       "venue": "Louisville Slugger Field",
-      "notes": "",
+      "notes": "AKG 393s · bob mouk & chad hobbs",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-09-21 - Louisville, KY - Louisville Slugger Field [AUD].txt"
@@ -6835,7 +6818,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Milwaukee, WI",
       "venue": "Eagle's Ballroom",
-      "notes": "",
+      "notes": "Earthworks sr77 · jerry eaglebarger",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-10-09 - Milwaukee, WI - Eagle's Ballroom [AUD].txt"
@@ -6849,7 +6832,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Kansas City, MO",
       "venue": "The Crossroads KC",
-      "notes": "",
+      "notes": "ADK TL · sam stratton",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-10-13 - Kansas City, MO - The Crossroads KC [AUD].txt"
@@ -6863,7 +6846,7 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Iowa City, IA",
       "venue": "Iowa Memorial Union",
-      "notes": "",
+      "notes": "Church-Audio STC-11 · ralph bryant",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-10-14 - Iowa City, IA - Iowa Memorial Union [AUD].txt"
@@ -6877,7 +6860,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Detroit, MI",
       "venue": "Fox Theatre",
-      "notes": "",
+      "notes": "DPA 4023 · dfc",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-10-17 - Detroit, MI - Fox Theatre [AUD].txt"
@@ -6891,7 +6874,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Pittsburgh, PA",
       "venue": "A.J. Palumbo Center",
-      "notes": "",
+      "notes": "ADK A-51TLs · alex herd",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-10-19 - Pittsburgh, PA - A.J. Palumbo Center [AUD].txt"
@@ -6902,13 +6885,12 @@ const ARTIST_DATA = {
       "day": 20,
       "dateStr": "10-20-2007",
       "city": "Charlottesville",
-      "state": "VA - Charlottesville Pavilion",
-      "location": "Charlottesville, VA - Charlottesville Pavilion",
-      "venue": "",
-      "notes": "",
+      "state": "VA",
+      "location": "Charlottesville, VA",
+      "venue": "Charlottesville Pavilion",
+      "notes": "B&K 4022 · craig davis",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2007-10-20 - Charlottesville, VA - Charlottesville Pavilion [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2007,
@@ -6919,7 +6901,7 @@ const ARTIST_DATA = {
       "state": "Spain",
       "location": "Bilbao, Spain",
       "venue": "Palacio Euskalduna",
-      "notes": "Basque",
+      "notes": "Sony ECM 719 · all-vox-man",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-11-11 - Bilbao, Spain - Palacio Euskalduna - Basque Couple Foxtrot [AUD].txt"
@@ -6933,7 +6915,7 @@ const ARTIST_DATA = {
       "state": "Ireland",
       "location": "Dublin, Ireland",
       "venue": "Vicar Street",
-      "notes": "",
+      "notes": "Neumann KM150 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-11-14 - Dublin, Ireland - Vicar Street [AUD].txt"
@@ -6947,7 +6929,7 @@ const ARTIST_DATA = {
       "state": "Ireland",
       "location": "Dublin, Ireland",
       "venue": "Vicar Street",
-      "notes": "",
+      "notes": "Neumann KM150 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2007-11-15 - Dublin, Ireland - Vicar Street [AUD].txt"
@@ -6960,11 +6942,10 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
+      "venue": "Riviera Theater",
+      "notes": "Audio Technica AT-899 · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2008-02-15 - Chicago, IL - Riviera Theater (AT-899) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -6975,10 +6956,10 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Riviera Theatre",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK5 · brian skalinder",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2008-02-15 - Chicago, IL - Riviera Theater (Schoeps) [AUD].txt"
+      "textFile": "2008-02-15 - Chicago, IL - Riviera Theater (AT-899) [AUD].txt"
     },
     {
       "year": 2008,
@@ -6988,39 +6969,62 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-02-16 - Chicago, IL - Riviera Theater (SR77s) [AUD].txt"
-    },
-    {
-      "year": 2008,
-      "month": 2,
-      "day": 16,
-      "dateStr": "2-16-2008",
-      "city": "Chicago",
-      "state": "IL",
-      "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-02-16 - Chicago, IL - Riviera Theater (SR77s) [AUD].txt"
-    },
-    {
-      "year": 2008,
-      "month": 2,
-      "day": 16,
-      "dateStr": "2-16-2008",
-      "city": "Chicago",
-      "state": "IL",
-      "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
+      "venue": "Riviera Theater",
+      "notes": "Earthworks SR77 · yltfan, jerry eaglebarger",
       "version": "MTX",
-      "format": "FLAC",
-      "textFile": "2008-02-16  - Chicago, IL - Riviera Theater (thir13en) [MTX].txt"
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 2,
+      "day": 16,
+      "dateStr": "2-16-2008",
+      "city": "Chicago",
+      "state": "IL",
+      "location": "Chicago, IL",
+      "venue": "Riviera Theater",
+      "notes": "SR77s · unk",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 2,
+      "day": 16,
+      "dateStr": "2-16-2008",
+      "city": "Chicago",
+      "state": "IL",
+      "location": "Chicago, IL",
+      "venue": "Riviera Theater",
+      "notes": "Schoeps MK5 · brian skalinder",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 2,
+      "day": 18,
+      "dateStr": "2-18-2008",
+      "city": "Chicago",
+      "state": "IL",
+      "location": "Chicago, IL",
+      "venue": "Riviera Theater",
+      "notes": "Neumann AK40s · john dewey",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 2,
+      "day": 18,
+      "dateStr": "2-18-2008",
+      "city": "Chicago",
+      "state": "IL",
+      "location": "Chicago, IL",
+      "venue": "Riviera Theater",
+      "notes": "Earthworks SR77s · jerry eaglebarger",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7031,7 +7035,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Riviera Theatre",
-      "notes": "",
+      "notes": "Schoeps MK4 · darktrain",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-02-18 - Chicago, IL - Riviera Theater (Neumann AK40s) [AUD].txt"
@@ -7039,30 +7043,15 @@ const ARTIST_DATA = {
     {
       "year": 2008,
       "month": 2,
-      "day": 18,
-      "dateStr": "2-18-2008",
+      "day": 19,
+      "dateStr": "2-19-2008",
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-02-18 - Chicago, IL - Riviera Theater (Schoeps) [AUD].txt"
-    },
-    {
-      "year": 2008,
-      "month": 2,
-      "day": 18,
-      "dateStr": "2-18-2008",
-      "city": "Chicago",
-      "state": "IL",
-      "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-02-18 - Chicago, IL - Riviera Theater (Schoeps) [AUD].txt"
+      "venue": "Riviera Theater",
+      "notes": "unk",
+      "version": "FM",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7072,11 +7061,10 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
+      "venue": "Riviera Theater",
+      "notes": "Neumann AK40s · john dewey",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2008-02-19  -Chicago, IL - Riviera Theater (Stereo) [FM].txt"
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7086,25 +7074,10 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-02-19 - Chicago, IL - Riviera Theater (Mono) [FM].txt"
-    },
-    {
-      "year": 2008,
-      "month": 2,
-      "day": 19,
-      "dateStr": "2-19-2008",
-      "city": "Chicago",
-      "state": "IL",
-      "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-02-19 - Chicago, IL - Riviera Theater (Mono) [FM].txt"
+      "venue": "Riviera Theater",
+      "notes": "unk",
+      "version": "FM",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7114,11 +7087,10 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
+      "venue": "Riviera Theater",
+      "notes": "Neumann AK40s · john dewey",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2008-02-20 - Chicago, IL - Riviera Theater (AK40s) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7128,11 +7100,10 @@ const ARTIST_DATA = {
       "city": "Chicago",
       "state": "IL",
       "location": "Chicago, IL",
-      "venue": "Riviera Theatre",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-02-20 - Chicago, IL - Riviera Theater [WEBCAST].txt"
+      "venue": "Riviera Theater",
+      "notes": "unk",
+      "version": "WEBCAST",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7143,7 +7114,7 @@ const ARTIST_DATA = {
       "state": "OH",
       "location": "Lakewood, OH",
       "venue": "Lakewood Civic Auditorium",
-      "notes": "",
+      "notes": "AKG 391 · rhett",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-02-22 - Lakewood, OH - Lakewood Civic Auditorium [AUD].txt"
@@ -7157,7 +7128,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Upper Darby, PA",
       "venue": "Tower Theater",
-      "notes": "",
+      "notes": "AKG 414 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-02-23 - Upper Darby, PA - Tower Theater [AUD].txt"
@@ -7184,7 +7155,7 @@ const ARTIST_DATA = {
       "state": "CT",
       "location": "New Haven, CT",
       "venue": "Shubert Theater",
-      "notes": "",
+      "notes": "Schoeps MK41 · richard campbell",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-02-24 - New Haven, CT - Shubert Theater [AUD].txt"
@@ -7195,13 +7166,12 @@ const ARTIST_DATA = {
       "day": 26,
       "dateStr": "2-26-2008",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
-      "venue": "9:30 Club",
-      "notes": "",
+      "state": "DC",
+      "location": "Washington, DC",
+      "venue": "930 Club",
+      "notes": "Schoeps MK4 · mbho",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2008-02-26 - Washington, D.C. - 930 Club (MBHO) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7209,13 +7179,13 @@ const ARTIST_DATA = {
       "day": 26,
       "dateStr": "2-26-2008",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
+      "state": "DC",
+      "location": "Washington, DC",
       "venue": "9:30 Club",
-      "notes": "",
-      "version": "",
+      "notes": "B&K 4022 · john paradiso",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2008-02-26 - Washington, D.C. - 930 Club [AUD].txt"
+      "textFile": "2008-02-26 - Washington, D.C. - 930 Club (MBHO) [AUD].txt"
     },
     {
       "year": 2008,
@@ -7223,10 +7193,10 @@ const ARTIST_DATA = {
       "day": 27,
       "dateStr": "2-27-2008",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
+      "state": "DC",
+      "location": "Washington, DC",
       "venue": "9:30 Club",
-      "notes": "",
+      "notes": "DPA 4011s · mark lynn",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-02-27 - Washington, D.C. - 930 Club (4011s) [AUD] .txt"
@@ -7237,13 +7207,12 @@ const ARTIST_DATA = {
       "day": 27,
       "dateStr": "2-27-2008",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
-      "venue": "9:30 Club",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-02-27 - Washington, D.C. - 930 Club (MK4) [AUD].txt"
+      "state": "DC",
+      "location": "Washington, DC",
+      "venue": "930 Club",
+      "notes": "B&K 4022 · craig davis",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7251,13 +7220,13 @@ const ARTIST_DATA = {
       "day": 27,
       "dateStr": "2-27-2008",
       "city": "Washington",
-      "state": "D.C.",
-      "location": "Washington, D.C.",
+      "state": "DC",
+      "location": "Washington, DC",
       "venue": "9:30 Club",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK4 · innis nelson",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2008-02-27 - Washington, D.C. - 930 Club (MK4) [AUD].txt"
+      "textFile": "2008-02-27 - Washington, D.C. - 930 Club (4011s) [AUD] .txt"
     },
     {
       "year": 2008,
@@ -7268,7 +7237,7 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Nashville, TN",
       "venue": "Ryman Auditorium",
-      "notes": "",
+      "notes": "Edirol R-09 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-03-02 - Nashville, TN - Ryman Auditorium [AUD].txt"
@@ -7282,7 +7251,7 @@ const ARTIST_DATA = {
       "state": "AL",
       "location": "Mobile, AL",
       "venue": "Mobile Civic Center Theater",
-      "notes": "",
+      "notes": "Schoeps MK4 · stuart tackett",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-03-03 - Mobile, AL - Mobile Civic Center Theater [AUD].txt"
@@ -7296,7 +7265,7 @@ const ARTIST_DATA = {
       "state": "LA",
       "location": "New Orleans, LA",
       "venue": "Tipitina's",
-      "notes": "",
+      "notes": "Schoeps MK41 · stuart tackett",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-03-04 - New Orleans, LA - Tipitina's [AUD].txt"
@@ -7310,7 +7279,7 @@ const ARTIST_DATA = {
       "state": "LA",
       "location": "New Orleans, LA",
       "venue": "Tipitina's",
-      "notes": "",
+      "notes": "AKG463 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-03-05 - New Orleans, LA - Tipitina's (AKG463) [AUD].txt"
@@ -7324,10 +7293,10 @@ const ARTIST_DATA = {
       "state": "LA",
       "location": "New Orleans, LA",
       "venue": "Tipitina's",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK41 · stuart tackett",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2008-03-05 - New Orleans, LA - Tipitina's [AUD].txt"
+      "textFile": "2008-03-05 - New Orleans, LA - Tipitina's (AKG463) [AUD].txt"
     },
     {
       "year": 2008,
@@ -7338,10 +7307,10 @@ const ARTIST_DATA = {
       "state": "LA",
       "location": "New Orleans, LA",
       "venue": "Tipitina's",
-      "notes": "",
-      "version": "",
+      "notes": "Neumann KM150 · mkh studios",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2008-03-05 - New Orleans, LA - Tipitina's [AUD].txt"
+      "textFile": "2008-03-05 - New Orleans, LA - Tipitina's (AKG463) [AUD].txt"
     },
     {
       "year": 2008,
@@ -7352,7 +7321,7 @@ const ARTIST_DATA = {
       "state": "OK",
       "location": "Tulsa, OK",
       "venue": "Cain's Ballroom",
-      "notes": "",
+      "notes": "B&K 4021s · rodney bryan",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-03-08 - Tulsa, OK - Cain's Ballroom [AUD].txt"
@@ -7393,8 +7362,8 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Des Moines, IA",
       "venue": "Val Air Ballroom",
-      "notes": "",
-      "version": "",
+      "notes": "Church-Audio STC-11 · ralph bryant",
+      "version": "AUD",
       "format": "FLAC"
     },
     {
@@ -7406,7 +7375,7 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Des Moines, IA",
       "venue": "Val Air Ballroom",
-      "notes": "",
+      "notes": "AKG 460B/CK63 · mark swanda, brian roy",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "2008-03-09 - Des Moines, IA - Val Air Ballroom [MTX].txt"
@@ -7420,7 +7389,7 @@ const ARTIST_DATA = {
       "state": "Australia",
       "location": "Sydney, Australia",
       "venue": "Enmore Theatre",
-      "notes": "",
+      "notes": "Tascam DR1 · dfc",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-03-18 - Sydney, Australia - Enmore Theatre [AUD].txt"
@@ -7434,7 +7403,7 @@ const ARTIST_DATA = {
       "state": "Australia",
       "location": "Melbourne, Australia",
       "venue": "Palace Theatre",
-      "notes": "",
+      "notes": "Audix m1290 · adam",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-03-26 - Melbourne, Australia - Palace Theatre [AUD].txt"
@@ -7448,7 +7417,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Rochester, MN",
       "venue": "Mayo Civic Center",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-04-30 - Rochester, MN - Mayo Civic Center [AUD].txt"
@@ -7459,10 +7428,10 @@ const ARTIST_DATA = {
       "day": 2,
       "dateStr": "5-2-2008",
       "city": "Winnipeg",
-      "state": "Manitoba",
-      "location": "Winnipeg, Manitoba",
+      "state": "Canada",
+      "location": "Winnipeg, Canada",
       "venue": "Burton Cummings Theatre",
-      "notes": "",
+      "notes": "Sony ECM-DS70P · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-05-02 - Winnipeg, Manitoba - Burton Cummings Theatre [AUD].txt"
@@ -7476,7 +7445,7 @@ const ARTIST_DATA = {
       "state": "MT",
       "location": "Bozeman, MT",
       "venue": "The Emerson Cultural Center",
-      "notes": "",
+      "notes": "Oktava MK012s · bob wall",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-05-04 - Bozeman, MT - The Emerson Cultural Center [AUD].txt"
@@ -7490,7 +7459,7 @@ const ARTIST_DATA = {
       "state": "MT",
       "location": "Missoula, MT",
       "venue": "Adams Center",
-      "notes": "",
+      "notes": "SP-CMC8 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-05-05 - Missoula, MT - Adams Center [AUD].txt"
@@ -7504,7 +7473,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Colorado Springs, CO",
       "venue": "Pikes Peak Center",
-      "notes": "",
+      "notes": "Neumann KM184 · alex georgopoulos",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-05-08 - Colorado Springs, CO - Pikes Peak Center (KM184) [AUD].txt"
@@ -7518,10 +7487,10 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Colorado Springs, CO",
       "venue": "Pikes Peak Center",
-      "notes": "",
-      "version": "",
+      "notes": "Neumann KM184 · tim markham",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2008-05-08 - Colorado Springs, CO - Pikes Peak Center (Neumann) [AUD].rtf"
+      "textFile": "2008-05-08 - Colorado Springs, CO - Pikes Peak Center (KM184) [AUD].txt"
     },
     {
       "year": 2008,
@@ -7532,7 +7501,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "Stubb's",
-      "notes": "",
+      "notes": "AKG 481 · lee hart",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-05-11 - Austin, TX - Stubb's [AUD].txt"
@@ -7546,7 +7515,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "Stubb's",
-      "notes": "",
+      "notes": "MBHO 603a/ka200 · lee hart",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-05-12 - Austin, TX - Stubb's (MBHO) [AUD].txt"
@@ -7560,10 +7529,10 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Austin, TX",
       "venue": "Stubb's",
-      "notes": "",
-      "version": "",
+      "notes": "Beyerdynamic MC930 · drew falconieri",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2008-05-12 - Austin, TX - Stubb's (MC930) [AUD].txt"
+      "textFile": "2008-05-12 - Austin, TX - Stubb's (MBHO) [AUD].txt"
     },
     {
       "year": 2008,
@@ -7574,7 +7543,7 @@ const ARTIST_DATA = {
       "state": "KS",
       "location": "Lawrence, KS",
       "venue": "9th and New Hampshire",
-      "notes": "",
+      "notes": "ADK TL · sam stratton",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-05-14 - Lawrence, KS - 9th and New Hampshire [AUD].txt"
@@ -7588,10 +7557,10 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "The Pageant",
-      "notes": "",
-      "version": "",
+      "notes": "Shure KSM141 · steve brothers",
+      "version": "MTX",
       "format": "FLAC",
-      "textFile": "2008-05-15 - St. Louis, MO - The Pageant [SBD-LOSSY].txt"
+      "textFile": "2008-05-15 - St. Louis, MO - The Pageant [MTX].txt"
     },
     {
       "year": 2008,
@@ -7602,10 +7571,9 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "The Pageant",
-      "notes": "",
-      "version": "MTX",
-      "format": "FLAC",
-      "textFile": "2008-05-15 - St. Louis, MO - The Pageant [MTX].txt"
+      "notes": "unk",
+      "version": "SBD-LOSSY",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7616,38 +7584,23 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "The Pageant",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-05-16 - St. Louis, MO - The Pageant [SBD-LOSSY].txt"
-    },
-    {
-      "year": 2008,
-      "month": 5,
-      "day": 16,
-      "dateStr": "5-16-2008",
-      "city": "St. Louis",
-      "state": "MO",
-      "location": "St. Louis, MO",
-      "venue": "The Pageant",
-      "notes": "",
+      "notes": "Shure KSM141 · steve brothers",
       "version": "MTX",
-      "format": "",
+      "format": "FLAC",
       "textFile": "2008-05-16 - St. Louis, MO - The Pageant [MTX].txt"
     },
     {
       "year": 2008,
       "month": 5,
-      "day": 17,
-      "dateStr": "5-17-2008",
+      "day": 16,
+      "dateStr": "5-16-2008",
       "city": "St. Louis",
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "The Pageant",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-05-17 - St. Louis, MO - The Pageant [AUD].txt"
+      "notes": "unk",
+      "version": "SBD-LOSSY",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7658,10 +7611,22 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "The Pageant",
-      "notes": "",
-      "version": "MTX",
-      "format": "FLAC",
-      "textFile": "2008-05-17 - St. Louis, MO - The Pageant [SBD-LOSSY].txt"
+      "notes": "B&K 4021s · steve brothers",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 5,
+      "day": 17,
+      "dateStr": "5-17-2008",
+      "city": "St. Louis",
+      "state": "MO",
+      "location": "St. Louis, MO",
+      "venue": "The Pageant",
+      "notes": "unk",
+      "version": "SBD-LOSSY",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7672,7 +7637,7 @@ const ARTIST_DATA = {
       "state": "AK",
       "location": "Fairbanks, AK",
       "venue": "Blue Loon",
-      "notes": "",
+      "notes": "Sonic Studios DSM-6P · steve \"ballsup\" hagar",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-07-25 - Fairbanks, AK - Blue Loon (DSM-6P) [AUD].txt"
@@ -7686,10 +7651,10 @@ const ARTIST_DATA = {
       "state": "AK",
       "location": "Fairbanks, AK",
       "venue": "Blue Loon",
-      "notes": "",
-      "version": "",
+      "notes": "SP-CMC-4U · basshead",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2008-07-25 - Fairbanks, AK - Blue Loon (SP-CMC-4U) [AUD].txt"
+      "textFile": "2008-07-25 - Fairbanks, AK - Blue Loon (DSM-6P) [AUD].txt"
     },
     {
       "year": 2008,
@@ -7700,7 +7665,7 @@ const ARTIST_DATA = {
       "state": "AK",
       "location": "Anchorage, AK",
       "venue": "Moose's Tooth Anniversary Party",
-      "notes": "",
+      "notes": "Audio-Technica AT822 · jim maley",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-07-26 - Anchorage, AK - Moose's Tooth Anniversary Party [AUD].txt"
@@ -7714,10 +7679,9 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Grant Park",
-      "notes": "Lollapalooza",
-      "version": "WEB",
-      "format": "DVD",
-      "textFile": "2008-08-02 - Chicago, IL - Grant Park - Lollapalooza Webcast[DVD].txt"
+      "notes": "Lollapalooza · unk",
+      "version": "",
+      "format": "DVD"
     },
     {
       "year": 2008,
@@ -7728,7 +7692,7 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Indianapolis, IN",
       "venue": "White River State Park",
-      "notes": "Whitelies",
+      "notes": "Whitelies · CSB · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-04 - Indianapolis, IN - White River State Park - Whitelies Lawn (DPA 4023) [AUD].txt"
@@ -7742,7 +7706,7 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Indianapolis, IN",
       "venue": "White River State Park",
-      "notes": "Whitelies",
+      "notes": "Whitelies · DPA 4023 · george wang",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-04 - Indianapolis, IN - White River State Park - Whitelies Lawn (DPA 4023) [AUD].txt"
@@ -7756,7 +7720,7 @@ const ARTIST_DATA = {
       "state": "FL",
       "location": "Jacksonville, FL",
       "venue": "Florida Theatre",
-      "notes": "",
+      "notes": "DPA 4060 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-06 - Jacksonville, FL - Florida Theatre (DPA 4060) [AUD].txt"
@@ -7770,7 +7734,7 @@ const ARTIST_DATA = {
       "state": "FL",
       "location": "Jacksonville, FL",
       "venue": "Florida Theatre",
-      "notes": "",
+      "notes": "suites",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-06 - Jacksonville, FL - Florida Theatre (DPA 4060) [AUD].txt"
@@ -7784,7 +7748,7 @@ const ARTIST_DATA = {
       "state": "SC",
       "location": "North Charleston, SC",
       "venue": "North Charleston Performing Arts Center",
-      "notes": "",
+      "notes": "Schoeps MK41 · baustin",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-07 - North Charleston, SC - North Charleston Performing Arts Center (Schoeps) [AUD].txt"
@@ -7798,7 +7762,7 @@ const ARTIST_DATA = {
       "state": "SC",
       "location": "North Charleston, SC",
       "venue": "North Charleston Performing Arts Center",
-      "notes": "",
+      "notes": "Schoeps MK4/MK8 · stuart tackett",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-07 - North Charleston, SC - North Charleston Performing Arts Center (Schoeps) [AUD].txt"
@@ -7812,7 +7776,34 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Cary, NC",
       "venue": "Koka Booth Amphitheatre",
-      "notes": "",
+      "notes": "B&K 4022 · craig davis",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "2008-08-08 - Cary, NC - Koka Booth Amphitheatre (4022) [AUD].txt"
+    },
+    {
+      "year": 2008,
+      "month": 8,
+      "day": 8,
+      "dateStr": "8-8-2008",
+      "city": "Cary",
+      "state": "NC",
+      "location": "Cary, NC",
+      "venue": "Koka Booth Amphitheatre At Regency Park",
+      "notes": "DPA 4023 · george wang",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 8,
+      "day": 8,
+      "dateStr": "8-8-2008",
+      "city": "Cary",
+      "state": "NC",
+      "location": "Cary, NC",
+      "venue": "Koka Booth Amphitheatre",
+      "notes": "Schoeps MK4 · robbie dunn",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-08 - Cary, NC - Koka Booth Amphitheatre (4022) [AUD].txt"
@@ -7826,52 +7817,23 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Cary, NC",
       "venue": "Koka Booth Amphitheatre",
-      "notes": "",
-      "version": "",
+      "notes": "Zoom H2 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2008-08-08 - Cary, NC - Koka Booth Amphitheatre (Zoom H2) [AUD].txt"
-    },
-    {
-      "year": 2008,
-      "month": 8,
-      "day": 8,
-      "dateStr": "8-8-2008",
-      "city": "Cary",
-      "state": "NC",
-      "location": "Cary, NC",
-      "venue": "Koka Booth Amphitheatre",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-08-08 - Cary, NC - Koka Booth Amphitheatre (Zoom H2) [AUD].txt"
-    },
-    {
-      "year": 2008,
-      "month": 8,
-      "day": 8,
-      "dateStr": "8-8-2008",
-      "city": "Cary",
-      "state": "NC",
-      "location": "Cary, NC",
-      "venue": "Koka Booth Amphitheatre",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-08-08 - Cary, NC - Koka Booth Amphitheatre (Zoom H2) [AUD].txt"
+      "textFile": "2008-08-08 - Cary, NC - Koka Booth Amphitheatre (4022) [AUD].txt"
     },
     {
       "year": 2008,
       "month": 8,
       "day": 9,
       "dateStr": "8-9-2008",
-      "city": "Balimore",
+      "city": "Baltimore",
       "state": "MD",
-      "location": "Balimore, MD",
-      "venue": "Pimplico Field",
-      "notes": "North",
+      "location": "Baltimore, MD",
+      "venue": "Pimlico Field",
+      "notes": "North · Neumann KM184 · su6oxone",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2008-08-09 - Baltimore, MD - Pimplico Field - North Stage [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -7882,7 +7844,7 @@ const ARTIST_DATA = {
       "state": "DE",
       "location": "Wilmington, DE",
       "venue": "Grand Opera House",
-      "notes": "",
+      "notes": "Schoeps MK41 · jon merin",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-10 - Wilmington, DE - Grand Opera House [AUD].txt"
@@ -7896,7 +7858,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Lenox, MA",
       "venue": "Tanglewood",
-      "notes": "",
+      "notes": "Neumann KM184 · chris moore",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-12 - Lenox, MA - Tanglewood [AUD].txt"
@@ -7910,7 +7872,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "Brooklyn, NY",
       "venue": "McCarren Park Pool",
-      "notes": "",
+      "notes": "DPA 4027 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-13 - Brooklyn, NY - McCarren Park Pool (KM-150s) [AUD].txt"
@@ -7924,7 +7886,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "Brooklyn, NY",
       "venue": "McCarren Park Pool",
-      "notes": "",
+      "notes": "Neumann KM-150 · nyctaper",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-13 - Brooklyn, NY - McCarren Park Pool (KM-150s) [AUD].txt"
@@ -7938,7 +7900,7 @@ const ARTIST_DATA = {
       "state": "OR",
       "location": "Bend, OR",
       "venue": "Les Schwab Amphitheater",
-      "notes": "",
+      "notes": "Microtech-Gefell UM70S · mike albright",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-08-23 - Bend, OR - Les Schwab Amphitheater [AUD].txt"
@@ -7952,7 +7914,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Mountain View, CA",
       "venue": "Shoreline Amphitheater",
-      "notes": "Bridge · All Sets",
+      "notes": "Bridge · Neumann KM140s · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-10-25 - Mountain View, CA - Shoreline Amphitheater - Bridge School Benefit (KM140s) [AUD].txt"
@@ -7966,7 +7928,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Mountain View, CA",
       "venue": "Shoreline Amphitheater",
-      "notes": "Bridge · All Sets",
+      "notes": "Bridge · Schoeps · 102 center",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-10-26  - Mountain View, CA - Shoreline Amphitheater - Bridge School Benefit (Schoeps) [AUD].txt"
@@ -7977,10 +7939,10 @@ const ARTIST_DATA = {
       "day": 29,
       "dateStr": "11-29-2008",
       "city": "Halifax",
-      "state": "Nova Scotia",
-      "location": "Halifax, Nova Scotia",
+      "state": "Canada",
+      "location": "Halifax, Canada",
       "venue": "Halifax Metro Center",
-      "notes": "Custom mics > Edirol R-09 · scotianbill",
+      "notes": "Custom homemade mics · scotianbill",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-11-29 - Halifax, Nova Scotia - Halifax Metro Center [AUD].txt"
@@ -7991,10 +7953,10 @@ const ARTIST_DATA = {
       "day": 4,
       "dateStr": "12-4-2008",
       "city": "Toronto",
-      "state": "Ontario",
-      "location": "Toronto, Ontario",
+      "state": "Canada",
+      "location": "Toronto, Canada",
       "venue": "Air Canada Centre",
-      "notes": "",
+      "notes": "CSC · burnboy",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-04 - Toronto, Ontario - Air Canada Centre [AUD].txt"
@@ -8005,10 +7967,10 @@ const ARTIST_DATA = {
       "day": 4,
       "dateStr": "12-4-2008",
       "city": "Toronto",
-      "state": "Ontario",
-      "location": "Toronto, Ontario",
+      "state": "Canada",
+      "location": "Toronto, Canada",
       "venue": "Air Canada Centre",
-      "notes": "CSC · burnboy",
+      "notes": "Core Sound Cards · burnboy",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-04 - Toronto, Ontario - Air Canada Centre [AUD].txt"
@@ -8022,10 +7984,9 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "Rochester, NY",
       "venue": "Auditorium Theater",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-12-06 - Rochester, NY - Auditorium Theatre [AUD].txt"
+      "notes": "DPA 4022 · matt falise",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -8035,11 +7996,10 @@ const ARTIST_DATA = {
       "city": "Rochester",
       "state": "NY",
       "location": "Rochester, NY",
-      "venue": "Auditorium Theater",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2008-12-06 - Rochester, NY - Auditorium Theatre [AUD].txt"
+      "venue": "Auditorium Theatre",
+      "notes": "Neumann KM150 · unk",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -8049,11 +8009,10 @@ const ARTIST_DATA = {
       "city": "Rochester",
       "state": "NY",
       "location": "Rochester, NY",
-      "venue": "Auditorium Theater",
-      "notes": "",
+      "venue": "Auditorium Theatre",
+      "notes": "Neumann KM150 · pat",
       "version": "MTX",
-      "format": "FLAC",
-      "textFile": "2008-12-06 - Rochester, NY - Auditorium Theatre [MTX].rtf"
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -8064,7 +8023,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Auburn Hills, MI",
       "venue": "Palace of Auburn Hills",
-      "notes": "",
+      "notes": "CSB · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-07 - Auburn Hills, MI - Palace of Auburn Hills (RO9) [AUD].txt"
@@ -8078,7 +8037,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Auburn Hills, MI",
       "venue": "Palace of Auburn Hills",
-      "notes": "",
+      "notes": "Edirol R-09 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-07 - Auburn Hills, MI - Palace of Auburn Hills (RO9) [AUD].txt"
@@ -8092,24 +8051,9 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "Spectrum",
-      "notes": "",
-      "version": "SBD",
-      "format": "FLAC",
-      "textFile": "2008-12-12 - Philadelphia, PA - Spectrum [SBD].txt"
-    },
-    {
-      "year": 2008,
-      "month": 12,
-      "day": 12,
-      "dateStr": "12-12-2008",
-      "city": "Philadelphia",
-      "state": "PA",
-      "location": "Philadelphia, PA",
-      "venue": "Wachovia Spectrum",
-      "notes": "KM150s · flying gonz/nicky c production",
+      "notes": "Neumann KM150 · flying gonz",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2008-12-12 - Philadelphia, PA - Spectrum (Schoeps) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -8119,25 +8063,36 @@ const ARTIST_DATA = {
       "city": "Philadelphia",
       "state": "PA",
       "location": "Philadelphia, PA",
-      "venue": "Wachovia Spectrum",
-      "notes": "MK41s · tapeworm",
-      "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2008-12-12 - Philadelphia, PA - Spectrum (Schoeps) [AUD].txt"
-    },
-    {
-      "year": 2008,
-      "month": 12,
-      "day": 12,
-      "dateStr": "12-12-2008",
-      "city": "Philadelphia",
-      "state": "PA",
-      "location": "Philadelphia, PA",
-      "venue": "Wachovia Spectrum",
+      "venue": "Spectrum",
       "notes": "Schoeps MK41s · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2008-12-12 - Philadelphia, PA - Spectrum (Schoeps) [AUD].txt"
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 12,
+      "day": 12,
+      "dateStr": "12-12-2008",
+      "city": "Philadelphia",
+      "state": "PA",
+      "location": "Philadelphia, PA",
+      "venue": "Spectrum",
+      "notes": "Schoeps MK-41 · unk",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2008,
+      "month": 12,
+      "day": 12,
+      "dateStr": "12-12-2008",
+      "city": "Philadelphia",
+      "state": "PA",
+      "location": "Philadelphia, PA",
+      "venue": "The Spectrum",
+      "notes": "unk",
+      "version": "SBD",
+      "format": "FLAC"
     },
     {
       "year": 2008,
@@ -8148,7 +8103,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "Wachovia Spectrum",
-      "notes": "SBD + MK41 Matrix",
+      "notes": "Schoeps MK41 · edtyre",
       "version": "MIX",
       "format": "FLAC",
       "textFile": "2008-12-12 - Philadelphia, PA - Wachovia Spectrum (SBD + MK41 Matrix) -BTE- [MIX].txt"
@@ -8162,7 +8117,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Worcester, MA",
       "venue": "DCU Center",
-      "notes": "",
+      "notes": "Sony ECM-MS907 · musicjaime",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-13 - Worcester, MA - DCU Center (ECM) [AUD].txt"
@@ -8176,7 +8131,7 @@ const ARTIST_DATA = {
       "state": "MD",
       "location": "Baltimore, MD",
       "venue": "Lyric Opera House",
-      "notes": "",
+      "notes": "B&K 4022 · craig davis",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-14 - Baltimore, MD - Lyric Opera House (MK41) [AUD].txt"
@@ -8190,7 +8145,7 @@ const ARTIST_DATA = {
       "state": "MD",
       "location": "Baltimore, MD",
       "venue": "Lyric Opera House",
-      "notes": "",
+      "notes": "Schoeps MK41 · innis nelson",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-14 - Baltimore, MD - Lyric Opera House (MK41) [AUD].txt"
@@ -8204,7 +8159,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Madison Square Garden",
-      "notes": "",
+      "notes": "DPA 4021 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-15 - New York, NY - Madison Square Garden (MK41) [AUD].txt"
@@ -8218,7 +8173,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Madison Square Garden",
-      "notes": "",
+      "notes": "Schoeps MK41 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-15 - New York, NY - Madison Square Garden (MK41) [AUD].txt"
@@ -8232,7 +8187,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Madison Square Garden",
-      "notes": "",
+      "notes": "DPA 4023s · scb",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2008-12-16 - New York, NY - Madison Square Garden (DPA) [AUD].txt"
@@ -8246,7 +8201,7 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Bloomington, IN",
       "venue": "Indiana University Auditorium",
-      "notes": "",
+      "notes": "DPA 4061 · rob o'brien",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-04-16 - Bloomington, IN - Indiana University Auditorium (4061) [AUD].txt"
@@ -8260,10 +8215,10 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Bloomington, IN",
       "venue": "Indiana University Auditorium",
-      "notes": "",
-      "version": "",
+      "notes": "Fixed · Nakamichi CM300 · patrick moore",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-04-16 - Bloomington, IN - Indiana University Auditorium (SP-CMC2As) [AUD].rtf"
+      "textFile": "2009-04-16 - Bloomington, IN - Indiana University Auditorium (4061) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8274,10 +8229,10 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "Bloomington, IN",
       "venue": "Indiana University Auditorium",
-      "notes": "",
-      "version": "",
+      "notes": "SP-CMC2As · ryan earle",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-04-16 - Bloomington, IN - Indiana University Auditorium (SP-CMC2As) [AUD].rtf"
+      "textFile": "2009-04-16 - Bloomington, IN - Indiana University Auditorium (4061) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8301,7 +8256,7 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Knoxville, TN",
       "venue": "Tennessee Theater",
-      "notes": "",
+      "notes": "Neumann AK40 · brian hadella",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-04-18 - Knoxville, TN - Tennessee Theater (AK40) [AUD].txt"
@@ -8315,10 +8270,10 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Knoxville, TN",
       "venue": "Tennessee Theater",
-      "notes": "",
-      "version": "",
+      "notes": "DPA 4023 · george wang",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-04-18 - Knoxville, TN - Tennessee Theater (MK41) [AUD].txt"
+      "textFile": "2009-04-18 - Knoxville, TN - Tennessee Theater (AK40) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8329,10 +8284,10 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Knoxville, TN",
       "venue": "Tennessee Theater",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK-4 · jimbo pollock",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-04-18 - Knoxville, TN - Tennessee Theater (MK41) [AUD].txt"
+      "textFile": "2009-04-18 - Knoxville, TN - Tennessee Theater (AK40) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8343,7 +8298,7 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Athens, GA",
       "venue": "Classic Center Theater",
-      "notes": "",
+      "notes": "Schoeps MK41 · stu tackett",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-04-20 - Athens, GA - Classic Center Theater (Schoeps) [AUD].txt"
@@ -8357,7 +8312,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Asheville, NC",
       "venue": "Thomas Wolfe Auditorium",
-      "notes": "",
+      "notes": "DPA 4023 · george wang",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-04-21 - Asheville, NC - Thomas Wolfe Auditorium (4023) [AUD].txt"
@@ -8371,10 +8326,10 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Asheville, NC",
       "venue": "Thomas Wolfe Auditorium",
-      "notes": "",
-      "version": "",
+      "notes": "Neumann AK40 · brian hadella",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-04-21 - Asheville, NC - Thomas Wolfe Auditorium (MK4) [AUD].txt"
+      "textFile": "2009-04-21 - Asheville, NC - Thomas Wolfe Auditorium (4023) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8385,10 +8340,10 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Asheville, NC",
       "venue": "Thomas Wolfe Auditorium",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK-4 · jimbo pollock",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-04-21 - Asheville, NC - Thomas Wolfe Auditorium (MK4) [AUD].txt"
+      "textFile": "2009-04-21 - Asheville, NC - Thomas Wolfe Auditorium (4023) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8399,10 +8354,10 @@ const ARTIST_DATA = {
       "state": "AL",
       "location": "Birmingham, AL",
       "venue": "Sloss Furnace",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK21 · jlh",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-04-22 - Birmingham, AL - Sloss Furnace [DPA 4023) [AUD].txt"
+      "textFile": "2009-04-22 - Birmingham, AL - Sloss Furnace (MK21) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8413,10 +8368,10 @@ const ARTIST_DATA = {
       "state": "AL",
       "location": "Birmingham, AL",
       "venue": "Sloss Furnace",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps CCM 4 · dennis tyler",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-04-22 - Birmingham, AL - Sloss Furnace [DPA 4023) [AUD].txt"
+      "textFile": "2009-04-22 - Birmingham, AL - Sloss Furnace (MK21) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8427,7 +8382,7 @@ const ARTIST_DATA = {
       "state": "AL",
       "location": "Birmingham, AL",
       "venue": "Sloss Furnace",
-      "notes": "",
+      "notes": "DPA 4023 · chris hall",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-04-22 - Birmingham, AL - Sloss Furnace (MK21) [AUD].txt"
@@ -8441,7 +8396,7 @@ const ARTIST_DATA = {
       "state": "MS",
       "location": "Oxford, MS",
       "venue": "The Lyric",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-04-23 - Oxford, MS - The Lyric [AUD].txt"
@@ -8455,7 +8410,7 @@ const ARTIST_DATA = {
       "state": "Spain",
       "location": "Sevilla, Spain",
       "venue": "Festival Territorios",
-      "notes": "",
+      "notes": "unk",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2009-05-29 - Sevilla, Spain - Festival Territorios [FM].txt"
@@ -8469,7 +8424,7 @@ const ARTIST_DATA = {
       "state": "Spain",
       "location": "San Sebastian, Spain",
       "venue": "Kursaal",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -8481,11 +8436,10 @@ const ARTIST_DATA = {
       "city": "Cincinnati",
       "state": "OH",
       "location": "Cincinnati, OH",
-      "venue": "Aronoff Center for the Arts",
-      "notes": "",
+      "venue": "Aronoff Center For The Arts",
+      "notes": "DPA 4021 · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2009-06-12 - Cincinnati, OH - Aronoff Center For The Arts [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -8495,11 +8449,10 @@ const ARTIST_DATA = {
       "city": "Manchester",
       "state": "TN",
       "location": "Manchester, TN",
-      "venue": "Bonaroo",
-      "notes": "What",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2009-06-13 - Manchester, TN - Bonnaroo - What Stage (TLM-170) [AUD].txt"
+      "venue": "Bonnaroo",
+      "notes": "What · CA-11s · litmus",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -8509,11 +8462,10 @@ const ARTIST_DATA = {
       "city": "Manchester",
       "state": "TN",
       "location": "Manchester, TN",
-      "venue": "Bonaroo",
-      "notes": "What",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2009-06-13 - Manchester, TN - Bonnaroo - What Stage (TLM-170) [AUD].txt"
+      "venue": "What Stage @ Bonnaroo",
+      "notes": "DPA 4022 · brian hadella",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -8523,11 +8475,10 @@ const ARTIST_DATA = {
       "city": "Manchester",
       "state": "TN",
       "location": "Manchester, TN",
-      "venue": "Bonaroo",
-      "notes": "What",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2009-06-13 - Manchester, TN - Bonnaroo - What Stage (TLM-170) [AUD].txt"
+      "venue": "Bonnaroo",
+      "notes": "What · Schoeps MK4 · unk",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -8537,22 +8488,21 @@ const ARTIST_DATA = {
       "city": "Manchester",
       "state": "TN",
       "location": "Manchester, TN",
-      "venue": "Bonaroo",
-      "notes": "What",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2009-06-13 - Manchester, TN - Bonnaroo - What Stage (TLM-170) [AUD].txt"
+      "venue": "What Stage, Bonnaroo",
+      "notes": "ANA(M) · Neumann TLM-170 · unk",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2009,
       "month": 6,
       "day": 18,
       "dateStr": "6-18-2009",
-      "city": "Tuscon",
+      "city": "Tucson",
       "state": "AZ",
-      "location": "Tuscon, AZ",
+      "location": "Tucson, AZ",
       "venue": "University of Arizona",
-      "notes": "",
+      "notes": "Centennial · AKG · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-06-18 - Tuscon, AZ - University of Arizona - Centennial Hall (AKG) [AUD].txt"
@@ -8562,14 +8512,14 @@ const ARTIST_DATA = {
       "month": 6,
       "day": 18,
       "dateStr": "6-18-2009",
-      "city": "Tuscon",
+      "city": "Tucson",
       "state": "AZ",
-      "location": "Tuscon, AZ",
+      "location": "Tucson, AZ",
       "venue": "University of Arizona",
-      "notes": "",
-      "version": "",
+      "notes": "Centennial · CA-11 · u22utoo",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-06-18 - Tuscon, AZ - University of Arizona - Centennial Hall (CA-11) [AUD].txt"
+      "textFile": "2009-06-18 - Tuscon, AZ - University of Arizona - Centennial Hall (AKG) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8580,7 +8530,7 @@ const ARTIST_DATA = {
       "state": "NV",
       "location": "Las Vegas, NV",
       "venue": "The Joint @ The Hard Rock",
-      "notes": "",
+      "notes": "ANA(M) · AKG CK63 · cps",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-06-19 - Las Vegas, NV - The Joint @ The Hard Rock (CK63) [AUD].txt"
@@ -8594,10 +8544,10 @@ const ARTIST_DATA = {
       "state": "NV",
       "location": "Las Vegas, NV",
       "venue": "The Joint @ The Hard Rock",
-      "notes": "",
-      "version": "",
-      "format": "",
-      "textFile": "2009-06-19 - Las Vegas, NV - The Joint @ The Hard Rock (MCO12) [AUD].txt"
+      "notes": "Oktava MC012 · cdipietro",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "2009-06-19 - Las Vegas, NV - The Joint @ The Hard Rock (CK63) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8608,7 +8558,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "The Wiltern",
-      "notes": "DAT(M) · anonymous",
+      "notes": "anonymous",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2009-06-22 - Los Angeles, CA - The Wiltern - DAT(M) (anonymous) [SBD].txt"
@@ -8622,7 +8572,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "The Wiltern",
-      "notes": "",
+      "notes": "Church-Audio STC-11 · brennan murphy",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-06-23 - Los Angeles, CA - The Wiltern [AUD].txt"
@@ -8636,7 +8586,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "The Wiltern",
-      "notes": "DAT(M) · anonymous",
+      "notes": "anonymous",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2009-06-25 - Los Angeles, CA - The Wiltern - DAT(M) (anonymous) [SBD].txt"
@@ -8650,7 +8600,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Berkeley, CA",
       "venue": "Greek Theatre",
-      "notes": "",
+      "notes": "Busman BSC1 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-06-27 - Berkeley, CA - Greek Theatre (BSC1) [AUD].txt"
@@ -8664,10 +8614,10 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Berkeley, CA",
       "venue": "Greek Theatre",
-      "notes": "",
-      "version": "",
-      "format": "",
-      "textFile": "2009-06-27 - Berkeley, CA - Greek Theatre (KM140) [AUD].txt"
+      "notes": "Neumann AK40 · todd fleisher",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "2009-06-27 - Berkeley, CA - Greek Theatre (BSC1) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8705,7 +8655,7 @@ const ARTIST_DATA = {
       "state": "CO",
       "location": "Morrison, CO",
       "venue": "Red Rocks Amphitheatre",
-      "notes": "A-51TLs · jim mimna",
+      "notes": "ADK A-51TL · jim mimna",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-07-03 - Morrison, CO - Red Rocks Amphitheatre (MC930) [AUD].txt"
@@ -8733,7 +8683,7 @@ const ARTIST_DATA = {
       "state": "VA",
       "location": "Vienna, VA",
       "venue": "Wolf Trap",
-      "notes": "",
+      "notes": "The · B&K 4022 · craig davis",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-07-08 - Vienna, VA - Wolf Trap [AUD].txt"
@@ -8747,7 +8697,7 @@ const ARTIST_DATA = {
       "state": "DE",
       "location": "Wilmington, DE",
       "venue": "Frawley Stadium",
-      "notes": "",
+      "notes": "AKG 414 · jamie burks",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-07-10 - Wilmington, DE - Frawley Stadium [AUD].txt"
@@ -8761,10 +8711,10 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Lowell, MA",
       "venue": "LeLacheur Park",
-      "notes": "",
-      "version": "",
+      "notes": "inc · CSB · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-07-11 - Lowell, MA - LeLacheur Park (Schoeps) [AUD].txt"
+      "textFile": "2009-07-11 - Lowell, MA - LeLacheur Park (CSB) Incomplete [AUD].txt"
     },
     {
       "year": 2009,
@@ -8775,10 +8725,10 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Lowell, MA",
       "venue": "LeLacheur Park",
-      "notes": "",
-      "version": "",
+      "notes": "inc · Sharp MD · moir",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-07-11 - Lowell, MA - LeLacheur Park (Schoeps) [AUD].txt"
+      "textFile": "2009-07-11 - Lowell, MA - LeLacheur Park (CSB) Incomplete [AUD].txt"
     },
     {
       "year": 2009,
@@ -8789,7 +8739,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Lowell, MA",
       "venue": "LeLacheur Park",
-      "notes": "",
+      "notes": "Schoeps CMC64 · steve",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-07-11 - Lowell, MA - LeLacheur Park (CSB) Incomplete [AUD].txt"
@@ -8803,7 +8753,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "Brooklyn, NY",
       "venue": "Keyspan Park",
-      "notes": "",
+      "notes": "DPA 4021 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-07-13 - Brooklyn, NY - Keyspan Park (DPA 4021) [AUD].txt"
@@ -8817,10 +8767,10 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "Brooklyn, NY",
       "venue": "Keyspan Park",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps M934b · richard campbell",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-07-13 - Brooklyn, NY - Keyspan Park (Schoeps) [AUD].txt"
+      "textFile": "2009-07-13 - Brooklyn, NY - Keyspan Park (DPA 4021) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8831,7 +8781,7 @@ const ARTIST_DATA = {
       "state": "ME",
       "location": "Portland, ME",
       "venue": "Maine State Pier",
-      "notes": "",
+      "notes": "Panasonic WM-61As · seth baker",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-07-17 - Portland, ME - Maine State Pier [AUD].txt"
@@ -8841,14 +8791,13 @@ const ARTIST_DATA = {
       "month": 7,
       "day": 18,
       "dateStr": "7-18-2009",
-      "city": "Wappinger Falls",
+      "city": "Wappingers Falls",
       "state": "NY",
-      "location": "Wappinger Falls, NY",
-      "venue": "Duchess Stadium",
-      "notes": "",
+      "location": "Wappingers Falls, NY",
+      "venue": "Dutchess Stadium",
+      "notes": "Sony ECM-719 · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2009-07-18 - Wappinger Falls, NY - Duchess Stadium (Edirol) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -8858,11 +8807,10 @@ const ARTIST_DATA = {
       "city": "Wappinger Falls",
       "state": "NY",
       "location": "Wappinger Falls, NY",
-      "venue": "Duchess Stadium",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2009-07-18 - Wappinger Falls, NY - Duchess Stadium - Incomplete [AUD].txt"
+      "venue": "Dutchess Stadium",
+      "notes": "inc · Crown CM31 · unk",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -8873,7 +8821,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Royal Oak, MI",
       "venue": "Royal Oak Theatre",
-      "notes": "",
+      "notes": "Schoeps MK41 · john wilson",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-07-21 - Royal Oak, MI - Royal Oak Theatre [AUD].txt"
@@ -8897,10 +8845,10 @@ const ARTIST_DATA = {
       "day": 23,
       "dateStr": "7-23-2009",
       "city": "Detroit Lakes",
-      "state": "MI",
-      "location": "Detroit Lakes, MI",
+      "state": "MN",
+      "location": "Detroit Lakes, MN",
       "venue": "Soo Pass Ranch",
-      "notes": "Main",
+      "notes": "Main · Sennheiser e 614s · mike mahoney",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-07-23 - Detroit Lakes, MI - Soo Pass Ranch - Main Stage (614s) [AUD].txt"
@@ -8911,13 +8859,13 @@ const ARTIST_DATA = {
       "day": 23,
       "dateStr": "7-23-2009",
       "city": "Detroit Lakes",
-      "state": "MI",
-      "location": "Detroit Lakes, MI",
+      "state": "MN",
+      "location": "Detroit Lakes, MN",
       "venue": "Soo Pass Ranch",
-      "notes": "Main",
-      "version": "",
+      "notes": "Main · Busman BSC1s · cliff morse",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-07-23 - Detroit Lakes, MI - Soo Pass Ranch - Main Stage (U89A) [AUD].txt"
+      "textFile": "2009-07-23 - Detroit Lakes, MI - Soo Pass Ranch - Main Stage (614s) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8925,13 +8873,13 @@ const ARTIST_DATA = {
       "day": 23,
       "dateStr": "7-23-2009",
       "city": "Detroit Lakes",
-      "state": "MI",
-      "location": "Detroit Lakes, MI",
+      "state": "MN",
+      "location": "Detroit Lakes, MN",
       "venue": "Soo Pass Ranch",
-      "notes": "Main",
-      "version": "",
+      "notes": "Main · JZ BT-201 · david lawrence",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-07-23 - Detroit Lakes, MI - Soo Pass Ranch - Main Stage (U89A) [AUD].txt"
+      "textFile": "2009-07-23 - Detroit Lakes, MI - Soo Pass Ranch - Main Stage (614s) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8939,13 +8887,13 @@ const ARTIST_DATA = {
       "day": 23,
       "dateStr": "7-23-2009",
       "city": "Detroit Lakes",
-      "state": "MI",
-      "location": "Detroit Lakes, MI",
+      "state": "MN",
+      "location": "Detroit Lakes, MN",
       "venue": "Soo Pass Ranch",
-      "notes": "Main",
-      "version": "",
+      "notes": "Main · DPA 4022 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-07-23 - Detroit Lakes, MI - Soo Pass Ranch - Main Stage (U89A) [AUD].txt"
+      "textFile": "2009-07-23 - Detroit Lakes, MI - Soo Pass Ranch - Main Stage (614s) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8953,13 +8901,13 @@ const ARTIST_DATA = {
       "day": 23,
       "dateStr": "7-23-2009",
       "city": "Detroit Lakes",
-      "state": "MI",
-      "location": "Detroit Lakes, MI",
+      "state": "MN",
+      "location": "Detroit Lakes, MN",
       "venue": "Soo Pass Ranch",
-      "notes": "Main",
-      "version": "",
+      "notes": "Main · Neumann U89i · tonedeaf",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-07-23 - Detroit Lakes, MI - Soo Pass Ranch - Main Stage (U89A) [AUD].txt"
+      "textFile": "2009-07-23 - Detroit Lakes, MI - Soo Pass Ranch - Main Stage (614s) [AUD].txt"
     },
     {
       "year": 2009,
@@ -8969,11 +8917,10 @@ const ARTIST_DATA = {
       "city": "Helsinki",
       "state": "Finland",
       "location": "Helsinki, Finland",
-      "venue": "Huvila Festival",
-      "notes": "",
+      "venue": "Huvila Festival Tent",
+      "notes": "SP-CMC-2 · raya",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2009-08-17 - Helsinki, Finland - Huvila Festival Tent [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -8984,7 +8931,7 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "London, England",
       "venue": "Troxy",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-08-25 - London, England - Troxy [AUD].txt"
@@ -8998,7 +8945,7 @@ const ARTIST_DATA = {
       "state": "Ireland",
       "location": "Dublin, Ireland",
       "venue": "Vicar Street",
-      "notes": "",
+      "notes": "Church Audio CA-11 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-08-27 - Dublin, Ireland - Vicar Street [AUD].txt"
@@ -9012,7 +8959,7 @@ const ARTIST_DATA = {
       "state": "Ireland",
       "location": "Dublin, Ireland",
       "venue": "Vicar Street",
-      "notes": "",
+      "notes": "Church Audio CA-11 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-08-28 - Dublin, Ireland - Vicar Street [AUD].txt"
@@ -9026,7 +8973,7 @@ const ARTIST_DATA = {
       "state": "IA",
       "location": "Iowa City, IA",
       "venue": "Iowa Memorial Union Main Lounge",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC"
     },
@@ -9038,11 +8985,10 @@ const ARTIST_DATA = {
       "city": "St. Paul",
       "state": "MN",
       "location": "St. Paul, MN",
-      "venue": "Roy Wilkens Auditorium",
-      "notes": "",
+      "venue": "Roy Wilkins Auditorium",
+      "notes": "DPA 4061 · perks",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2009-10-02 - St. Paul, MN - Roy Wilkins Auditorium [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -9053,7 +8999,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Maryland Heights, MO",
       "venue": "Verizon Wireless Amphitheater",
-      "notes": "",
+      "notes": "DPA 4021s · steve brothers",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-10-04 - Maryland Heights, MO - Verizon Wireless Amphitheater [AUD].txt"
@@ -9067,7 +9013,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Kansas City, MO",
       "venue": "Crossroads @ Grinders",
-      "notes": "",
+      "notes": "AKG 480 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-10-06 - Kansas City, MO - Crossroads @ Grinders (AKG480) [AUD].txt"
@@ -9081,10 +9027,10 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Kansas City, MO",
       "venue": "Crossroads @ Grinders",
-      "notes": "",
-      "version": "",
+      "notes": "ANA(M) · Studio Projects C4s · elwoodblues",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-10-06 - Kansas City, MO - Crossroads @ Grinders (MHBO) [AUD].txt"
+      "textFile": "2009-10-06 - Kansas City, MO - Crossroads @ Grinders (AKG480) [AUD].txt"
     },
     {
       "year": 2009,
@@ -9095,10 +9041,23 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Kansas City, MO",
       "venue": "Crossroads @ Grinders",
-      "notes": "",
-      "version": "",
+      "notes": "Beyerdynamic MC-930s · michael b lindsey",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-10-06 - Kansas City, MO - Crossroads @ Grinders (MHBO) [AUD].txt"
+      "textFile": "2009-10-06 - Kansas City, MO - Crossroads @ Grinders (AKG480) [AUD].txt"
+    },
+    {
+      "year": 2009,
+      "month": 10,
+      "day": 6,
+      "dateStr": "10-6-2009",
+      "city": "Kansas City",
+      "state": "MO",
+      "location": "Kansas City, MO",
+      "venue": "The Crossroads",
+      "notes": "Schoeps KA200n/MB603 · brian price",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2009,
@@ -9109,10 +9068,10 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Kansas City, MO",
       "venue": "Crossroads @ Grinders",
-      "notes": "",
-      "version": "",
+      "notes": "CA STC-11 · brennan murphy",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-10-06 - Kansas City, MO - Crossroads @ Grinders (MHBO) [AUD].txt"
+      "textFile": "2009-10-06 - Kansas City, MO - Crossroads @ Grinders (AKG480) [AUD].txt"
     },
     {
       "year": 2009,
@@ -9123,52 +9082,36 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Dallas, TX",
       "venue": "The Palladium Ballroom",
-      "notes": "",
+      "notes": "AKG 391s · sam stratton",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2009,
+      "month": 10,
+      "day": 9,
+      "dateStr": "10-9-2009",
+      "city": "Dallas",
+      "state": "TX",
+      "location": "Dallas, TX",
+      "venue": "The Palladium Ballroom",
+      "notes": "DPA 4061 · v4tx",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2009,
+      "month": 10,
+      "day": 9,
+      "dateStr": "10-9-2009",
+      "city": "Dallas",
+      "state": "TX",
+      "location": "Dallas, TX",
+      "venue": "The Palladium Ballroom",
+      "notes": "unk",
       "version": "SBD",
       "format": "FLAC",
       "textFile": "2009-10-09 - Dallas, TX - The Palladium Ballroom (AKG 391s) [AUD].txt"
-    },
-    {
-      "year": 2009,
-      "month": 10,
-      "day": 9,
-      "dateStr": "10-9-2009",
-      "city": "Dallas",
-      "state": "TX",
-      "location": "Dallas, TX",
-      "venue": "The Palladium Ballroom",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2009-10-09 - Dallas, TX - The Palladium Ballroom [SBD].txt"
-    },
-    {
-      "year": 2009,
-      "month": 10,
-      "day": 9,
-      "dateStr": "10-9-2009",
-      "city": "Dallas",
-      "state": "TX",
-      "location": "Dallas, TX",
-      "venue": "The Palladium Ballroom",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2009-10-09 - Dallas, TX - The Palladium Ballroom [SBD].txt"
-    },
-    {
-      "year": 2009,
-      "month": 10,
-      "day": 9,
-      "dateStr": "10-9-2009",
-      "city": "Dallas",
-      "state": "TX",
-      "location": "Dallas, TX",
-      "venue": "The Palladium Ballroom",
-      "notes": "",
-      "version": "",
-      "format": "",
-      "textFile": "2009-10-09 - Dallas, TX - The Palladium Ballroom [SBD].txt"
     },
     {
       "year": 2009,
@@ -9179,7 +9122,7 @@ const ARTIST_DATA = {
       "state": "OH",
       "location": "Columbus, OH",
       "venue": "Mershon Auditorium",
-      "notes": "",
+      "notes": "AT853 · 3-fan",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-10-12 - Columbus, OH - Mershon Auditorium [AUD].txt"
@@ -9190,10 +9133,10 @@ const ARTIST_DATA = {
       "day": 14,
       "dateStr": "10-14-2009",
       "city": "Toronto",
-      "state": "Ontario",
-      "location": "Toronto, Ontario",
+      "state": "Canada",
+      "location": "Toronto, Canada",
       "venue": "Massey Hall",
-      "notes": "",
+      "notes": "Core Sound H.E.B · burnboy",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-10-14 - Toronto, Ontario - Massey Hall [AUD].txt"
@@ -9204,8 +9147,8 @@ const ARTIST_DATA = {
       "day": 15,
       "dateStr": "10-15-2009",
       "city": "Toronto",
-      "state": "ON",
-      "location": "Toronto, ON",
+      "state": "Canada",
+      "location": "Toronto, Canada",
       "venue": "Massey Hall",
       "notes": "Roland R-05 · burnboy",
       "version": "AUD",
@@ -9221,7 +9164,7 @@ const ARTIST_DATA = {
       "state": "MI",
       "location": "Ann Arbor, MI",
       "venue": "Hill Auditorium",
-      "notes": "",
+      "notes": "Microtrack 24/96 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-10-16 - Ann Arbor, MI - Hill Auditorium [AUD].txt"
@@ -9235,7 +9178,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "U.I.C. Pavilion",
-      "notes": "",
+      "notes": "Audio Technica AT-899 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-10-18 - Chicago, IL - U.I.C. Pavilion (AT-899) [AUD].txt"
@@ -9249,10 +9192,10 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "U.I.C. Pavilion",
-      "notes": "",
-      "version": "",
+      "notes": "ANA(M) · Neumann KM140 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-10-18 - Chicago, IL - U.I.C. Pavilion (R09) [AUD].txt"
+      "textFile": "2009-10-18 - Chicago, IL - U.I.C. Pavilion (AT-899) [AUD].txt"
     },
     {
       "year": 2009,
@@ -9263,10 +9206,10 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "U.I.C. Pavilion",
-      "notes": "",
-      "version": "",
+      "notes": "Edirol R09 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-10-18 - Chicago, IL - U.I.C. Pavilion (R09) [AUD].txt"
+      "textFile": "2009-10-18 - Chicago, IL - U.I.C. Pavilion (AT-899) [AUD].txt"
     },
     {
       "year": 2009,
@@ -9277,7 +9220,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "U.I.C. Pavilion",
-      "notes": "",
+      "notes": "Audio Technica AT-899 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-10-19 - Chicago, IL - U.I.C. Pavilion (AT-899) [AUD].txt"
@@ -9291,10 +9234,10 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "U.I.C. Pavilion",
-      "notes": "",
-      "version": "",
+      "notes": "Edirol R09 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-10-19 - Chicago, IL - U.I.C. Pavilion (R09) [AUD].txt"
+      "textFile": "2009-10-19 - Chicago, IL - U.I.C. Pavilion (AT-899) [AUD].txt"
     },
     {
       "year": 2009,
@@ -9305,7 +9248,7 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "Leeds, England",
       "venue": "02 Academy",
-      "notes": "",
+      "notes": "SP-BMC-3 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-11-03 - Leeds, England - 02 Academy [AUD].txt"
@@ -9319,7 +9262,7 @@ const ARTIST_DATA = {
       "state": "England",
       "location": "London, England",
       "venue": "HMV Forum",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-11-04 - London, England - HMV Forum [AUD].txt"
@@ -9333,7 +9276,7 @@ const ARTIST_DATA = {
       "state": "Belgium",
       "location": "Brussels, Belgium",
       "venue": "Ancienne Belgique",
-      "notes": "",
+      "notes": "Rode NT-5 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-11-06 - Brussels, Belgium - Ancienne Belgique [AUD].txt"
@@ -9346,11 +9289,10 @@ const ARTIST_DATA = {
       "city": "Wangels",
       "state": "Germany",
       "location": "Wangels, Germany",
-      "venue": "Weiflenhauser Strand",
-      "notes": "screen54",
-      "version": "AUD",
-      "format": "DVD",
-      "textFile": "2009-11-07 - Wangels, Germany - Weiflenhauser Strand (screen54) [DVD].txt"
+      "venue": "Weißenhäuser Strand",
+      "notes": "Rolling · screen54",
+      "version": "",
+      "format": "DVD"
     },
     {
       "year": 2009,
@@ -9361,7 +9303,7 @@ const ARTIST_DATA = {
       "state": "Denmark",
       "location": "Copenhagen, Denmark",
       "venue": "Royal Theatre",
-      "notes": "",
+      "notes": "Sony ECM 155 · honecker",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-11-08 - Copenhagen, Denmark - Royal Theatre (ECM 155) [AUD].txt"
@@ -9375,10 +9317,10 @@ const ARTIST_DATA = {
       "state": "Denmark",
       "location": "Copenhagen, Denmark",
       "venue": "Royal Theatre",
-      "notes": "",
-      "version": "",
+      "notes": "Edirol R-09 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-11-08 - Copenhagen, Denmark - Royal Theatre (R09) [AUD].txt"
+      "textFile": "2009-11-08 - Copenhagen, Denmark - Royal Theatre (ECM 155) [AUD].txt"
     },
     {
       "year": 2009,
@@ -9389,7 +9331,7 @@ const ARTIST_DATA = {
       "state": "Switzerland",
       "location": "Zurich, Switzerland",
       "venue": "Volkshaus",
-      "notes": "",
+      "notes": "Neumann KM140 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-11-11 - Zurich, Switzerland - Volkshaus (KM140s) [AUD].txt"
@@ -9403,10 +9345,10 @@ const ARTIST_DATA = {
       "state": "Switzerland",
       "location": "Zurich, Switzerland",
       "venue": "Volkshaus",
-      "notes": "",
-      "version": "",
+      "notes": "MBHO MBP 603 A · mbho",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2009-11-11 - Zurich, Switzerland - Volkshaus (MBHO) [AUD].txt"
+      "textFile": "2009-11-11 - Zurich, Switzerland - Volkshaus (KM140s) [AUD].txt"
     },
     {
       "year": 2009,
@@ -9417,7 +9359,7 @@ const ARTIST_DATA = {
       "state": "Italy",
       "location": "Florence, Italy",
       "venue": "Teatro della Pergola",
-      "notes": "",
+      "notes": "Giant Squid Audio Lab · camouflage",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-11-13 - Florence, Italy - Teatro della Pergola [AUD].txt"
@@ -9431,7 +9373,21 @@ const ARTIST_DATA = {
       "state": "Italy",
       "location": "Milan, Italy",
       "venue": "Conservatorio",
-      "notes": "",
+      "notes": "Tascam DR1 · loveandsoul",
+      "version": "AUD",
+      "format": "FLAC",
+      "textFile": "2009-11-14 - Milan, Italy - Conservatorio (DR1) [AUD].txt"
+    },
+    {
+      "year": 2009,
+      "month": 11,
+      "day": 14,
+      "dateStr": "11-14-2009",
+      "city": "Milan",
+      "state": "Italy",
+      "location": "Milan, Italy",
+      "venue": "Conservatorio",
+      "notes": "Olympus · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2009-11-14 - Milan, Italy - Conservatorio (DR1) [AUD].txt"
@@ -9442,41 +9398,26 @@ const ARTIST_DATA = {
       "day": 16,
       "dateStr": "11-16-2009",
       "city": "Amsterdam",
-      "state": "The Netherlands",
-      "location": "Amsterdam, The Netherlands",
+      "state": "Netherlands",
+      "location": "Amsterdam, Netherlands",
+      "venue": "Paradiso Theatre",
+      "notes": "SP-CMC-8 · homegreen",
+      "version": "AUD",
+      "format": "FLAC"
+    },
+    {
+      "year": 2009,
+      "month": 11,
+      "day": 16,
+      "dateStr": "11-16-2009",
+      "city": "Amsterdam",
+      "state": "Netherlands",
+      "location": "Amsterdam, Netherlands",
       "venue": "Paradiso",
-      "notes": "",
+      "notes": "tomyoungster",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2009-11-16 - Amsterdam, The Netherlands - Paradiso [AUD].txt"
-    },
-    {
-      "year": 2009,
-      "month": 11,
-      "day": 16,
-      "dateStr": "11-16-2009",
-      "city": "Amsterdam",
-      "state": "The Netherlands",
-      "location": "Amsterdam, The Netherlands",
-      "venue": "Paradiso",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2009-11-16 - Amsterdam, The Netherlands - Paradiso [FM].txt"
-    },
-    {
-      "year": 2009,
-      "month": 11,
-      "day": 16,
-      "dateStr": "11-16-2009",
-      "city": "Amsterdam",
-      "state": "The Netherlands",
-      "location": "Amsterdam, The Netherlands",
-      "venue": "Paradiso",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2009-11-16 - Amsterdam, The Netherlands - Paradiso [FM].txt"
     },
     {
       "year": 2010,
@@ -9486,11 +9427,10 @@ const ARTIST_DATA = {
       "city": "Missoula",
       "state": "MT",
       "location": "Missoula, MT",
-      "venue": "Adams Center",
-      "notes": "University",
+      "venue": "Adams Center @ University of Montana",
+      "notes": "Sennheiser · mark r. smith",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2010-02-07 - Missoula, MT - Adams Center - University of Montana [MM) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2010,
@@ -9500,11 +9440,10 @@ const ARTIST_DATA = {
       "city": "Seattle",
       "state": "WA",
       "location": "Seattle, WA",
-      "venue": "Parmaount Theater",
-      "notes": "",
+      "venue": "Paramount Theater",
+      "notes": "Neuman KM140 · eytan bernet",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2010-02-10 - Seattle, WA - Paramount Theater [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2010,
@@ -9528,7 +9467,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Madison, WI",
       "venue": "Overture Center",
-      "notes": "",
+      "notes": "AT831 · jon hull",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-02-20 - Madison, WI - Overture Center (AT831) [AUD].txt"
@@ -9542,10 +9481,10 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Madison, WI",
       "venue": "Overture Center",
-      "notes": "",
-      "version": "",
+      "notes": "AT853 · chris drews",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-02-20 - Madison, WI - Overture Center (AT853) [AUD].txt"
+      "textFile": "2010-02-20 - Madison, WI - Overture Center (AT831) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9553,13 +9492,12 @@ const ARTIST_DATA = {
       "day": 3,
       "dateStr": "3-3-2010",
       "city": "Halifax",
-      "state": "Nova Scotia",
-      "location": "Halifax, Nova Scotia",
+      "state": "Canada",
+      "location": "Halifax, Canada",
       "venue": "Halifax Forum",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2010-03-03 - Halifax, Nova Scotia - Halifax Forum (CSB) [AUD].txt"
+      "notes": "Multi-purpose · CSB · colin waldschutz",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2010,
@@ -9567,13 +9505,12 @@ const ARTIST_DATA = {
       "day": 3,
       "dateStr": "3-3-2010",
       "city": "Halifax",
-      "state": "Nova Scotia",
-      "location": "Halifax, Nova Scotia",
+      "state": "Canada",
+      "location": "Halifax, Canada",
       "venue": "Halifax Forum",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2010-03-03 - Halifax, Nova Scotia - Halifax Forum (CSB) [AUD].txt"
+      "notes": "Multi-purpose · CSB · colin waldschutz",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2010,
@@ -9581,10 +9518,10 @@ const ARTIST_DATA = {
       "day": 3,
       "dateStr": "3-3-2010",
       "city": "Halifax",
-      "state": "Nova Scotia",
-      "location": "Halifax, Nova Scotia",
+      "state": "Canada",
+      "location": "Halifax, Canada",
       "venue": "Halifax Forum",
-      "notes": "",
+      "notes": "AKG 391s · eric mac innis",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "2010-03-03 - Halifax, Nova Scotia - Halifax Forum [MTX].txt"
@@ -9598,7 +9535,7 @@ const ARTIST_DATA = {
       "state": "FL",
       "location": "Miami Beach, FL",
       "venue": "Fillmore Miami",
-      "notes": "",
+      "notes": "Schoeps MK41 · stuart tackett",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-03-22 - Miami Beach, FL - Fillmore Miami [AUD].txt"
@@ -9612,7 +9549,7 @@ const ARTIST_DATA = {
       "state": "FL",
       "location": "Clearwater, FL",
       "venue": "Ruth Eckerd Hall",
-      "notes": "",
+      "notes": "CA-9100 · suites",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-03-23 - Clearwater, FL - Ruth Eckerd Hall (CA-9100) [AUD].txt"
@@ -9626,10 +9563,10 @@ const ARTIST_DATA = {
       "state": "FL",
       "location": "Clearwater, FL",
       "venue": "Ruth Eckerd Hall",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK41 · stuart tackett",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-03-23 - Clearwater, FL - Ruth Eckerd Hall (MK41) [AUD].txt"
+      "textFile": "2010-03-23 - Clearwater, FL - Ruth Eckerd Hall (CA-9100) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9640,7 +9577,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Durham, NC",
       "venue": "Durham Performing Arts Center",
-      "notes": "",
+      "notes": "Peluso CEMC6-CK21 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-03-27 - Durham, NC - Durham Performing Arts Center (CK21) [AUD].txt"
@@ -9654,10 +9591,10 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Durham, NC",
       "venue": "Durham Performing Arts Center",
-      "notes": "",
-      "version": "",
+      "notes": "DPA 4023 · george wang",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-03-27 - Durham, NC - Durham Performing Arts Center (MK4) [AUD].txt"
+      "textFile": "2010-03-27 - Durham, NC - Durham Performing Arts Center (CK21) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9668,10 +9605,10 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Durham, NC",
       "venue": "Durham Performing Arts Center",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK4 · robbie dunn",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-03-27 - Durham, NC - Durham Performing Arts Center (MK4) [AUD].txt"
+      "textFile": "2010-03-27 - Durham, NC - Durham Performing Arts Center (CK21) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9682,7 +9619,7 @@ const ARTIST_DATA = {
       "state": "VA",
       "location": "Richmond, VA",
       "venue": "The National",
-      "notes": "",
+      "notes": "B&K 4022 · craig davis",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-03-29 - Richmond, VA - The National (4022) [AUD].txt"
@@ -9696,10 +9633,10 @@ const ARTIST_DATA = {
       "state": "VA",
       "location": "Richmond, VA",
       "venue": "The National",
-      "notes": "",
-      "version": "",
+      "notes": "AKG 461s · datbrad",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-03-29 - Richmond, VA - The National (MK41) [AUD].txt"
+      "textFile": "2010-03-29 - Richmond, VA - The National (4022) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9710,10 +9647,10 @@ const ARTIST_DATA = {
       "state": "VA",
       "location": "Richmond, VA",
       "venue": "The National",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK41 · todd",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-03-29 - Richmond, VA - The National (MK41) [AUD].txt"
+      "textFile": "2010-03-29 - Richmond, VA - The National (4022) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9724,7 +9661,7 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "Montclair, NJ",
       "venue": "Wellmont Theatre",
-      "notes": "Gefell M210s · jon pasternak",
+      "notes": "Microtech Gefell M210 · jon pasternak",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-02 - Montclair, NJ - Wellmont Theatre (R-09HR) Incomplete [AUD].txt"
@@ -9738,7 +9675,7 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "Montclair, NJ",
       "venue": "Wellmont Theatre",
-      "notes": "inc · Sony ECM-719 · unk",
+      "notes": "ANA(M) · Sony ECM-719 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-02 - Montclair, NJ - Wellmont Theatre (R-09HR) Incomplete [AUD].txt"
