@@ -14606,7 +14606,7 @@ const ARTIST_DATA = {
       "state": "The Netherlands",
       "location": "Hilvarenbeek, The Netherlands",
       "venue": "Best Kept Secret Festival",
-      "notes": "",
+      "notes": "unk",
       "version": "PRO",
       "format": "TS",
       "textFile": "2016-06-19 - Hilvarenbeek, The Netherlands - Best Kept Secret Festival [PRO].txt"
@@ -14633,7 +14633,7 @@ const ARTIST_DATA = {
       "state": "Italy",
       "location": "Ferrara, Italy",
       "venue": "Piazza Castello",
-      "notes": "",
+      "notes": "Neumann KM140 · romeo",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-07-04 - Ferrara, Italy - Piazza Castello [AUD].txt"
@@ -14647,7 +14647,7 @@ const ARTIST_DATA = {
       "state": "Ireland",
       "location": "Dublin, Ireland",
       "venue": "Iveagh Gardens",
-      "notes": "",
+      "notes": "CA-14s · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-07-10 - Dublin, Ireland - Iveagh Gardens (CA14s) [AUD].txt"
@@ -14661,21 +14661,21 @@ const ARTIST_DATA = {
       "state": "Ireland",
       "location": "Dublin, Ireland",
       "venue": "Iveagh Gardens",
-      "notes": "",
-      "version": "",
+      "notes": "Zoom H1 · big jim",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2016-07-10 - Dublin, Ireland - Iveagh Gardens (Zoom H1) [AUD].txt"
+      "textFile": "2016-07-10 - Dublin, Ireland - Iveagh Gardens (CA14s) [AUD].txt"
     },
     {
       "year": 2016,
       "month": 7,
       "day": 23,
       "dateStr": "7-23-2016",
-      "city": "Nigata",
+      "city": "Niigata",
       "state": "Japan",
-      "location": "Nigata, Japan",
+      "location": "Niigata, Japan",
       "venue": "Naeba Ski Resort",
-      "notes": "Green",
+      "notes": "Green · Panasonic XX60A · 41",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-07-23 - Nigata, Japan - Naeba Ski Resort - Green Stage (XX60A) [AUD].txt"
@@ -14689,7 +14689,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "Kansas City, MO",
       "venue": "Crossroads",
-      "notes": "",
+      "notes": "Schoeps MK4 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-08-16 - Kansas City, MO - Crossroads [AUD].txt"
@@ -14717,7 +14717,7 @@ const ARTIST_DATA = {
       "state": "WI",
       "location": "Madison, WI",
       "venue": "Breese Stephens Field",
-      "notes": "",
+      "notes": "Earthworks SR77s · chi-taper",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-08-19 - Madison, WI - Breese Stephens Field (SR77s) [AUD].rtf"
@@ -14731,7 +14731,7 @@ const ARTIST_DATA = {
       "state": "MN",
       "location": "Minneapolis, MN",
       "venue": "Hall's Island",
-      "notes": "",
+      "notes": "perks",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2016-08-20 - Minneapolis, MN - Hall's Island [FM].txt"
@@ -14745,7 +14745,7 @@ const ARTIST_DATA = {
       "state": "IL",
       "location": "Chicago, IL",
       "venue": "Jay Pritzker Pavilion Millenium Park",
-      "notes": "Schoeps CCM4s · blg mastering",
+      "notes": "Schoeps CCM4s · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-08-21 - Chicago, IL - Jay Pritzker Pavilion Millenium Park (Schoeps CCM4s) (blg mastering) [AUD].txt"
@@ -14759,7 +14759,7 @@ const ARTIST_DATA = {
       "state": "WA",
       "location": "Seattle, WA",
       "venue": "Moore Theater",
-      "notes": "",
+      "notes": "Zoom LS-10 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-09-02 - Seattle, WA - Moore Theater (LS-10) [AUD].txt"
@@ -14786,7 +14786,7 @@ const ARTIST_DATA = {
       "state": "WA",
       "location": "Seattle, WA",
       "venue": "Moore Theater",
-      "notes": "with Joan Shelley",
+      "notes": "and Joan Shelley · LS-10 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-09-03 - Seattle, WA - Moore Theater (and Joan Shelley) [AUD].txt"
@@ -14813,7 +14813,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "Schoeps CCM4s · blg mastering",
+      "notes": "Schoeps CCM4s · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-09-06 - San Francisco, CA - The Fillmore (Schoeps CCM4s) (blg mastering) [AUD].txt"
@@ -14827,7 +14827,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "CA-11s · litmus",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-09-07 - San Francisco, CA - The Fillmore (CA-11s) [AUD].txt"
@@ -14855,7 +14855,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "",
+      "notes": "CA-11s · litmus",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-09-10 - San Francisco, CA - The Fillmore (CA-11s) [AUD].txt"
@@ -14869,7 +14869,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "San Francisco, CA",
       "venue": "The Fillmore",
-      "notes": "Schoeps CCM4s · blg mastering",
+      "notes": "Schoeps CCM4s · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-09-11 - San Francisco, CA - The Fillmore (Schoeps CCM4s) (blg mastering) [AUD].txt"
@@ -14883,7 +14883,7 @@ const ARTIST_DATA = {
       "state": "CA",
       "location": "Los Angeles, CA",
       "venue": "The Theatre at Ace Hotel",
-      "notes": "",
+      "notes": "Sonics · jb",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-09-13 - Los Angeles, CA - The Theatre at Ace Hotel [AUD].txt"
@@ -14935,11 +14935,10 @@ const ARTIST_DATA = {
       "city": "Mill Valley",
       "state": "CA",
       "location": "Mill Valley, CA",
-      "venue": "Mountain Theatre",
-      "notes": "Schoeps CCM4s · blg mastering",
+      "venue": "Mountain Theatre at Mount Tamalpais State Park",
+      "notes": "Sound · Schoeps CCM4s · unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2016-09-17 - Mill Valley, CA - Mountain Theatre (Schoeps CCM4s) (blg mastering) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2016,
@@ -14950,7 +14949,7 @@ const ARTIST_DATA = {
       "state": "Brazil",
       "location": "Rio de Janeiro, Brazil",
       "venue": "Circo Voador 2016",
-      "notes": "",
+      "notes": "Hi-MD · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-10-06 - Rio de Janeiro, Brazil - Circo Voador 2016 [AUD].txt"
@@ -14960,14 +14959,13 @@ const ARTIST_DATA = {
       "month": 10,
       "day": 29,
       "dateStr": "10-29-2016",
-      "city": "Dusseldorf",
+      "city": "Düsseldorf",
       "state": "Germany",
-      "location": "Dusseldorf, Germany",
-      "venue": "Congress Center Dusseldorf",
-      "notes": "",
+      "location": "Düsseldorf, Germany",
+      "venue": "Congress Center Düsseldorf",
+      "notes": "CCD · MM-MCSM-6 · metamarc",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2016-10-29 - Dusseldorf, Germany - Congress Center Dusseldorf [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2016,
@@ -14978,7 +14976,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Stuttgart, Germany",
       "venue": "Liederhalle",
-      "notes": "Beethovensaal",
+      "notes": "Beethovensaal · Schoeps MK4 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-10-30 - Stuttgart, Germany - Liederhalle - Beethovensaal [AUD].txt"
@@ -14992,7 +14990,7 @@ const ARTIST_DATA = {
       "state": "Norway",
       "location": "Oslo, Norway",
       "venue": "Sentrum Scene",
-      "notes": "",
+      "notes": "Schoeps MK41 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-11-03 - Oslo, Norway - Sentrum Scene (MK41) [AUD].txt"
@@ -15019,7 +15017,7 @@ const ARTIST_DATA = {
       "state": "Italy",
       "location": "Milan, Italy",
       "venue": "Fabrique",
-      "notes": "",
+      "notes": "Neumann KM140 · romeo",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-11-12 - Milan, Italy - Fabrique [AUD].txt"
@@ -15032,11 +15030,10 @@ const ARTIST_DATA = {
       "city": "Vienna",
       "state": "Austria",
       "location": "Vienna, Austria",
-      "venue": "Museums Quartier Halle E",
-      "notes": "",
+      "venue": "MuseumsQuartier Halle E",
+      "notes": "AKG C1000s · die/wal",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2016-11-14 - Vienna, Austria - Museums Quartier Halle E (ECM-719) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2016,
@@ -15046,11 +15043,10 @@ const ARTIST_DATA = {
       "city": "Vienna",
       "state": "Austria",
       "location": "Vienna, Austria",
-      "venue": "Museums Quartier Halle E",
-      "notes": "",
+      "venue": "Museumsquartier, Halle E",
+      "notes": "Sony ECM-719 · elric66",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2016-11-14 - Vienna, Austria - Museums Quartier Halle E (ECM-719) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2016,
@@ -15061,7 +15057,7 @@ const ARTIST_DATA = {
       "state": "Switzerland",
       "location": "Zurich, Switzerland",
       "venue": "Volkshaus",
-      "notes": "",
+      "notes": "Neumann KM140 · romeo",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2016-11-15 - Zurich, Switzerland - Volkshaus (KM140) [AUD].txt"
