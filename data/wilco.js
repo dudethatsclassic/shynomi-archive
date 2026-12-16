@@ -2,7 +2,7 @@ const ARTIST_DATA = {
   "id": "wilco",
   "name": "Wilco",
   "drive": "E2",
-  "showCount": 1285,
+  "showCount": 1286,
   "firstYear": 1994,
   "lastYear": 2026,
   "years": [
@@ -9702,7 +9702,7 @@ const ARTIST_DATA = {
       "state": "NJ",
       "location": "Montclair, NJ",
       "venue": "Wellmont Theatre",
-      "notes": "",
+      "notes": "Sony ECM-719 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-03 - Montclair, NJ - Wellmont Theatre [AUD].txt"
@@ -9729,7 +9729,7 @@ const ARTIST_DATA = {
       "state": "RI",
       "location": "Providence, RI",
       "venue": "Lupo's Heartbreak Hotel",
-      "notes": "",
+      "notes": "Schoeps CMC64 · steve",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-04 - Providence, RI - Lupo's Heartbreak Hotel (CMC64) [AUD].txt"
@@ -9743,10 +9743,10 @@ const ARTIST_DATA = {
       "state": "RI",
       "location": "Providence, RI",
       "venue": "Lupo's Heartbreak Hotel",
-      "notes": "",
-      "version": "",
+      "notes": "SD722 · dave copp",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-04-04 - Providence, RI - Lupo's Heartbreak Hotel (Dave Copp) [AUD].txt"
+      "textFile": "2010-04-04 - Providence, RI - Lupo's Heartbreak Hotel (CMC64) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9757,7 +9757,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "Orpheum Theatre",
-      "notes": "",
+      "notes": "AKG 391 · vanark",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-06 - Boston, MA - Orpheum Theatre [AUD].txt"
@@ -9771,7 +9771,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "Orpheum Theatre",
-      "notes": "eckythump remaster",
+      "notes": "AKG 391 · vanark",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-06 - Boston, MA - Orpheum Theatre [AUD].txt"
@@ -9785,7 +9785,7 @@ const ARTIST_DATA = {
       "state": "NH",
       "location": "Concord, NH",
       "venue": "Capitol Center",
-      "notes": "",
+      "notes": "Schoeps CCM4 · dave dumas",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-07 - Concord, NH - Capitol Center [AUD].txt"
@@ -9799,7 +9799,7 @@ const ARTIST_DATA = {
       "state": "CT",
       "location": "Hartford, CT",
       "venue": "Bushnell Memorial Hall",
-      "notes": "",
+      "notes": "Mortenson · Schoeps MK4 · dave dumas",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-09 - Hartford, CT - Bushnell Memorial Hall - Mortenson Hall (CCM4) [AUD].txt"
@@ -9813,10 +9813,10 @@ const ARTIST_DATA = {
       "state": "CT",
       "location": "Hartford, CT",
       "venue": "Bushnell Memorial Hall",
-      "notes": "",
-      "version": "",
+      "notes": "Mortenson · Sony ECM · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-04-09 - Hartford, CT - Bushnell Memorial Hall - Mortenson Hall (Sony ECM) [AUD].txt"
+      "textFile": "2010-04-09 - Hartford, CT - Bushnell Memorial Hall - Mortenson Hall (CCM4) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9827,7 +9827,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Philadelphia, PA",
       "venue": "Electric Factory",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-10 - Philadelphia, PA - Electric Factory [AUD].txt"
@@ -9841,7 +9841,7 @@ const ARTIST_DATA = {
       "state": "PA",
       "location": "Pittsburgh, PA",
       "venue": "Carnegie Music Hall",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-11 - Pittsburgh, PA - Carnegie Music Hall [AUD].rtf"
@@ -9855,7 +9855,7 @@ const ARTIST_DATA = {
       "state": "Japan",
       "location": "Osaka, Japan",
       "venue": "Big Cat",
-      "notes": "",
+      "notes": "Kenwood MGR-A7 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-22 - Osaka, Japan - Big Cat (MGR-A7) [AUD].txt"
@@ -9869,10 +9869,10 @@ const ARTIST_DATA = {
       "state": "Japan",
       "location": "Osaka, Japan",
       "venue": "Big Cat",
-      "notes": "",
-      "version": "",
+      "notes": "MXL 2003 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-04-22 - Osaka, Japan - Big Cat (MXL 2003) [AUD].txt"
+      "textFile": "2010-04-22 - Osaka, Japan - Big Cat (MGR-A7) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9883,7 +9883,7 @@ const ARTIST_DATA = {
       "state": "Japan",
       "location": "Tokyo, Japan",
       "venue": "Zepp Tokyo",
-      "notes": "",
+      "notes": "Audio-Technica AT9900 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-23 - Tokyo, Japan - Zepp Tokyo (AT9900) [AUD].txt"
@@ -9897,10 +9897,10 @@ const ARTIST_DATA = {
       "state": "Japan",
       "location": "Tokyo, Japan",
       "venue": "Zepp Tokyo",
-      "notes": "",
-      "version": "",
+      "notes": "MXL 2003 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-04-23 - Tokyo, Japan - Zepp Tokyo [AUD].txt"
+      "textFile": "2010-04-23 - Tokyo, Japan - Zepp Tokyo (AT9900) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9911,10 +9911,10 @@ const ARTIST_DATA = {
       "state": "Japan",
       "location": "Tokyo, Japan",
       "venue": "Zepp Tokyo",
-      "notes": "",
-      "version": "",
+      "notes": "Rode NT2 · yutaka enomoto",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-04-23 - Tokyo, Japan - Zepp Tokyo [AUD].txt"
+      "textFile": "2010-04-23 - Tokyo, Japan - Zepp Tokyo (AT9900) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9925,10 +9925,10 @@ const ARTIST_DATA = {
       "state": "Japan",
       "location": "Tokyo, Japan",
       "venue": "Zepp Tokyo",
-      "notes": "",
-      "version": "",
+      "notes": "UEM-81 · koji",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-04-23 - Tokyo, Japan - Zepp Tokyo [AUD].txt"
+      "textFile": "2010-04-23 - Tokyo, Japan - Zepp Tokyo (AT9900) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9936,10 +9936,10 @@ const ARTIST_DATA = {
       "day": 28,
       "dateStr": "4-28-2010",
       "city": "Wellington",
-      "state": "NZ",
-      "location": "Wellington, NZ",
+      "state": "New Zealand",
+      "location": "Wellington, New Zealand",
       "venue": "Town Hall",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-04-28 - Wellington, New Zealand - Town Hall [AUD].txt"
@@ -9953,7 +9953,7 @@ const ARTIST_DATA = {
       "state": "Australia",
       "location": "Sydney, Australia",
       "venue": "State Theatre",
-      "notes": "",
+      "notes": "Tascam DR1 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-01 - Sydney, Australia - State Theatre [AUD].txt"
@@ -9967,7 +9967,7 @@ const ARTIST_DATA = {
       "state": "Australia",
       "location": "Sydney, Australia",
       "venue": "Factory Theatre",
-      "notes": "",
+      "notes": "Tascam DR1 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-02 - Sydney, Australia - Factory Theatre (DR1) [AUD].txt"
@@ -9981,10 +9981,10 @@ const ARTIST_DATA = {
       "state": "Australia",
       "location": "Sydney, Australia",
       "venue": "Factory Theatre",
-      "notes": "",
-      "version": "",
+      "notes": "Oktava MC102 · matthew fahner",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-05-02 - Sydney, Australia - Factory Theatre (MC102) [AUD].txt"
+      "textFile": "2010-05-02 - Sydney, Australia - Factory Theatre (DR1) [AUD].txt"
     },
     {
       "year": 2010,
@@ -9995,7 +9995,7 @@ const ARTIST_DATA = {
       "state": "Australia",
       "location": "Melbourne, Australia",
       "venue": "Forum Theatre",
-      "notes": "",
+      "notes": "Audix M1290s · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-05 - Melbourne, Australia - Forum Theatre [AUD].txt"
@@ -10009,7 +10009,7 @@ const ARTIST_DATA = {
       "state": "Finland",
       "location": "Helsinki, Finland",
       "venue": "Kulttuuritalo",
-      "notes": "",
+      "notes": "SP-CMC-2 · raya",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-20 - Helsinki, Finland - Kulttuuritalo [AUD].txt"
@@ -10023,7 +10023,7 @@ const ARTIST_DATA = {
       "state": "Sweden",
       "location": "Stockholm, Sweden",
       "venue": "Cirkus",
-      "notes": "",
+      "notes": "CA STC-11 · pata63",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-23 - Stockholm, Sweden - Cirkus [AUD].txt"
@@ -10033,11 +10033,11 @@ const ARTIST_DATA = {
       "month": 5,
       "day": 24,
       "dateStr": "5-24-2010",
-      "city": "Olso",
+      "city": "Oslo",
       "state": "Norway",
-      "location": "Olso, Norway",
+      "location": "Oslo, Norway",
       "venue": "Sentrum Scene",
-      "notes": "",
+      "notes": "Schoeps MK41 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-24 - Oslo, Norway - Sentrum Scene [AUD].txt"
@@ -10051,7 +10051,7 @@ const ARTIST_DATA = {
       "state": "Denmark",
       "location": "Aarhus, Denmark",
       "venue": "Musikhuset",
-      "notes": "",
+      "notes": "Edirol R-09 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-25 - Aarhus, Denmark - Musikhuset [AUD].txt"
@@ -10065,7 +10065,7 @@ const ARTIST_DATA = {
       "state": "Spain",
       "location": "Barcelona, Spain",
       "venue": "Primavera Sound Festival",
-      "notes": "San",
+      "notes": "San · DPA 4061 · hanno",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-28 - Barcelona, Spain - Primavera Sound Festival - San Miguel Stage [AUD].txt"
@@ -10079,7 +10079,7 @@ const ARTIST_DATA = {
       "state": "Italy",
       "location": "Rome, Italy",
       "venue": "Auditorium Parco della Musica",
-      "notes": "",
+      "notes": "Sala Santa Cecilia · Sony ECM-717 · camouflage",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-30 - Rome, Italy - Auditorium Parco della Musica [AUD].txt"
@@ -10093,7 +10093,7 @@ const ARTIST_DATA = {
       "state": "Italy",
       "location": "Ferrara, Italy",
       "venue": "Teatro Comunale",
-      "notes": "",
+      "notes": "Zoom H2 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-05-31 - Ferrara, Italy - Teatro Comunale [AUD].txt"
@@ -10107,7 +10107,7 @@ const ARTIST_DATA = {
       "state": "IN",
       "location": "South Bend, IN",
       "venue": "Covaleski Field",
-      "notes": "",
+      "notes": "Audio Technica AT-899 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-07-30 - South Bend, IN - Covaleski Field [AUD].txt"
@@ -10121,7 +10121,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "North Adams, MA",
       "venue": "MasMOCA",
-      "notes": "Solid",
+      "notes": "Solid · Neumann U89 · ed guidry",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-08-14 - North Adams, MA - MasMOCA - Solid Sound Festival [AUD].txt"
@@ -10132,10 +10132,10 @@ const ARTIST_DATA = {
       "day": 10,
       "dateStr": "9-10-2010",
       "city": "Belfast",
-      "state": "Ireland",
-      "location": "Belfast, Ireland",
+      "state": "Northern Ireland",
+      "location": "Belfast, Northern Ireland",
       "venue": "Custom House Square",
-      "notes": "",
+      "notes": "Vivanco EM216 · bigjim",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-09-10 - Belfest, Ireland - Custom House Square [AUD].txt"
@@ -10149,7 +10149,7 @@ const ARTIST_DATA = {
       "state": "UK",
       "location": "London, UK",
       "venue": "Royal Festival Hall",
-      "notes": "",
+      "notes": "DAT(M) · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-09-14 - London, UK - Royal Festival Hall [AUD].txt"
@@ -10159,11 +10159,11 @@ const ARTIST_DATA = {
       "month": 9,
       "day": 20,
       "dateStr": "9-20-2010",
-      "city": "Dusseldorf",
+      "city": "Düsseldorf",
       "state": "Germany",
-      "location": "Dusseldorf, Germany",
+      "location": "Düsseldorf, Germany",
       "venue": "Tonhalle",
-      "notes": "",
+      "notes": "Church Audio CA-11 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-09-20 - Dusseldorf, Germany - Tonhalle [AUD].txt"
@@ -10177,7 +10177,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Offenbach am Main, Germany",
       "venue": "Capitol",
-      "notes": "",
+      "notes": "MBHO MBP 603 A / KA 200 N · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-09-21 - Offenbach am Main, Germany - Capitol [AUD].txt"
@@ -10191,35 +10191,33 @@ const ARTIST_DATA = {
       "state": "Austria",
       "location": "Vienna, Austria",
       "venue": "Gasometer",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2010-09-23 - Vienna, Austria - Gasometer (C1000s) [AUD].txt"
+      "notes": "AKG C1000s · die/wal",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2010,
       "month": 9,
       "day": 23,
       "dateStr": "9-23-2010",
-      "city": "Vienna",
-      "state": "Austria",
-      "location": "Vienna, Austria",
-      "venue": "Gasometer",
-      "notes": "",
+      "city": "Glasgow",
+      "state": "Scotland",
+      "location": "Glasgow, Scotland",
+      "venue": "The Barrowlands",
+      "notes": "SP-CMC-8s · evangeline",
       "version": "MTX",
-      "format": "FLAC",
-      "textFile": "2010-09-23 - Vienna, Austria - Gasometer [MTX].txt"
+      "format": "FLAC"
     },
     {
       "year": 2010,
       "month": 9,
       "day": 24,
       "dateStr": "9-24-2010",
-      "city": "Munchen",
+      "city": "Munich",
       "state": "Germany",
-      "location": "Munchen, Germany",
+      "location": "Munich, Germany",
       "venue": "Circus Krone Bau",
-      "notes": "",
+      "notes": "MBHO MBP 603 A · mbho",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-09-24 - Munchen, Germany - Circus Krone Bau (MBHO) [AUD].txt"
@@ -10229,14 +10227,13 @@ const ARTIST_DATA = {
       "month": 9,
       "day": 24,
       "dateStr": "9-24-2010",
-      "city": "Munchen",
+      "city": "Munich",
       "state": "Germany",
-      "location": "Munchen, Germany",
+      "location": "Munich, Germany",
       "venue": "Circus Krone Bau",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2010-09-24 - Munich, Germany - Circus Krone (DVB-S) [FM].txt"
+      "notes": "tcb_guy",
+      "version": "FM",
+      "format": "MP2"
     },
     {
       "year": 2010,
@@ -10247,7 +10244,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Munich, Germany",
       "venue": "Circus Krone",
-      "notes": "",
+      "notes": "tcb_guy",
       "version": "FM",
       "format": "FLAC",
       "textFile": "2010-09-24 - Munchen, Germany - Circus Krone Bau (MP2) [FM].txt"
@@ -10261,10 +10258,23 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Munich, Germany",
       "venue": "Circus Krone",
-      "notes": "",
-      "version": "",
+      "notes": "unk",
+      "version": "FM",
       "format": "FLAC",
-      "textFile": "2010-09-24 - Munich, Germany - Circus Krone [FM].txt"
+      "textFile": "2010-09-24 - Munchen, Germany - Circus Krone Bau (MP2) [FM].txt"
+    },
+    {
+      "year": 2010,
+      "month": 9,
+      "day": 26,
+      "dateStr": "9-26-2010",
+      "city": "Hamburg",
+      "state": "Germany",
+      "location": "Hamburg, Germany",
+      "venue": "Laeiszhalle",
+      "notes": "Hi-MD(M) · Church CA-14 · unk",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2010,
@@ -10275,7 +10285,7 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Berlin, Germany",
       "venue": "Admiralspalast Theater",
-      "notes": "",
+      "notes": "OKM II · wb",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2010-09-27 - Berlin, Germany - Admiralspalast Theater (OKM v2) [AUD].txt"
@@ -10289,10 +10299,10 @@ const ARTIST_DATA = {
       "state": "Germany",
       "location": "Berlin, Germany",
       "venue": "Admiralspalast Theater",
-      "notes": "",
-      "version": "",
+      "notes": "OKM IIr · vortex242",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2010-09-27 - Berlin, Germany - Admiralspalast Theater (OKM) [AUD].txt"
+      "textFile": "2010-09-27 - Berlin, Germany - Admiralspalast Theater (OKM v2) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10303,7 +10313,7 @@ const ARTIST_DATA = {
       "state": "AL",
       "location": "Montgomery, AL",
       "venue": "Montgomery Performing Arts Centre",
-      "notes": "",
+      "notes": "DPA 4023 · stuart tackett",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-05-02 - Montgomery, AL - Montgomery Performing Arts Centre (DPA 4023) [AUD].txt"
@@ -10317,10 +10327,10 @@ const ARTIST_DATA = {
       "state": "AL",
       "location": "Montgomery, AL",
       "venue": "Montgomery Performing Arts Centre",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK41 · stuart tackett",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-05-02 - Montgomery, AL - Montgomery Performing Arts Centre (MK41) [AUD].txt"
+      "textFile": "2011-05-02 - Montgomery, AL - Montgomery Performing Arts Centre (DPA 4023) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10330,11 +10340,10 @@ const ARTIST_DATA = {
       "city": "Mobile",
       "state": "AL",
       "location": "Mobile, AL",
-      "venue": "Saenger *Kind of Restless",
-      "notes": "",
+      "venue": "Saenger",
+      "notes": "unk",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2011-05-03 - Mobile, AL - Saenger - Kind of Restless [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2011,
@@ -10344,11 +10353,10 @@ const ARTIST_DATA = {
       "city": "New Orleans",
       "state": "LA",
       "location": "New Orleans, LA",
-      "venue": "New Orleans Jazz and Heritage Festival",
-      "notes": "",
+      "venue": "Acura Stage, New Orleans Jazz and Heritage Festival",
+      "notes": "Schoeps MK41 · nolafishwater, nickb",
       "version": "AUD",
-      "format": "FLAC",
-      "textFile": "2011-05-05 - New Orleans, LA - New Orleans Jazz and Heritage Festival (MK41) [AUD].txt"
+      "format": "FLAC"
     },
     {
       "year": 2011,
@@ -10358,11 +10366,10 @@ const ARTIST_DATA = {
       "city": "New Orleans",
       "state": "LA",
       "location": "New Orleans, LA",
-      "venue": "New Orleans Jazz and Heritage Festival",
-      "notes": "",
-      "version": "",
-      "format": "FLAC",
-      "textFile": "2011-05-05 - New Orleans, LA - New Orleans Jazz and Heritage Festival (PA6) [AUD].txt"
+      "venue": "Acura Stage, New Orleans Jazz & Heritage Festival",
+      "notes": "Sonic Studio PA-6 · unk",
+      "version": "AUD",
+      "format": "FLAC"
     },
     {
       "year": 2011,
@@ -10373,7 +10380,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Houston, TX",
       "venue": "Verizon Wireless Theatre",
-      "notes": "",
+      "notes": "AT933 · humbug",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-05-06 - Houston, TX - Verizon Wireless Theatre (AT933) [AUD].txt"
@@ -10387,10 +10394,10 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Houston, TX",
       "venue": "Verizon Wireless Theatre",
-      "notes": "",
-      "version": "",
+      "notes": "DPA 4023 · prof_peabody",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-05-06 - Houston, TX - Verizon Wireless Theatre (ME 51S) [AUD].txt"
+      "textFile": "2011-05-06 - Houston, TX - Verizon Wireless Theatre (AT933) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10401,10 +10408,10 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Houston, TX",
       "venue": "Verizon Wireless Theatre",
-      "notes": "",
-      "version": "",
+      "notes": "Olympus ME 51S · randy gardner",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-05-06 - Houston, TX - Verizon Wireless Theatre (ME 51S) [AUD].txt"
+      "textFile": "2011-05-06 - Houston, TX - Verizon Wireless Theatre (AT933) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10415,7 +10422,7 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Denton, TX",
       "venue": "University of North Texas Auditorium",
-      "notes": "",
+      "notes": "DPA 4061 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-05-07 - Denton, TX - University of North Texas Auditorium (DPA 4061) [AUD].txt"
@@ -10429,10 +10436,10 @@ const ARTIST_DATA = {
       "state": "TX",
       "location": "Denton, TX",
       "venue": "University of North Texas Auditorium",
-      "notes": "",
-      "version": "",
+      "notes": "Milab VM-44 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-05-07 - Denton, TX - University of North Texas Auditorium (VM-44) [AUD].txt"
+      "textFile": "2011-05-07 - Denton, TX - University of North Texas Auditorium (DPA 4061) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10443,7 +10450,7 @@ const ARTIST_DATA = {
       "state": "OK",
       "location": "Tulsa, OK",
       "venue": "Cain's Ballroom",
-      "notes": "",
+      "notes": "SP-CMC-9 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-05-08 - Tulsa, OK - Cain's Ballroom [AUD].txt"
@@ -10457,7 +10464,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "North Adams, MA",
       "venue": "Mass MoCA",
-      "notes": "",
+      "notes": "Zoom Q3HD · john bosco",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-06-24 - North Adams, MA - Mass MoCA [AUD].txt"
@@ -10471,7 +10478,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "North Adams, MA",
       "venue": "Mass MoCA",
-      "notes": "",
+      "notes": "CA-14 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-06-25 - North Adams, MA - Mass MoCA (CA-14) [AUD].txt"
@@ -10485,10 +10492,10 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "North Adams, MA",
       "venue": "Mass MoCA",
-      "notes": "",
-      "version": "",
+      "notes": "Solid · Studio Projects LSD-2 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-06-25 - North Adams, MA - Mass MoCA (Q3HD) [AUD].txt"
+      "textFile": "2011-06-25 - North Adams, MA - Mass MoCA (CA-14) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10499,21 +10506,21 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "North Adams, MA",
       "venue": "Mass MoCA",
-      "notes": "",
-      "version": "",
+      "notes": "Zoom Q3HD · john bosco",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-06-25 - North Adams, MA - Mass MoCA (Q3HD) [AUD].txt"
+      "textFile": "2011-06-25 - North Adams, MA - Mass MoCA (CA-14) [AUD].txt"
     },
     {
       "year": 2011,
       "month": 7,
       "day": 31,
       "dateStr": "7-31-2011",
-      "city": "Naeba",
-      "state": "Nigata",
-      "location": "Naeba, Nigata, Japan",
+      "city": "Niigata",
+      "state": "Japan",
+      "location": "Niigata, Japan",
       "venue": "Naeba Ski Resort",
-      "notes": "",
+      "notes": "White · Sanken COS-11XPT · oira",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-07-31 - Naeba, Nigata, Japan - Naeba Ski Resort (COS) [AUD].txt"
@@ -10524,13 +10531,13 @@ const ARTIST_DATA = {
       "day": 31,
       "dateStr": "7-31-2011",
       "city": "Naeba",
-      "state": "Nigata",
-      "location": "Naeba, Nigata, Japan",
+      "state": "Japan",
+      "location": "Naeba, Japan",
       "venue": "Naeba Ski Resort",
-      "notes": "",
-      "version": "",
+      "notes": "Fuji · Sennheiser MKE 40-60 · 1046",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-07-31 - Naeba, Nigata, Japan - Naeba Ski Resort (MKE) [AUD].txt"
+      "textFile": "2011-07-31 - Naeba, Nigata, Japan - Naeba Ski Resort (COS) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10541,7 +10548,7 @@ const ARTIST_DATA = {
       "state": "MA",
       "location": "Boston, MA",
       "venue": "Wang Theatre",
-      "notes": "",
+      "notes": "AKG 461 · bob hundertmark",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-09-20 - Boston, MA - Wang Theatre [AUD].txt"
@@ -10555,7 +10562,7 @@ const ARTIST_DATA = {
       "state": "NY",
       "location": "New York, NY",
       "venue": "Rumsey Playfield",
-      "notes": "Central",
+      "notes": "Central · DPA 4061 · acidjack",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-09-22 - New York, NY - Rumsey Playfield - Central Park (NYCtaper) [AUD].txt"
@@ -10569,7 +10576,7 @@ const ARTIST_DATA = {
       "state": "MD",
       "location": "Columbia, MD",
       "venue": "Merriweather Post Pavilion",
-      "notes": "",
+      "notes": "Milab VM-44 Link · alex leary",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-09-25 - Columbia, MD - Merriweather Post Pavilion [AUD].txt"
@@ -10583,7 +10590,7 @@ const ARTIST_DATA = {
       "state": "NC",
       "location": "Raleigh, NC",
       "venue": "Raleigh Amphitheater",
-      "notes": "",
+      "notes": "DPA 4022 · brian hadella",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-09-27 - Raleigh, NC - Raleigh Amphitheater [AUD].txt"
@@ -10593,11 +10600,11 @@ const ARTIST_DATA = {
       "month": 9,
       "day": 28,
       "dateStr": "9-28-2011",
-      "city": "Atlanta",
+      "city": "Marietta",
       "state": "GA",
-      "location": "Atlanta, GA",
+      "location": "Marietta, GA",
       "venue": "Cobb Energy Performing Arts Centre",
-      "notes": "",
+      "notes": "AKG 483 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-09-28 - Atlanta, GA - Cobb Energy Performing Arts Centre (AKG483) [AUD].txt"
@@ -10611,10 +10618,10 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Atlanta, GA",
       "venue": "Cobb Energy Performing Arts Centre",
-      "notes": "",
-      "version": "",
+      "notes": "BSC1 · david randle",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-09-28 - Atlanta, GA - Cobb Energy Performing Arts Centre (MK41) [AUD].txt"
+      "textFile": "2011-09-28 - Atlanta, GA - Cobb Energy Performing Arts Centre (AKG483) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10625,10 +10632,10 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Atlanta, GA",
       "venue": "Cobb Energy Performing Arts Centre",
-      "notes": "",
-      "version": "",
+      "notes": "DPA 4023 · stuart tackett",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-09-28 - Atlanta, GA - Cobb Energy Performing Arts Centre (MK41) [AUD].txt"
+      "textFile": "2011-09-28 - Atlanta, GA - Cobb Energy Performing Arts Centre (AKG483) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10639,10 +10646,10 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Atlanta, GA",
       "venue": "Cobb Energy Performing Arts Centre",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK41 · stuart tackett",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-09-28 - Atlanta, GA - Cobb Energy Performing Arts Centre (MK41) [AUD].txt"
+      "textFile": "2011-09-28 - Atlanta, GA - Cobb Energy Performing Arts Centre (AKG483) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10653,7 +10660,7 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Atlanta, GA",
       "venue": "Cobb Energy Performing Arts Centre",
-      "notes": "",
+      "notes": "DPA 4023 · stuart tackett",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-09-29 - Atlanta, GA - Cobb Energy Performing Arts Centre (DPA 4023) [AUD].txt"
@@ -10667,10 +10674,10 @@ const ARTIST_DATA = {
       "state": "GA",
       "location": "Atlanta, GA",
       "venue": "Cobb Energy Performing Arts Centre",
-      "notes": "",
-      "version": "",
+      "notes": "Schoeps MK41 · stuart tackett",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-09-29 - Atlanta, GA - Cobb Energy Performing Arts Centre (MK41) [AUD].txt"
+      "textFile": "2011-09-29 - Atlanta, GA - Cobb Energy Performing Arts Centre (DPA 4023) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10681,7 +10688,7 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Nashville, TN",
       "venue": "Ryman Auditorium",
-      "notes": "",
+      "notes": "Edirol R-09 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-10-01 - Nashville, TN - Ryman Auditorium [AUD].txt"
@@ -10695,7 +10702,7 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Nashville, TN",
       "venue": "Ryman Auditorium",
-      "notes": "",
+      "notes": "SP CMC-25 · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-10-02 - Nashville, TN - Ryman Auditorium (CMC-25) [AUD].txt"
@@ -10709,10 +10716,10 @@ const ARTIST_DATA = {
       "state": "TN",
       "location": "Nashville, TN",
       "venue": "Ryman Auditorium",
-      "notes": "",
-      "version": "",
+      "notes": "Edirol R-09 · unk",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-10-02 - Nashville, TN - Ryman Auditorium (R-09) [AUD].txt"
+      "textFile": "2011-10-02 - Nashville, TN - Ryman Auditorium (CMC-25) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10723,7 +10730,7 @@ const ARTIST_DATA = {
       "state": "MO",
       "location": "St. Louis, MO",
       "venue": "Peabody Opera House",
-      "notes": "",
+      "notes": "B&K 4021s · steve brothers",
       "version": "MTX",
       "format": "FLAC",
       "textFile": "2011-10-04 - St. Louis, MO - Peabody Opera House [MTX].txt"
@@ -10737,7 +10744,7 @@ const ARTIST_DATA = {
       "state": "Scotland",
       "location": "Glasgow, Scotland",
       "venue": "Glasgow Royal Concert Hall",
-      "notes": "",
+      "notes": "SP-CMC-8s · evangeline",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-10-24 - Glasgow, Scotland - Glasgow Royal Concert Hall (SP-CMC 8s) [AUD].txt"
@@ -10751,10 +10758,10 @@ const ARTIST_DATA = {
       "state": "Scotland",
       "location": "Glasgow, Scotland",
       "venue": "Glasgow Royal Concert Hall",
-      "notes": "",
-      "version": "",
+      "notes": "Zoom H2 · paul kelly",
+      "version": "AUD",
       "format": "FLAC",
-      "textFile": "2011-10-24 - Glasgow, Scotland - Glasgow Royal Concert Hall (Zoom H2) [AUD].txt"
+      "textFile": "2011-10-24 - Glasgow, Scotland - Glasgow Royal Concert Hall (SP-CMC 8s) [AUD].txt"
     },
     {
       "year": 2011,
@@ -10765,7 +10772,7 @@ const ARTIST_DATA = {
       "state": "UK",
       "location": "Bristol, UK",
       "venue": "Colston Hall",
-      "notes": "",
+      "notes": "Tascam DR-2d · unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-10-27 - Bristol, UK - Colston Hall [AUD].txt"
@@ -10779,7 +10786,7 @@ const ARTIST_DATA = {
       "state": "UK",
       "location": "London, UK",
       "venue": "The Roundhouse",
-      "notes": "",
+      "notes": "unk",
       "version": "AUD",
       "format": "FLAC",
       "textFile": "2011-10-28 - London, UK - The Roundhouse [AUD].txt"
